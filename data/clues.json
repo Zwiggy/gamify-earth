@@ -1,0 +1,96 @@
+{
+ "_about": "Starting clues, checked by hand or search on 2026-12-27. A clue is a hint, not a finished source: confirm the licence and the coverage yourself. difficulty 1 = open with no key, 2 = needs a free key, a conversion or satellite work, 3 = nothing official found yet.",
+ "regions": {
+  "North America": {
+   "difficulty": 2,
+   "clue": "NOAA's GOES lightning satellites (GLM) see most of the Americas. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network."
+  },
+  "South America": {
+   "difficulty": 2,
+   "clue": "NOAA's GOES lightning satellites (GLM) see South America. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network."
+  },
+  "Europe": {
+   "difficulty": 2,
+   "clue": "Try the national weather service's open data page first. Fallback: EUMETSAT's MTG Lightning Imager satellite covers Europe. Its Data Store needs an account, and the licence has to be checked."
+  },
+  "Africa": {
+   "difficulty": 2,
+   "clue": "EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better."
+  },
+  "*": {
+   "difficulty": 3,
+   "clue": "No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528"
+  }
+ },
+ "countries": {
+  "DK": {
+   "difficulty": 1,
+   "clue": "DMI's lightning API answered with no key on 2026-12-27: https://opendataapi.dmi.dk/v2/lightningdata/collections/observation/items . CC BY 4.0, from 2002. Docs: https://www.dmi.dk/friedata/dokumentation/lightning-data-api"
+  },
+  "EE": {
+   "difficulty": 1,
+   "clue": "Finland's weather service also covers this area. Change the box in countries/FI/fetch.py. CC BY 4.0, from 1998. Check how accuracy falls with distance from Finland."
+  },
+  "LV": {
+   "difficulty": 1,
+   "clue": "Finland's weather service also covers this area. Change the box in countries/FI/fetch.py. CC BY 4.0, from 1998. Check how accuracy falls with distance from Finland."
+  },
+  "LT": {
+   "difficulty": 1,
+   "clue": "Finland's weather service also covers this area. Change the box in countries/FI/fetch.py. CC BY 4.0, from 1998. Check how accuracy falls with distance from Finland."
+  },
+  "NO": {
+   "difficulty": 2,
+   "clue": "MET Norway's Frost API has a lightning service; it asks for a free client ID: https://frost.met.no . The Finnish and Swedish services also cover parts of Norway with no key."
+  },
+  "NL": {
+   "difficulty": 3,
+   "clue": "KNMI lists lightning data but marks the licence closed, and names Vaisala as the owner. Known dead end, so look elsewhere: https://dataplatform.knmi.nl/dataset/?tags=Lightning"
+  },
+  "BE": {
+   "difficulty": 3,
+   "clue": "The weather institute describes its BELLS lightning data (from 1998, CC BY 4.0) but says it is not publicly available yet. Ask, or watch: https://opendata.meteo.be"
+  },
+  "CA": {
+   "difficulty": 2,
+   "clue": "Environment Canada publishes lightning density every 10 minutes on a 2.5 km grid, Open Government Licence. It may only keep recent files, so someone has to collect or ask for the archive: https://eccc-msc.github.io/open-data/msc-data/lightning/readme_lightning_en"
+  },
+  "BR": {
+   "difficulty": 2,
+   "clue": "INPE publishes a 0.25 degree table of ground lightning density, Creative Commons Attribution. It is built from satellite data: https://dados.gov.br/dados/conjuntos-dados/descargas-atmosfericas-ng"
+  },
+  "KR": {
+   "difficulty": 2,
+   "clue": "The Korean weather agency's lightning API gives place, time, strength, type and error, free with attribution. It needs a key and reaches back only two days, so someone has to collect it over time: https://www.data.go.kr/data/15058079/openapi.do"
+  },
+  "TW": {
+   "difficulty": 2,
+   "clue": "The Central Weather Administration publishes the last hour of lightning every 5 minutes, open licence. Someone has to collect it over time: https://data.gov.tw/en/datasets/30372"
+  },
+  "HK": {
+   "difficulty": 2,
+   "clue": "The Hong Kong Observatory gives hourly counts for four areas, with no coordinates: https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=LHL&lang=en&rformat=csv"
+  },
+  "AU": {
+   "difficulty": 3,
+   "clue": "The Bureau of Meteorology has averaged lightning maps, but its terms restrict passing the data on. Ask for permission or find another source: https://www.bom.gov.au/climate/maps/averages/thunder-lightning/files/average-lightning-metadata.pdf"
+  },
+  "US": {
+   "difficulty": 1,
+   "last": true,
+   "clue": "Easy, which is why it waits: NOAA publishes daily ground lightning counts on a 0.1 degree grid from 1986. https://www.ncei.noaa.gov/pub/data/swdi/database-csv/v2/"
+  },
+  "AX": {
+   "difficulty": 1,
+   "clue": "Finland's weather service also covers this area. Change the box in countries/FI/fetch.py. CC BY 4.0, from 1998."
+  },
+  "FI": {
+   "difficulty": 1,
+   "clue": "Done: see countries/FI."
+  },
+  "SE": {
+   "difficulty": 1,
+   "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  }
+ }
+}

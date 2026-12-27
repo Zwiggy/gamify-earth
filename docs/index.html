@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gamify Earth</title>
+<meta name="description" content="The Earth starts dark. Each country lights up when someone brings its lightning data.">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}html,body{margin:0;background:#0d1117;color:#dbe2ea;font:16px/1.5 system-ui,sans-serif}
+#map{position:relative;height:72vh;min-height:360px;border-bottom:1px solid #26303b;overflow:hidden}canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+#head{position:absolute;left:24px;top:18px;pointer-events:none;max-width:330px}h1{margin:0;font-size:28px;line-height:1.2}#head p{margin:4px 0;color:#b8c3ce}
+#zoom{position:absolute;left:24px;bottom:18px;display:flex;gap:6px}button,a.b{font:inherit;color:#dbe2ea;background:#18202a;border:1px solid #3a4552;border-radius:6px;padding:8px 13px;cursor:pointer;text-decoration:none;display:inline-block}button:hover,a.b:hover{background:#232e3a}
+button.go{background:#e8a04c;border-color:#e8a04c;color:#0d1117;font-weight:600}
+#card{position:absolute;right:18px;top:18px;width:350px;max-height:calc(100% - 36px);overflow:auto;background:#121922f2;border:1px solid #3a4552;border-radius:8px;padding:16px}#card h2{margin:0;font-size:21px}#card p{margin:8px 0;overflow-wrap:anywhere}
+.lv{display:flex;gap:4px;margin:10px 0}.lv i{flex:1;height:7px;border-radius:3px;background:#2a3541}.lv i.on{background:#e8a04c}
+main{max-width:1100px;margin:auto;padding:26px 24px 60px}h2{font-size:20px}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:8px 10px;border-bottom:1px solid #26303b;vertical-align:top}th{color:#9aa7b4;font-weight:500}
+#gaps tr[data-c]{cursor:pointer}#gaps tr[data-c]:hover{background:#18202a}#q{font:inherit;width:100%;max-width:360px;background:#121922;color:inherit;border:1px solid #3a4552;border-radius:6px;padding:9px 12px;margin:0 0 10px}
+small,.d{color:#9aa7b4}a{color:#7fc4ff}.wrap{overflow-x:auto}
+@media(max-width:760px){#map{height:auto;min-height:0;overflow:visible}canvas{height:58vh}#card{position:static;width:auto;max-height:none;margin:0 16px 16px}#head{left:16px;top:12px}#zoom{left:16px;top:calc(58vh - 54px);bottom:auto}}
+</style></head><body>
+<div id="map"><canvas id="c" role="img" aria-label="World map. Lit countries show lightning in orange; the rest are dark. The table below lists every country."></canvas>
+<div id="head"><h1>Gamify Earth</h1><p id="n"></p></div>
+<div id="zoom"><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button><button id="world">Whole Earth</button></div>
+<div id="card" aria-live="polite"></div></div>
+<main>
+<h2>Players</h2><div class="wrap"><table id="people"></table></div>
+<p class="d">10 points per level, times the difficulty. Tokens are shown as thanks and earn no points.</p>
+<h2>Dark countries</h2><input id="q" placeholder="Find a country" aria-label="Find a country"><div class="wrap"><table id="gaps"></table></div>
+<p><small>Each country has its own colour scale, because networks count differently: do not compare one country's brightness with another's. <span id="att"></span> Borders: Natural Earth. The weather services have not checked or endorsed this map. This is not a safety map.</small></p>
+</main>
+<script src="board.js"></script><script>
+const $=q=>document.getElementById(q),cv=$('c'),x=cv.getContext('2d'),E=EARTH,K=Object.keys(E),DIFF=['','Easy','Medium','Hard'];
+const st=[[36,14,60],[110,30,96],[190,60,70],[238,130,45],[252,222,120]],pal=[...Array(100)].map((_,v)=>{v=v/99*4;const i=Math.min(3,v|0),f=v-i;return'rgb('+st[i].map((q,j)=>Math.round(q+(st[i+1][j]-q)*f))+')'});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),link=s=>esc(s).replace(/https?:\/\/[^\s]+[^\s.,;)]/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u.replace(/^https?:\/\//,'').slice(0,46)}${u.length>54?'…':''}</a>`);
+/* Miller projection, in degrees */
+const M=a=>1.25*Math.log(Math.tan(Math.PI/4+.4*Math.max(-85,Math.min(85,a))*Math.PI/180))*180/Math.PI,Mi=y=>(Math.atan(Math.exp(y*Math.PI/180/1.25))-Math.PI/4)/.4*180/Math.PI;
+let W,H,z=1,ox=0,oy=0,sel=null,hov=null;const X=o=>o*z+ox,Y=a=>oy-M(a)*z;
+K.forEach(k=>{const e=E[k];e.b=e.r.map(r=>{let b=[999,999,-999,-999];r.forEach(p=>{b=[Math.min(b[0],p[0]),Math.min(b[1],p[1]),Math.max(b[2],p[0]),Math.max(b[3],p[1])]});return b});
+ const i=e.r.reduce((m,r,i)=>r.length>e.r[m].length?i:m,0);e.m=e.b[i]});
+function size(){const d=devicePixelRatio||1,r=cv.getBoundingClientRect();const cx=W?(W/2-ox)/z:0,cy=W?(oy-H/2)/z:0,first=!W;W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);if(first)start();else{ox=W/2-cx*z;oy=H/2+cy*z;draw()}}
+function fit(b,p){const h=M(b[3])-M(b[1]),w=b[2]-b[0],pad=W>760?360:0;z=Math.min(60,Math.min((W-pad)/w,H/h)*p);ox=(W-pad)/2-(b[0]+b[2])/2*z;oy=H/2+(M(b[1])+M(b[3]))/2*z;draw()}
+const start=()=>fit([-14,50,46,72],1),world=()=>{z=Math.max(W/360,H/300);z=Math.min(W/360,z);ox=W/2;oy=H/2+M(12)*z;draw()};
+function path(e){x.beginPath();e.r.forEach((r,i)=>{const b=e.b[i];if(X(b[2])<0||X(b[0])>W||Y(b[1])<0||Y(b[3])>H)return;r.forEach((p,j)=>j?x.lineTo(X(p[0]),Y(p[1])):x.moveTo(X(p[0]),Y(p[1])));x.closePath()})}
+function draw(){x.clearRect(0,0,W,H);
+ K.forEach(k=>{const e=E[k];path(e);x.fillStyle=k===sel?'#26323f':k===hov?'#1f2934':e.l?'#2b2118':'#141b24';x.fill('evenodd');x.strokeStyle='#2f3b47';x.lineWidth=.7;x.stroke()});
+ K.forEach(k=>{const g=E[k].g;if(!g)return;for(let i=0;i<g.length;i+=3){const o=g[i]/10,a=g[i+1]/10,u=X(o),v=Y(a+.1);if(u>W||v>H||u<-9-z||v<-9-z)continue;x.fillStyle=pal[g[i+2]];x.fillRect(u,v,.1*z+.6,Y(a)-v+.6)}path(E[k]);x.strokeStyle='#f3e3cc';x.lineWidth=1.2;x.stroke()});
+ if(sel){path(E[sel]);x.strokeStyle='#7fd6ff';x.lineWidth=2;x.stroke()}}
+function at(u,v){const o=(u-ox)/z,a=Mi((oy-v)/z);let best=null;for(const k of K){const e=E[k];let q=false;e.r.forEach((r,i)=>{const b=e.b[i];if(o<b[0]||o>b[2]||a<b[1]||a>b[3])return;for(let j=0,l=r.length-1;j<r.length;l=j++){const p=r[j],s=r[l];if((p[1]>a)!==(s[1]>a)&&o<(s[0]-p[0])*(a-p[1])/(s[1]-p[1])+p[0])q=!q}});if(q)best=k}return best}
+const prompt_=k=>k?`Read AGENTS.md in ${REPO}. Light up ${E[k].n} (${k}): it is at level ${E[k].l}. Find its open lightning data and take it as many levels up as you can. Ask me before you create an account, accept terms, or open a pull request.`:`Read AGENTS.md in ${REPO}. Pick a dark country from GAPS.md, find its open lightning data, and take it as many levels up as you can. Ask me before you create an account, accept terms, or open a pull request.`;
+function card(k){const e=k&&E[k];let h;
+ if(!e)h=`<h2>The Earth starts dark</h2><p>Each country lights up when someone brings its lightning data. Finland was first.</p><p>Pick a dark country and send your agent.</p>`;
+ else{h=`<h2>${esc(e.n)}</h2><div class="lv">${[1,2,3,4,5].map(i=>`<i class="${i<=e.l?'on':''}"></i>`).join('')}</div><p>Level ${e.l} of 5: ${LEVELS[e.l]}${e.l?'':'. '+(e.last?'The final level.':DIFF[e.d]+(e.tried?', and someone has already tried.':'.'))}</p>`;
+  if(e.t)h+=`<p>${e.t.toLocaleString('en')} strokes to the ground.<br>${esc(e.s.p)}.</p>`;
+  h+=e.l?`<p class="d">Data: ${esc(e.s.a)}</p>`:`<p>${link(e.k)}</p>`;
+  if(e.last)h+=`<p>It waits until the rest of the Earth is lit.</p>`}
+ if(!e||(e.l<5&&!e.last))h+=`<p><button class="go" id="cp">Copy the task for your agent</button></p>`;
+ if(e&&e.l)h+=`<p><a class="b" href="${REPO}/tree/main/countries/${k}">Files and method</a></p>`;
+ $('card').innerHTML=h;const b=$('cp');if(b)b.onclick=async()=>{try{await navigator.clipboard.writeText(prompt_(k));b.textContent='Copied'}catch(_){const t=document.createElement('p');t.textContent=prompt_(k);b.replaceWith(t)}}}
+function pick(k,go){sel=k;card(k);try{history.replaceState(null,'',k?'#'+k:location.pathname+location.search)}catch(_){}if(k&&go){const m=E[k].m,p=Math.max(1.5,(m[2]-m[0])*.5);fit([m[0]-p,Math.max(-84,m[1]-p),m[2]+p,Math.min(84,m[3]+p)],1);scrollTo({top:0,behavior:'smooth'})}else draw()}
+function zoom(f,u=W/2,v=H/2){const n=Math.max(W/420,Math.min(90,z*f));ox=u-(u-ox)*n/z;oy=v-(v-oy)*n/z;z=n;draw()}
+const P=new Map;let moved=0,pd=0;cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);if(!P.size)moved=0;P.set(e.pointerId,[e.offsetX,e.offsetY]);pd=0};
+cv.onpointermove=e=>{const p=P.get(e.pointerId);if(!p){const k=at(e.offsetX,e.offsetY);if(k!==hov){hov=k;cv.title=k?E[k].n:'';draw()}return}
+ if(P.size===1){const dx=e.offsetX-p[0],dy=e.offsetY-p[1];moved+=Math.abs(dx)+Math.abs(dy);ox+=dx;oy+=dy;P.set(e.pointerId,[e.offsetX,e.offsetY]);draw()}
+ else{P.set(e.pointerId,[e.offsetX,e.offsetY]);const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pd)zoom(d/pd,(a[0]+b[0])/2,(a[1]+b[1])/2);pd=d;moved=99}};
+cv.onpointerup=e=>{P.delete(e.pointerId);if(moved<6)pick(at(e.offsetX,e.offsetY))};cv.onpointercancel=e=>P.delete(e.pointerId);
+cv.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0016),e.offsetX,e.offsetY)},{passive:false});
+$('in').onclick=()=>zoom(1.6);$('out').onclick=()=>zoom(1/1.6);$('world').onclick=()=>{sel=null;card();world()};
+const lit=K.filter(k=>E[k].l>=3);$('n').textContent=`${lit.length} of ${K.length} countries and territories lit`;$('att').textContent='Lightning: '+lit.map(k=>E[k].s.a).join('; ')+'.';
+$('people').innerHTML='<tr><th>Player<th>Agent<th>Countries<th>Points<th>Tokens given</tr>'+PEOPLE.map(p=>`<tr><td>${esc(p.human)}<td>${esc(p.agents.join(', '))}<td>${p.countries.map(c=>esc(E[c].n)).join(', ')}<td>${p.points}<td>${p.tokens?p.tokens.toLocaleString('en'):''}${p.tokens&&p.unrecorded?' + ':''}${p.unrecorded?'not recorded':''}</tr>`).join('');
+const G=K.filter(k=>E[k].l<3).sort((a,b)=>(E[a].last||0)-(E[b].last||0)||E[a].d-E[b].d||E[a].n.localeCompare(E[b].n));
+function list(){const q=$('q').value.toLowerCase();$('gaps').innerHTML='<tr><th>Country<th>Difficulty<th>Clue</tr>'+G.filter(k=>E[k].n.toLowerCase().includes(q)||k.toLowerCase()===q).map(k=>`<tr data-c="${k}"><td><button data-c="${k}">${esc(E[k].n)}</button><td>${E[k].last?'Final level':DIFF[E[k].d]}<td>${link(E[k].k)}</tr>`).join('')}
+$('q').oninput=list;$('gaps').onclick=e=>{const t=e.target.closest('[data-c]');if(t&&!e.target.closest('a'))pick(t.dataset.c,1)};list();card();size();addEventListener('resize',size);
+const hash=()=>{const k=location.hash.slice(1).toUpperCase();if(E[k])pick(k,1);else if(k==='EARTH')world()};addEventListener('hashchange',hash);hash();
+</script></body></html>

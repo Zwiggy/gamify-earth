@@ -1,0 +1,14 @@
+{
+ "country": "SE",
+ "source": "SMHI, open data",
+ "url": "https://opendata-download-lightning.smhi.se/api/version/latest.json",
+ "licence": "CC BY 4.0 SE",
+ "licence_url": "https://www.smhi.se/data/om-smhis-data/villkor-for-anvandning",
+ "attribution": "SMHI, CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2012",
+ "strokes_are": "single strokes with coordinates; cloud and ground separated",
+ "years_in_grid": 1,
+ "grid_period": "May to September 2025",
+ "found_how": "Guessed that a neighbour of Finland would have a similar service, then opened the address of the lightning API and followed its links from year to day."
+}

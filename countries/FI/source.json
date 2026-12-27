@@ -1,0 +1,15 @@
+{
+ "country": "FI",
+ "source": "Finnish Meteorological Institute, open data",
+ "url": "https://en.ilmatieteenlaitos.fi/open-data",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://en.ilmatieteenlaitos.fi/open-data-licence",
+ "attribution": "Finnish Meteorological Institute, CC BY 4.0",
+ "access": "open, no key",
+ "data_from": "1998",
+ "strokes_are": "single strokes with coordinates; cloud and ground separated from 2004",
+ "years_in_grid": 22,
+ "grid_period": "May to September, 2004-2025",
+ "close_up_period": "May to September, 2021-2025",
+ "found_how": "The institute runs an open data service with no key. Its list of stored queries includes lightning. Too many requests at once give HTTP 429; four at a time works."
+}
