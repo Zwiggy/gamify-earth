@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "LA": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/LA. No open Lao lightning data was found on 2026-12-28. The weather service's address http://www.dmh.gov.la/ did not resolve. A 2013 World Bank and UNISDR report (https://www.uncclearn.org/wp-content/uploads/library/unisdr33.pdf) proposed a lightning detection system for the weather service; no sign was found that one was built. Nothing from the power company EDL or the Mekong River Commission."
   }
  }
 }

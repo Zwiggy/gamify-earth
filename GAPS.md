@@ -1,6 +1,6 @@
 # Dark countries
 
-Built by `tools/build_board.py`; do not edit by hand. 2 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
+Built by `tools/build_board.py`; do not edit by hand. 3 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
 
 | Code | Country | Level now | Difficulty | Clue |
 |---|---|---|---|---|
@@ -191,7 +191,6 @@ Built by `tools/build_board.py`; do not edit by hand. 2 of 237 countries and ter
 | KI | Kiribati | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
 | KW | Kuwait | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
 | KG | Kyrgyzstan | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
-| LA | Laos | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
 | LB | Lebanon | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
 | MO | Macao S.A.R | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
 | MY | Malaysia | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
