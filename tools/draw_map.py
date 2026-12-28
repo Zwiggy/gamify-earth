@@ -49,7 +49,11 @@ def strokes(f, ax, cc, src):
     ticks = [t for e in range(-5, 4) for t in (10. ** e, 2 * 10. ** e, 5 * 10. ** e) if lo <= t <= hi]
     cb = f.colorbar(im, ax=ax, orientation='horizontal', shrink=.75, pad=.02, ticks=ticks)
     cb.ax.set_xticklabels([f'{t:g}' for t in ticks]); cb.ax.minorticks_off()
-    cb.set_label('Strokes per km² per year')
+    cb.set_label(src.get('density_label', 'Strokes per km² per year'))
+    if 'coverage_split_lon' in src:
+        split = src['coverage_split_lon']
+        ax.axvline(split, color='#8b96a8', linewidth=1, linestyle='--', alpha=.8, zorder=4, label=f'{abs(split):g}°{"W" if split < 0 else "E"}: source boundary')
+        ax.legend(loc='upper right', fontsize=9, framealpha=.8)
     return g[:, 1::-1]
 
 
