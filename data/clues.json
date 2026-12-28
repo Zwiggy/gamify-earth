@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "MN": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/MN. No open Mongolian lightning data was found on 2026-12-28: the weather service's sites https://namem.gov.mn/en and https://weather.gov.mn have forecasts, radar and a hazard page but no lightning data, and a December 2026 preprint says Mongolia has no domestic lightning location network. Thunder days from the weather stations would be the first thing to compare the map with, if they become open."
   }
  }
 }
