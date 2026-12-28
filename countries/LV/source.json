@@ -1,0 +1,15 @@
+{
+ "country": "LV",
+ "source": "Finnish Meteorological Institute (FMI), open lightning observations / Nordic network",
+ "url": "https://en.ilmatieteenlaitos.fi/open-data-manual-fmi-wfs-services",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://en.ilmatieteenlaitos.fi/open-data-licence",
+ "attribution": "Finnish Meteorological Institute, CC BY 4.0, processed",
+ "access": "Open WFS, no key; FMI requires acceptance of CC BY 4.0",
+ "data_from": "1998 in FMI archive; Latvian coverage not verified before 2022",
+ "strokes_are": "Individual geolocated lightning event records, classified ground/cloud by FMI; timestamps at whole seconds, peak current in kA, major error ellipse in km. Grid counts only reported ground events in cells centred within Natural Earth Latvia, not independently verified flashes. No multiplicity weighting.",
+ "found_how": "Searched Latvian terms 'zibens izlādes atvērtie dati' and found the national 24-hour 5 km grid (https://dati.gov.lv/dati/lv/dataset/telpiskie-hidrometeorologiskie-noverojumi); no historical archive there. Used FI's WFS stored query fmi::observations::lightning::multipointcoverage and a bounding box around Latvia (20.8,55.5,28.4,58.2). FMI expressly licenses its open data CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Latvian public broadcaster reports LVĢMC itself does not offer NORDLIS event data openly (https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/09.04.2025-cik-uzticamas-ir-kartes-kas-rada-zibenosanu.a594653/); the data used here are obtained directly from FMI's open interface under FMI's licence. No separate claim is made about LVĢMC's own archive.",
+ "years_in_grid": 5,
+ "grid_period": "May to September, 2022–2026",
+ "close_up_period": "May to September 2022–2026, ground events with reported error ≤0.5 km"
+}
