@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "HN": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/HN. No open Honduran lightning data was found on 2026-12-28. The weather service CENAOS (COPECO) https://cenaos.copeco.gob.hn/ has no lightning page. A regional Central American network (AECID, EU funds, built by DTN, 32 sensors, seven of them in Honduras) exists, but no public data or licence for it was found. The IRI Data Library holds weather-service data behind a sign-in."
   }
  }
 }
