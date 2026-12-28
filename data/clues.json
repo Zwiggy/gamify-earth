@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "GT": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/GT. No open Guatemalan lightning data was found on 2026-12-28. The weather service INSIVUMEH https://insivumeh.gob.gt/ shows a map of where its lightning sensors are (Sensores Remotos, 'Mapa con ubicacion de red de rayos'), but no stroke data, download or licence; its online data requests do not offer lightning. A regional Central American network (AECID, EU funds, built by DTN) counts Guatemala's weather service among its beneficiaries; no public data or licence for it was found. datos.gob.gt answered 403."
   }
  }
 }
