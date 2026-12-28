@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "NI": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/NI. No open Nicaraguan lightning data was found on 2026-12-28. INETER's sites https://www.ineter.gob.ni/ and https://servmet.ineter.gob.ni/ fail certificate checking, so they could not be read. A regional network of 32 sensors in six Central American countries, Nicaragua among them, is processed in Panama; no open data from it was found. NCAR's EOL archive has Vaisala strokes for Central America, but only for May to October 2004 and with no licence named: https://doi.org/10.26023/N7H8-G9HQ-620W"
   }
  }
 }
