@@ -1,0 +1,14 @@
+{
+ "country": "BS",
+ "source": "NOAA National Centers for Environmental Information, Severe Weather Data Inventory: daily counts from the US ground network (Vaisala NLDN)",
+ "url": "https://www.ncei.noaa.gov/products/severe-weather-data-inventory",
+ "licence": "Public summaries of a private network. NOAA's metadata asks only: cite the dataset when used as a source. data.gov lists the inventory as CC0. The single strokes belong to Vaisala and are not open",
+ "licence_url": "https://catalog.data.gov/dataset/severe-weather-data-inventory-swdi",
+ "attribution": "NOAA NCEI Severe Weather Data Inventory, from Vaisala NLDN; processed",
+ "access": "open, no key",
+ "data_from": "1986 in the files; the whole of the Bahamas only from about 2016",
+ "strokes_are": "already a grid, not single strokes: a count per UTC day and 0.1 degree cell, ground lightning only, from a ground network in the United States. NOAA calls them strikes in the files and cloud-to-ground flashes on its web page. The source cells are centred on whole tenths of a degree, so each was shared in quarters among the four cells of this grid that it overlaps (grid.py)",
+ "years_in_grid": 5,
+ "grid_period": "All months, 2022-2026",
+ "found_how": "A neighbour's network, as AGENTS.md suggests. The clue for the United States names NOAA's daily 0.1 degree files; I opened one and looked at how far it reaches: 18.0-51.7 N, 141.5-42.8 W, well beyond the US. No Bahamian source was found. The reach is the catch: draw the whole region by period before trusting it, because the files stop along an arc that has moved over the years (see quality.md)."
+}
