@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "PY": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/PY. No open Paraguayan lightning data was found on 2026-12-28. The weather service's site http://tesai-reka.meteorologia.gov.py/rayos-distribucion-espacial shows average ground strokes 2012-2020 from DMH data, but only for six north-eastern departments, as maps and charts, with no licence. The open data portal https://www.datos.gov.py was down for maintenance."
   }
  }
 }
