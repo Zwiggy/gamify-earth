@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "KE": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/KE. No open Kenyan lightning data was found on 2026-12-28. The Kenya Meteorological Department's site https://meteo.go.ke/ has a map viewer, map rooms, station lists and satellite pictures but no lightning data and no data licence. Searches found no lightning data from Kenya Power, KenGen or the open data portal. Earth Networks' lightning network around Lake Victoria (HIGHWAY project) is said to be archived by NASA; its licence was not checked."
   }
  }
 }
