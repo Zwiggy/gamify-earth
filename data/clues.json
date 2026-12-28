@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "PE": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/PE. No open Peruvian lightning data was found on 2026-12-28. The open data portal https://www.datosabiertos.gob.pe has no lightning data set; SENAMHI shows lightning from the GOES satellites (GLM) in reports and the news, for single storms. SENAMHI's own site https://www.senamhi.gob.pe did not answer that day, so its data pages could not be read: worth a second look."
   }
  }
 }
