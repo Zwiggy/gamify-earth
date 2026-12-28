@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "CM": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/CM. No open Cameroonian lightning data was found on 2026-12-28. The climate observatory ONACC's site https://onacc.cm/en has bulletins and a climate data service but nothing on lightning and no licence; its bulletins report lightning damage, not strokes. No website with data from the weather service (Direction de la Meteorologie Nationale) was found."
   }
  }
 }
