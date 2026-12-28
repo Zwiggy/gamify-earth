@@ -3,7 +3,7 @@ The data is a count per month and 0.05 degree cell, about 3.5 by 5.6 km: 125,763
 
 **Can this see a mast?** Only just. In Finland and Denmark the ground within 300 metres of a tall mast was struck about eight times as often as chance. Spread over a cell of 20 km², that would add about a tenth to the cell's count, and less if cloud strokes, which do not come down the mast, are counted too. So the test asks whether cells that hold a mast have a few per cent more strokes than the cells beside them.
 
-**Method:** add up the strokes in the cells that hold a thing. Then move that set of cells 3 to 9 km in each of twelve directions, never onto another listed structure, and add up again. 1.00 means no different from the cells beside. The ranges (95 %) come from resampling the 228 months. `test.py` does all of it.
+**Method:** add up the strokes in the cells that hold a thing. Then move that set of cells 3 to 9 km in each of fourteen directions, never onto another listed structure, and add up again. 1.00 means no different from the cells beside. The ranges (95 %) come from resampling the 228 months. `test.py` does all of it.
 
 | Cells that hold | Cells | Strokes | By chance | Times chance | Range |
 |---|---|---|---|---|---|
