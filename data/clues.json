@@ -88,6 +88,10 @@
    "difficulty": 1,
    "clue": "Done: see countries/FI."
   },
+  "SD": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/SD. No open Sudanese lightning data was found on 2026-12-28. The Sudan Meteorological Authority's site https://ersad.gov.sd/ showed only 'loading...', so no data section or licence could be read. News stories quote its thunderstorm warnings, not lightning counts. EUMETSAT's MTG Lightning Imager needs an account."
+  },
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
