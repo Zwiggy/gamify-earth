@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "CD": {
+   "difficulty": 2,
+   "clue": "Done: see countries/CD. The world grid used there is fourteen times too low over the Congo; a source from a better network would improve it. FLASHMAP (https://zenodo.org/records/18925362, 0.25 degrees daily, ground strokes, CC BY 4.0) is one: countries/CD/check.py reads it."
   }
  }
 }
