@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "NE": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/NE. No open lightning data from Niger was found on 2026-12-28. The weather service (Direction de la Meteorologie Nationale) publishes bulletins and seasonal forecasts but no lightning data; the address www.meteo-niger.net named in one of its papers now holds a travel blog. ASECNA uses commercial Earth Networks lightning data for aviation, which is not open."
   }
  }
 }
