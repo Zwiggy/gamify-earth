@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "MM": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/MM. No open Myanmar lightning data was found on 2026-12-28. The weather service (DMH, https://www.moezala.gov.mm/) shows forecasts, satellite and radar images but no lightning data and no licence; its 'Data Portal' link http://dmh-cdp.wowspace.org did not answer. A 2015 announcement of a private nationwide lightning network (Earth Networks with Lucky Bird) says nothing of open data."
   }
  }
 }
