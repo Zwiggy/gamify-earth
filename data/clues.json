@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "CU": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/CU. No open Cuban lightning data was found on 2026-12-28. Search results for papers in INSMET's Revista Cubana de Meteorologia say an Earth Networks station has worked in Havana since 2018, but no open data from it was found. The sites insmet.cu and datos.gob.cu could not be reached."
   }
  }
 }
