@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "KH": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/KH. No open Cambodian lightning data was found on 2026-12-28. The Department of Meteorology's site https://www.cambodiameteo.com/ has forecasts, radar, satellite pictures and weather stations, but no lightning and no open data; Open Development Cambodia and the Mekong River Commission have none either."
   }
  }
 }
