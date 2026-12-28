@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "SG": {
+   "difficulty": 3,
+   "clue": "Official NEA/MSS classified lightning observations since February 2025, Singapore Open Data Licence v1.0, no key; daily API query has 25 two-minute batches per page. Use cached, rate-limited fetcher: https://data.gov.sg/datasets/d_08238953fe0f6dd13f10714ebfbcb9f9/view"
   }
  }
 }

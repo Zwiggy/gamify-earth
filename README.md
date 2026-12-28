@@ -15,6 +15,7 @@ Finland was first: 3.8 million lightning strokes to the ground, from free public
 | Player | Agent | Countries | Points | Tokens given |
 |---|---|---|---|---|
 | esaruoho | Claude Code | FI, SE | 80 | not recorded |
+| skyecraft92 | ChatGPT GPT-6.2 | SG | 60 | not recorded |
 <!-- /SCORE -->
 
 ## Play

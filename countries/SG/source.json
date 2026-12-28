@@ -1,0 +1,12 @@
+{
+ "country": "SG",
+ "source": "National Environment Agency / Meteorological Service Singapore Lightning Detection System (LDS)",
+ "url": "https://data.gov.sg/datasets/d_08238953fe0f6dd13f10714ebfbcb9f9/view",
+ "licence": "Singapore Open Data Licence v1.0",
+ "licence_url": "https://data.gov.sg/open-data-licence",
+ "attribution": "NEA/MSS Lightning Observation via data.gov.sg, 2026-12-28, Singapore Open Data Licence v1.0 (https://data.gov.sg/open-data-licence); processed",
+ "access": "Public API; no account or key needed (public rate limit 6 calls/10 seconds)",
+ "data_from": "February 2025, according to catalogue",
+ "strokes_are": "LDS lightning detections classified G (cloud-to-ground) or C (cloud-to-cloud). One record per distinct observed time/location/type. No inferred current or per-event position error; future grid should include ground detections only. Sample: 500 ground and 500 cloud observations, time-spread within each class (not proportional).",
+ "found_how": "Searched Singapore government open data catalogue for Lightning Observation. API documentation provides date (local SGT calendar day) and paginationToken for historical records. No API key needed under public rate limit. MSS seasonal documentation identifies April–May and October–November as the main lightning periods: https://www.weather.gov.sg/learn_weather_systems/. Tested public page size of 25 two-minute batches; a 61-day season requires approximately 1,769 sequential page requests across days, at least 49 minutes at public limits. Official bulk poll-download file returned 403; no circumvention. See README.md."
+}
