@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "KZ": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/KZ. No open Kazakh lightning data was found on 2026-12-28. Kazhydromet's site https://www.kazhydromet.kz/ru has radar, snow and river maps but no lightning; its station database https://meteo.kazhydromet.kz/database_meteo/ did not answer, so whether it holds thunder days is open. A research network, KazLDN (Institute of Space Techniques and Technologies, Almaty, from 2015), publishes no data that could be found."
   }
  }
 }
