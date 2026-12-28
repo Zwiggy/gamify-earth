@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "UG": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/UG. No open Ugandan lightning data was found on 2026-12-28. UNMA is said to run eleven weather stations with lightning sensors for early warnings, but no published data or licence was found; its new site https://meteo.mwe.go.ug/ did not answer. Worth trying again there."
   }
  }
 }

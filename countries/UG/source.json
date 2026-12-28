@@ -1,0 +1,15 @@
+{
+ "country": "UG",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The whole country inside the project's border is covered: the land, Uganda's parts of Lakes Victoria, Albert and Edward, and Lake Kyoga",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py and test.py also read WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28 for open lightning data from the Uganda National Meteorological Authority (UNMA), the power companies and Ugandan open data portals. The old UNMA site https://www.unma.go.ug/ only says it has moved to https://meteo.mwe.go.ug/ , which did not answer within 30 seconds on two tries, so its pages could not be read. Search results (a PreventionWeb news item; its page answered 403) say UNMA has eleven automatic weather stations with total lightning sensors on mobile phone masts, six from a Lake Victoria pilot and five bought through a UNDP project, used for early warnings; nothing found says their data is published or under what licence. A 2020 conference abstract from Uganda's Geological Survey and Mines, read on Vaisala's site (https://www.vaisala.com/sites/default/files/documents/The%20First%20Lightning%20Research%20Infrastructure%20in%20Uganda.pdf), describes a lightning incident database from field work, not located strokes, and is marked 'Restricted'. The Uganda Bureau of Statistics lists census, survey and SDG portals, none with weather or lightning data (search summary). A UNESCO Uganda document counts lightning incidents from Department of Meteorology data, as a table, not strokes (search summary). ACLE shows GLD360 maps of Uganda as pictures, with no data file (search summary). A 2021 preprint used NASA's TRMM LIS satellite flashes 1998-2013, not a Ugandan source. Earth Networks' network around Lake Victoria (HIGHWAY project) is not Ugandan and its archive pages could not be read in the Tanzania pull request. So the map comes from the world grid FLASHMAP: ground strokes only, daily, 2019-2025."
+}
