@@ -1,0 +1,15 @@
+{
+ "country": "UZ",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km north-south and 19 to 22 km east-west at Uzbekistan's latitudes), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The whole country inside the project's border is covered, the two small exclaves in Kyrgyzstan included",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py also reads WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28, in English, Russian and Uzbek ('молния', 'грозопеленгация', 'гроза', 'чақмоқ'), for open lightning data from the weather service Uzhydromet, the grid company National Electric Grid of Uzbekistan, universities and the national open data portal. Uzhydromet's monitoring portal https://data.meteo.uz/ (CC BY-SA 3.0 badge) offers current weather, radar, satellite pictures, station data and climate counts such as rainy days, frost dates and hot days, but no lightning or thunderstorm product; its Meteo API needs an application sent by e-mail, which was not done. Uzhydromet's open data page on gov.uz (https://gov.uz/ru/hydromet/pages/ochiq-ma-lumotlar_) answered 403 Forbidden; search summaries list climate and weather data and a list of weather stations there, nothing on lightning. Searches of the open data portal (data.egov.uz, and the old olddata.gov.uz, which holds a list of Uzhydromet's stations) found no lightning set. Reports on Uzhydromet's modernization (UNDP 2026 on radiosondes, automatic stations and X-band radars; a World Bank road map of 2022; a WMO paper of 2014, seen as search summaries) do not mention lightning sensors. A search on the grid company found only an environmental report and a Tashkent State Technical University paper on lightning current monitoring at wind turbines, not located strokes. So the map comes from the world grid FLASHMAP, as for Kazakhstan and Paraguay: ground strokes only, daily, 0.25 degrees, 2019-2025."
+}
