@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "ET": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ET. No open Ethiopian lightning data was found on 2026-12-28. The weather institute's data policy https://www.ethiomet.gov.et/data-policy sells data on request, mostly on paper, and forbids passing it on; it does not mention lightning. A search summary says its station network master plan includes a 12-station lightning network; nothing found says it was built or that its data is open."
   }
  }
 }

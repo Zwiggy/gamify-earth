@@ -1,0 +1,15 @@
+{
+ "country": "ET",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The whole country inside the project's border is covered",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py and test.py also read WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28 for open lightning data from the Ethiopian Meteorology Institute (EMI, earlier the National Meteorological Agency), the power company Ethiopian Electric Power and open data portals. EMI's data policy page https://www.ethiomet.gov.et/data-policy says data is asked for in writing from its Data Management and Dissemination Department, is paid for in advance, is mostly given on paper, and may not be passed to a third party; it names no licence and does not mention lightning. A search summary of an EMI station network master plan (https://www.ethiomet.gov.et/documents/5/1640597436.pdf, not opened here) says it has a section on a lightning detector network of 12 stations, with tables of detection efficiency; nothing found says such a network was built or that its data is published. For Ethiopian Electric Power, only maps of the grid and dams were found (energydata.info, World Bank data catalogue) and a research paper on unexplained line faults that used the company's own fault records, which are not public. GAPS.md points to EUMETSAT's MTG Lightning Imager; its Data Store needs an account, so it was not used. So the map comes from the world grid FLASHMAP, as for Paraguay and Zambia: ground strokes only, daily, 2019-2025."
+}
