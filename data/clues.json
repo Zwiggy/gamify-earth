@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "TZ": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/TZ. No open Tanzanian lightning data was found on 2026-12-28. The weather service's site https://www.meteo.go.tz/ has forecasts, warnings and bulletins but no lightning data and no data licence. Earth Networks' lightning network around Lake Victoria (HIGHWAY project) is said to be archived by NASA's GHRC for a box from 12 S to 4 N, 26 to 40 E; its pages could not be read and its licence was not checked."
   }
  }
 }
