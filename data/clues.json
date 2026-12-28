@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "GA": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/GA. No open Gabonese lightning data was found on 2026-12-28: no website of the weather service (DGM) came up, and its WMO entry lists only a warning feed and a forecast page. EUMETSAT's MTG Lightning Imager covers Gabon, but its Data Store needs an account."
   }
  }
 }
