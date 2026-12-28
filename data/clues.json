@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "MZ": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/MZ. No open Mozambican lightning data was found on 2026-12-28. The weather service INAM (https://inam.gov.mz/) has a data request form and a WIS2 box with station observations only. It has lightning sensors through a 2018 partnership with Earth Networks, but no open archive of their strokes was found."
   }
  }
 }
