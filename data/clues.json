@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "MG": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/MG. No open lightning data from Meteo Madagascar was found on 2026-12-28: https://www.meteomadagascar.mg/ has forecasts, warnings and rainfall maps, and gives weather data on request. The Indian Ocean Commission is buying it a lightning detection system (https://fr.allafrica.com/stories/202611160788.html); if its data is ever opened, read the licence and compare it with the map."
   }
  }
 }
