@@ -55,6 +55,10 @@
    "difficulty": 2,
    "clue": "Environment Canada publishes lightning density every 10 minutes on a 2.5 km grid, Open Government Licence. It may only keep recent files, so someone has to collect or ask for the archive: https://eccc-msc.github.io/open-data/msc-data/lightning/readme_lightning_en"
   },
+  "PG": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/PG. No open lightning data from Papua New Guinea itself was found on 2026-12-28: the National Weather Service's site http://www.pngmet.gov.pg/ has forecasts, rainfall data and satellite pictures but no lightning page, and no network run by the power company or a university turned up. If one appears, compare it with the map."
+  },
   "BR": {
    "difficulty": 2,
    "clue": "INPE publishes a 0.25 degree table of ground lightning density, Creative Commons Attribution. It is built from satellite data: https://dados.gov.br/dados/conjuntos-dados/descargas-atmosfericas-ng"

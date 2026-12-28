@@ -1,0 +1,15 @@
+{
+ "country": "PG",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The box (140.5 to 156.25 E, 12 to 1 S) holds every one of the 26 rings of the project's border for Papua New Guinea: the mainland, New Britain, New Ireland, Bougainville, Manus and the small islands",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py also reads WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28 for open lightning data from Papua New Guinea. The National Weather Service's site http://www.pngmet.gov.pg/ has forecasts, aviation reports, rainfall data and satellite pictures, but no lightning page, no data download and no licence. Searches for a lightning network run by PNG Power, a university or the government found none. The one study found, 'Analysis of Lightning Activity Variations over Papua New Guinea' by Sekere, Pereira and Anduwan of the PNG University of Technology (an abstract marked 'Restricted', hosted by Vaisala: https://www.vaisala.com/sites/default/files/documents/Analysis%20of%20Lightning%20Activity%20Variations%20over%20Papua%20New%20Guinea.pdf), used satellite flashes (OTD/LIS, 1998-2016), not a national network. So the map comes from the world grid FLASHMAP, as for Brazil: ground strokes only, daily, 0.25 degrees, 2019-2025."
+}
