@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "LU": {
+   "difficulty": 2,
+   "clue": "Done: see countries/LU. A national source with single strokes would be better than the German grid used there."
   }
  }
 }

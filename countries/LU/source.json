@@ -1,0 +1,14 @@
+{
+ "country": "LU",
+ "source": "Deutscher Wetterdienst (DWD, Germany's weather service), Monthly lightning climatology for central Europe, from the LINET ground network of nowcast GmbH",
+ "url": "https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://www.dwd.de/copyright",
+ "attribution": "Deutscher Wetterdienst (DWD), LINET data, CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2007",
+ "strokes_are": "already a grid, not single strokes: the number of strokes per month in each 0.05 degree cell, from a ground network. The data set does not say whether cloud strokes are counted; the numbers, about 8 per km2 a year, suggest they are, so every row is marked unknown and the map shows all of them. The source cells are centred on multiples of 0.05 degrees, so each count was shared among the cells of this grid it overlaps: whole, half or a quarter (grid.py)",
+ "years_in_grid": 19,
+ "grid_period": "All months, 2007-2025",
+ "found_how": "Luxembourg's open data portal, data.public.lu, has no data set for the words foudre, lightning, Blitz or orage (searched 2026-12-28); the weather service MeteoLux was not asked. Germany's weather service publishes a lightning grid for 5-15 E, 46-56 N in its climate section, and Luxembourg lies wholly inside it: opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ . When a small country has nothing, look at how far its neighbour's grid reaches."
+}
