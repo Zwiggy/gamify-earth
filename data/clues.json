@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "ES": {
+   "difficulty": 2,
+   "clue": "Lit from the WGLC climatology grid: see countries/ES. Better point data exists but needs an account: EUMETSAT MTG Lightning Imager flashes, CC BY 4.0. AEMET OpenData has only the latest lightning map image behind a free API key; Meteocat XDDE (Catalonia, token) and MeteoGalicia (Galicia, 7 days) are regional only."
   }
  }
 }
