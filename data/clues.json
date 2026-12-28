@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "SG": {
+   "difficulty": 3,
+   "clue": "Done for 2026: see countries/SG. Singapore's own network is open on data.gov.sg, back to 31 January 2025, no key needed: https://api-open.data.gov.sg/v2/real-time/api/weather?api=lightning&date=YYYY-MM-DDTHH:MM:SS (25 two-minute batches per request). A year takes about six hours without a key. Next: add 2025, and compare with a second network."
   }
  }
 }
