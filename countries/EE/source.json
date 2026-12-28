@@ -1,0 +1,15 @@
+{
+ "country": "EE",
+ "source": "Finnish Meteorological Institute (FMI), open data. Estonia's two sensors belong to the same Nordic network (NORDLIS), processed at FMI",
+ "url": "https://en.ilmatieteenlaitos.fi/open-data",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://en.ilmatieteenlaitos.fi/open-data-licence",
+ "attribution": "Finnish Meteorological Institute, CC BY 4.0",
+ "access": "open, no key",
+ "data_from": "1998",
+ "strokes_are": "single strokes with coordinates and a stated position error; cloud and ground separated, but few cloud strokes were recorded before 2009; measured from the ground",
+ "years_in_grid": 22,
+ "grid_period": "May to September, 2005-2026",
+ "close_up_period": "May to September, 2014-2026",
+ "found_how": "Followed the clue: Finland's fetch.py with the box moved to 21.5-28.4 E, 57.4-59.9 N. Also looked for an Estonian source, in Estonian. The Environment Agency (ilmateenistus.ee, keskkonnaportaal.ee) shows the last two hours of lightning on a map but offers no file or documented API, and the national portal andmed.eesti.ee has no lightning data set. The agency's own page says the network's data is not free of charge, while FMI's open service gives the same strokes under CC BY 4.0; quality.md says more."
+}
