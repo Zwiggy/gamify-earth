@@ -18,6 +18,7 @@ Checked 2026-12-28. The map covers the whole country, from a world grid: ground 
 - **Days are UTC days.** Namibia's clocks are two hours ahead of UTC, so a storm between midnight and 2 am local time falls on the day before.
 - **No positions, no times of day, no currents** are used. The file also holds mean peak currents per cell, not used here.
 - `sample.csv` holds 1,000 strokes drawn at random from 2025 out of what `fetch.py` writes for its box, which is a rectangle around Namibia, so some rows are in Angola, Zambia, Botswana, South Africa or the sea. Each row sits at its cell's centre at the start of its UTC day.
+- **The end of 2025 may be short in the source.** Doing Zambia from the same file showed that November and December 2025 hold about half the strokes of any earlier year there, while WGLC does not drop. Over Namibia the sign is weak: November 2025 is low (0.27 strokes per km²) but so was November 2021 (0.26; the other years 0.40 to 0.73), December 2025 is ordinary (0.64, earlier Decembers 0.46 to 1.06), and WGLC's share of this grid in the two months together is the highest of the seven years (0.115, earlier 0.031 to 0.082). The two months hold 3.5 % of the seven-year total, so the map would change little if they are short.
 
 **Not checked:** how many strokes the network misses, and the grid against any Namibian data. No Namibian lightning data with a readable licence was found (see `source.json`).
 

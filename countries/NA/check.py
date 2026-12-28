@@ -112,3 +112,9 @@ for j in np.where((W >= 21) & (W < BOX[2]))[0]:
     wide = sum(any(p.contains_point((W[j] + .125, y)) for p in rings) for y in fy) * .005 * 111.19
     out.append(f'{W[j] + .125:.3f} E: {int(na[:, j].sum())} cells, {wide:.0f} km')
 print('the Zambezi strip, by 0.25 degree column east of 21 E (centre: cells inside, width in km):', '; '.join(out))
+
+# Late 2025: the source has far fewer strokes over Africa from late October 2025 than in any other year (found while doing Zambia).
+print('LATE 2025. this grid, strokes per km2 in November by year:', [round(float(x), 2) for x in f[:, 10].sum(1) / area], '| December:', [round(float(x), 2) for x in f[:, 11].sum(1) / area])
+print('WGLC, November by year:', [round(float(x), 3) for x in g[:, 10].sum(1) / area], '| December:', [round(float(x), 3) for x in g[:, 11].sum(1) / area])
+print('WGLC as a share of this grid in November and December together, by year:', [round(float(x), 3) for x in g[:, 10:].sum((1, 2)) / f[:, 10:].sum((1, 2))])
+print('November and December 2025 as a share of all seven years of this grid:', round(float(f[6, 10:].sum() / f.sum()), 3))
