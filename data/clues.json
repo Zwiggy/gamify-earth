@@ -19,7 +19,7 @@
   },
   "*": {
    "difficulty": 3,
-   "clue": "No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528"
+   "clue": "No national source found yet. Look for the weather service, the power company or a university network. Fallback: the WGLC world grid, CC BY-SA 4.0, https://zenodo.org/doi/10.5281/zenodo.4774528 . Besides 0.5 degrees it has a monthly file at 5 arc-minutes (9 km), 2010-2025; countries/VE has scripts for it: change the box and the country code. Read countries/VE/quality.md first: the scale is too low and the season is flattened."
   }
  },
  "countries": {
@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "VE": {
+   "difficulty": 2,
+   "clue": "Done: see countries/VE. A Venezuelan ground network with single strokes would be better than the world grid used there."
   }
  }
 }
