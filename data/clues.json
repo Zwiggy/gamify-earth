@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "BW": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/BW. No open lightning data from Botswana was found on 2026-12-28. The Department of Meteorological Services takes requests for climatological data on a form (https://www.gov.bw/environmental-management/request-climatological-data; its certificate had expired when tried), and no lightning network or data set of its own, or of the power company BPC, was found. South Africa's SALDN may reach into Botswana, but its data is given on request, with no open licence found."
   }
  }
 }
