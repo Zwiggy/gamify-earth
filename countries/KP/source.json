@@ -1,0 +1,12 @@
+{
+  "country": "KP",
+  "source": "NASA GHRC DAAC — Quality Controlled Lightning Imaging Sensor (LIS) on International Space Station (ISS) Science Data V3",
+  "url": "https://doi.org/10.5067/LIS/ISSLIS/DATA114",
+  "licence": "U.S. government works (public data, as specified in NASA's dataset catalogue; cite NASA GHRC DAAC; no endorsement implied)",
+  "licence_url": "https://www.usa.gov/government-works",
+  "attribution": "NASA GHRC DAAC, ISS LIS Quality Controlled Science Data V3, DOI 10.5067/LIS/ISSLIS/DATA114 (source identified; observations not fetched)",
+  "access": "Open/public data; free Earthdata Login required for actual files. CMR metadata is anonymous. Registration failed on 2026-12-28. No authentication bypass attempted.",
+  "data_from": "2017-03-01 to 2023-11-16 (completed mission)",
+  "strokes_are": "Optical flash centroids from the ISS, not individual ground strokes. The sensor detects total lightning and does not distinguish ground/cloud, so use unknown. Footprint-scale rather than mast-scale resolution. Do not infer zero lightning from unsampled orbit coverage.",
+  "found_how": "Searched in Korean for 북한 낙뢰 관측 자료 and checked KMA's public latitude/longitude search; cross-border detections exist, but redistribution permission for that dataset was not confirmed. Switched to NASA ISS LIS V3, whose public catalogue specifies a U.S. government works licence and coverage to 55 degrees latitude. Anonymous CMR granule query for KP's bounding box and May–September 2022 succeeded; actual file access requires Earthdata Login. See research.md and discover.py."
+}

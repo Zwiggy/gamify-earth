@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "KP": {
+   "difficulty": 3,
+   "clue": "NASA ISS LIS V3 covers North Korea (2017–2023): https://doi.org/10.5067/LIS/ISSLIS/DATA114 . Public metadata works; free Earthdata Login required for files (registration failed on 2026-12-28). KMA sees across the border but its dataset reuse permission needs confirmation. See countries/KP/research.md."
   }
  }
 }
