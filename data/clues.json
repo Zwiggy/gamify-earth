@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "ZM": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ZM. No open Zambian lightning data was found on 2026-12-28. The weather service's data request form https://zmd.gov.zm/data-request/ offers rainfall, temperatures and pressure, not lightning, and states no licence. ACLE's GLD360 maps of Africa are pictures for personal use only. The weather service uses EUMETSAT's MTG Lightning Imager, whose Data Store needs an account."
   }
  }
 }

@@ -1,0 +1,32 @@
+# Zambia: how good is the data?
+Checked 2026-12-28. The map covers the whole country, from a world grid: ground strokes per day and 0.25 degree cell (FLASHMAP, from Vaisala's GLD360 network), 2019-2025. No open Zambian data could be found to judge it against (see `source.json`), so it is checked against itself and against a second world grid, WGLC (WWLLN network). `check.py` does all of it.
+
+- **Nothing is missing from the file.** The file is 2,187,188,969 bytes and its MD5 sum matches the one Zenodo lists. All 2,557 days are there. The counts are whole numbers and none is negative. No cell inside the country is empty over the seven years.
+- **But the end of 2025 looks too low.** Zambia has 5.80 strokes per km² in 2025, against 7.52 to 9.01 in the six years before. The drop is in November and December 2025: 0.84 and 0.74 per km², about half of any earlier November (1.42 to 2.27) or December (1.40 to 2.14). WGLC does not drop: it has 0.137 and 0.112 in November and December 2025, more than any earlier November (0.040 to 0.113) and within the range of earlier Decembers (0.055 to 0.182). So WGLC's share of this grid jumps to 0.11 in 2025, from 0.05 to 0.08 before. The whole box read, which takes in parts of the neighbours, drops the same way (6.48 in 2025, 8.34 to 9.88 before; WGLC 0.72, 0.50 to 0.71 before). This looks like strokes missing from the source late in 2025, not like weather, but it cannot be proved from here. The map keeps 2025, so the last season counts less than it should.
+- **Quiet days look real, not like gaps.** On 915 days there was no ground stroke anywhere in Zambia. The dry season is quiet in both grids: May to September hold 1.2 % of the year's strokes here (0.2, 0, 0, 0.1 and 0.9 %), and 0.5 % in WGLC. The busiest day had 190,622 strokes (20 December 2023); the most in one cell on one day was 9,084.
+- **The amount:** 41.1 million ground strokes in seven years, 7.79 per km² per year, over 1,003 quarter-degree cells (753,118 km²). The middle cell has 7.57; one cell in twenty has under 4.41 and one in twenty over 11.89. The busiest cells are in the far north-west by the borders with Angola and the Congo (11.4 S 24.1 E, 17.6 per km² per year; 11.1 S 24.1 E, 16.7) and around Lake Mweru (9.6 S 28.9 E, 16.7; 9.1 S 28.6 E, 15.5; 9.1 S 29.6 E, 15.2). The darkest are just west of Lusaka (15.4 S 28.1 E, 2.92), on the eastern border (12.4 S 33.4 E, 2.96) and south-west of Lusaka towards Lake Kariba (16.4 S 27.1 E, 3.16; 15.6 S 27.1 E, 3.24). WGLC finds the same dark cells: four of its five quietest cells are within about 100 km of Lusaka, and the fifth is the one on the eastern border.
+- **The pattern holds from year to year.** Each single year's map correlates 0.72 to 0.87 with the seven-year map.
+- **The second world grid sees the same map, at about a fourteenth of the scale.** WGLC has 0.56 strokes per km² per year against 7.79 here, a share of 0.05 to 0.08 by year before 2025 (0.11 in 2025). Over the 1,003 cells the two maps correlate 0.92 (0.79 to 0.90 by year).
+- **WGLC grows while this grid does not.** WGLC goes from 0.46 per km² in 2019 to 0.60 to 0.66 in 2022-2025; this grid has no such rise. Whether one network gained sensors or the other lost some cannot be told from here.
+- **The season agrees, unlike over the Congo.** Both grids are busiest from November to March and nearly silent from May to September. The 84 monthly totals correlate 0.87. In each region the busiest month is the same in both, except the north-west (November here, December in WGLC). But WGLC catches less of the start of the season: its share of this grid is 0.02 in October and 0.05 in November, against 0.08 to 0.09 from December to February. So WGLC puts more of the year into December to February (0.52 to 0.73 by region, against 0.41 to 0.61 here).
+- **No region is seen much worse by one network.** WGLC's share of this grid by region, 2019-2025:
+
+| Region (by cell centre) | Cells | FLASHMAP per km² a year | WGLC per km² a year | Share |
+|---|---|---|---|---|
+| The north (Luapula, Northern; north of 12 S, east of 28 E) | 250 | 8.36 | 0.62 | 0.075 |
+| The Copperbelt and centre (26.5-30.5 E, 12-15.25 S) | 182 | 6.82 | 0.47 | 0.069 |
+| The north-west (west of 26.5 E, north of 14 S) | 129 | 9.93 | 0.76 | 0.077 |
+| The west, Barotseland (west of 25.5 E, south of 14 S) | 189 | 8.66 | 0.61 | 0.070 |
+| The east and the Luangwa valley (east of 30.5 E, south of 12 S) | 101 | 7.14 | 0.54 | 0.075 |
+| The south, Kafue and the Zambezi valley (the rest) | 152 | 5.52 | 0.36 | 0.065 |
+
+  Half of all cells have a share between 0.064 and 0.078. The lowest shares (0.041 to 0.048) are in the dark south-centre around and south of Lusaka, the highest (0.096 to 0.122) mostly in the far north by the south end of Lake Tanganyika. Over the cells, the share goes up a little with this grid's density (correlation 0.31) and towards the north (0.38). So WGLC makes the dark south a bit darker and the bright north a bit brighter than this grid does; both agree on where it is dark and bright. Over the Congo WGLC caught 5 to 10 % of FLASHMAP's strokes; here it is 5 to 8 % before 2025, about the same.
+- **Coarse.** A source cell is about 28 km. Shared out on this project's grid the map shows blocks of two or three cells. Nothing can be said about single towns, hills or rivers. `grid.py` keeps the 0.1 degree cells whose centre is in the country, so its total (41.3 million) is a little different from the 41.1 million counted here on whole 0.25 degree cells.
+- **Seven years.** One day can hold 190,000 strokes, so one season can change a cell's total.
+- **Days are UTC days,** two hours behind Zambia's clocks. A storm just before 2 am local time falls on the day before.
+- **No positions, no times of day, no currents** are used. The file also holds mean peak currents per cell, not used here.
+- `sample.csv` holds 1,000 strokes drawn at random from 2025 out of what `fetch.py` writes for its box, which is a rectangle around Zambia, so some rows are in the Congo, Angola, Namibia, Botswana, Zimbabwe, Mozambique, Malawi or Tanzania. Each row sits at its cell's centre at the start of its UTC day.
+
+**Not checked:** how many strokes the network misses, why late 2025 is low, and the grid against any Zambian data. No open Zambian lightning data was found (see `source.json`).
+
+FLASHMAP: Vrije Universiteit Amsterdam and University of East Anglia, CC BY 4.0, https://zenodo.org/records/18925362 . WGLC: Kaplan and Lau, CC BY-SA 4.0, https://doi.org/10.5281/zenodo.20277101 .
