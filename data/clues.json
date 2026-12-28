@@ -49,7 +49,7 @@
   },
   "BE": {
    "difficulty": 3,
-   "clue": "The weather institute describes its BELLS lightning data (from 1998, CC BY 4.0) but says it is not publicly available yet. Ask, or watch: https://opendata.meteo.be"
+   "clue": "BELLS catalogue exists but no public bulk archive confirmed. DMI cross-border API has CC BY 4.0 downloads without a key; verified Belgian coverage north of 50°N in 2024/2025 only: https://www.dmi.dk/friedata/dokumentation/lightning-data-api"
   },
   "CA": {
    "difficulty": 2,

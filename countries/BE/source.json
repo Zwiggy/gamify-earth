@@ -1,0 +1,15 @@
+{
+ "country": "BE",
+ "source": "Danish Meteorological Institute (DMI) lightning observations",
+ "url": "https://opendataapi.dmi.dk/v2/lightningdata/collections/observation/items",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "terms_url": "https://www.dmi.dk/friedata/dokumentation/terms-of-use",
+ "attribution": "Danish Meteorological Institute (DMI), CC BY 4.0, processed",
+ "access": "Open; no registration or API key",
+ "data_from": "DMI archive from 2002; Belgian coverage verified only for sampled seasons",
+ "strokes_are": "One triangulated DMI observation, not expanded by reported multiplicity; 0/1 ground, 2 cloud; signed kA when supplied; no per-event location error. Ground observations only in grid. DMI is a regional network centred on Denmark, not BELLS; its Belgian detection completeness is unknown. No observations south of 50°N returned despite full bounding-box requests; the southern portion is unobserved.",
+ "years_in_grid": 2,
+ "grid_period": "May–September 2024 and 2025 (DMI, north of 50°N only)",
+ "found_how": "Belgium's own BELLS catalogue describes detailed observations (https://data.europa.eu/data/datasets/rmi_dataset_lightning?locale=en), but its distribution only points to the RMI open-data portal, not a confirmed public bulk archive; see quality.md. Followed the neighbouring DMI observation API, whose records can reach Belgium. Reused the exact already-cached Netherlands query for the overlapping northern/eastern tile, then requested the complementary west and south tiles, partitioning boundaries to avoid duplicates. No new account or key. DMI documentation: https://www.dmi.dk/friedata/dokumentation/lightning-data; authentication: https://www.dmi.dk/friedata/dokumentation/authentication."
+}
