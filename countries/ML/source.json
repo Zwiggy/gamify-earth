@@ -1,0 +1,15 @@
+{
+ "country": "ML",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The whole country inside the project's border is covered",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py also reads WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28, in French and English, for open lightning data from Mali's weather service (Mali-Météo, Agence Nationale de la Météorologie), the power company EDM (Energie du Mali) and a national open data portal. The Mali-Météo site https://www.malimeteo.ml/ has bulletins, warnings, rainfall, satellite images and a 'Données et outils' menu (interactive map, data request, stations, WIS2, Data Library, AgDataHub Mali), but no lightning page, no open data section and no licence. Its WIS2 record in the WMO catalogue (https://wis2-gdc.weather.gc.ca/collections/wis2-discovery-metadata/items/urn:wmo:md:ml-malimeteo:2yhv9z) is hourly SYNOP station observations (temperature, rain, pressure, wind and so on), no lightning. A news story (apanews.net, 2026) says Mali-Météo received new satellite reception equipment; the page answered 403, so it was not read. No Malian open data portal with weather data, and nothing from EDM, was found; the Humanitarian Data Exchange has Mali data sets but none on lightning. No Malian lightning network or archive was found. So the map comes from the world grid FLASHMAP, as for Paraguay and Angola: ground strokes only, daily, 2019-2025."
+}

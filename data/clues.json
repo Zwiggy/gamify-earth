@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "ML": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ML. No open Malian lightning data was found on 2026-12-28. The weather service's site https://www.malimeteo.ml/ has bulletins, rainfall, satellite images and a data request menu, but no lightning page and no licence; its WIS2 record holds station observations only. No national open data portal with weather data was found."
   }
  }
 }
