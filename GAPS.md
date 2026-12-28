@@ -1,6 +1,6 @@
 # Dark countries
 
-Built by `tools/build_board.py`; do not edit by hand. 2 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
+Built by `tools/build_board.py`; do not edit by hand. 3 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
 
 | Code | Country | Level now | Difficulty | Clue |
 |---|---|---|---|---|
@@ -124,7 +124,6 @@ Built by `tools/build_board.py`; do not edit by hand. 2 of 237 countries and ter
 | PM | Saint Pierre and Miquelon | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see most of the Americas. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
 | VC | Saint Vincent and the Grenadines | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see most of the Americas. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
 | SM | San Marino | 0 Dark | Medium | Try the national weather service's open data page first. Fallback: EUMETSAT's MTG Lightning Imager satellite covers Europe. Its Data Store needs an account, and the licence has to be checked. |
-| SN | Senegal | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | SL | Sierra Leone | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | SX | Sint Maarten | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see most of the Americas. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
 | SK | Slovakia | 0 Dark | Medium | Try the national weather service's open data page first. Fallback: EUMETSAT's MTG Lightning Imager satellite covers Europe. Its Data Store needs an account, and the licence has to be checked. |

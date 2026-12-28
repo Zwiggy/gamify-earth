@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "SN": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/SN. No open Senegalese lightning data was found on 2026-12-28. The weather service ANACIM's site https://www.anacim.sn/ has forecasts, climate bulletins, a Maproom and a form to request weather data, but no lightning page and no licence. No national open data portal with weather data was found."
   }
  }
 }
