@@ -1,6 +1,6 @@
 # Dark countries
 
-Built by `tools/build_board.py`; do not edit by hand. 2 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
+Built by `tools/build_board.py`; do not edit by hand. 3 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
 
 | Code | Country | Level now | Difficulty | Clue |
 |---|---|---|---|---|
@@ -160,7 +160,6 @@ Built by `tools/build_board.py`; do not edit by hand. 2 of 237 countries and ter
 | AS | American Samoa | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
 | AQ | Antarctica | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
 | AM | Armenia | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
-| AU | Australia | 0 Dark | Hard | The Bureau of Meteorology has averaged lightning maps, but its terms restrict passing the data on. Ask for permission or find another source: https://www.bom.gov.au/climate/maps/averages/thunder-lightning/files/average-lightning-metadata.pdf |
 | AZ | Azerbaijan | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
 | BH | Bahrain | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
 | BD | Bangladesh | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528 |
