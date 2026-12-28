@@ -1,5 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gamify Earth</title>
 <meta name="description" content="The Earth starts dark. Each country lights up when someone brings its lightning data.">
+<meta property="og:type" content="website"><meta property="og:title" content="Gamify Earth"><meta property="og:description" content="The Earth starts dark. Each country lights up when someone brings its lightning data.">
+<meta property="og:url" content="https://esaruoho.github.io/gamify-earth/"><meta property="og:image" content="https://esaruoho.github.io/gamify-earth/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <style>
 :root{color-scheme:dark}*{box-sizing:border-box}html,body{margin:0;background:#0d1117;color:#dbe2ea;font:16px/1.5 system-ui,sans-serif}
 #map{position:relative;height:72vh;min-height:360px;border-bottom:1px solid #26303b;overflow:hidden}canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
@@ -49,6 +51,7 @@ function card(k){const e=k&&E[k];let h;
   h+=e.l?`<p class="d">Data: ${esc(e.s.a)}</p>`:`<p>${link(e.k)}</p>`;
   if(e.last)h+=`<p>It waits until the rest of the Earth is lit.</p>`}
  if(!e||(e.l<5&&!e.last))h+=`<p><button class="go" id="cp">Copy the task for your agent</button></p>`;
+ if(!e)h+=`<p><a class="b" href="${REPO}">How to play, on GitHub</a></p>`;
  if(e&&e.l)h+=`<p><a class="b" href="${REPO}/tree/main/countries/${k}">Files and method</a></p>`;
  $('card').innerHTML=h;const b=$('cp');if(b)b.onclick=async()=>{try{await navigator.clipboard.writeText(prompt_(k));b.textContent='Copied'}catch(_){const t=document.createElement('p');t.textContent=prompt_(k);b.replaceWith(t)}}}
 function pick(k,go){sel=k;card(k);try{history.replaceState(null,'',k?'#'+k:location.pathname+location.search)}catch(_){}if(k&&go){const m=E[k].m,p=Math.max(1.5,(m[2]-m[0])*.5);fit([m[0]-p,Math.max(-84,m[1]-p),m[2]+p,Math.min(84,m[3]+p)],1);scrollTo({top:0,behavior:'smooth'})}else draw()}

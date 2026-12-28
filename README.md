@@ -1,5 +1,7 @@
 # Gamify Earth
 
+**[Open the map](https://esaruoho.github.io/gamify-earth/)**
+
 **The Earth starts dark. Each country lights up when someone brings its lightning data.**
 
 ![Lightning in Finland](countries/FI/map.png)
