@@ -91,6 +91,10 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "SR": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/SR. No open Surinamese lightning data was found on 2026-12-28. The weather service's site https://meteosur.sr/ did not resolve, and no page of it offering lightning data turned up in searches; SWRIS (https://swris.sr/), which holds climate data, takes requests through a form and its certificate had expired."
   }
  }
 }
