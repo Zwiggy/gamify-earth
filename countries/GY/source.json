@@ -1,0 +1,15 @@
+{
+ "country": "GY",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The whole country inside the project's border is covered",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py also reads WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28, in English (Guyana's official language), for open lightning data from Guyana's Hydrometeorological Service (Hydromet), the power company Guyana Power and Light and a national open data portal. The Hydromet site https://hydromet.gov.gy/ (and www.) did not answer within 25 seconds, three tries, so its pages could not be read. The search found no page of Hydromet that offers lightning data or maps, and no lightning network in Guyana: news stories describe its manual and automatic weather stations and a Doppler radar at Timehri (2009), and Hydromet's warnings name lightning as a hazard, nothing more. No mention of lightning data from Guyana Power and Light was found. data.gov.gy does not exist (the name does not resolve). The nearest regional record found is STARNET data from Cayenne, French Guiana, May to June 2015 only, in the NCAR archive: not the whole country, not open to fetch. So the map comes from the world grid FLASHMAP, as for Brazil and Paraguay: ground strokes only, daily, 2019-2025."
+}
