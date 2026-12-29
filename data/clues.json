@@ -203,6 +203,10 @@
   "MN": {
    "difficulty": 3,
    "clue": "Done from a world grid: see countries/MN. No open Mongolian lightning data was found on 2026-12-28: the weather service's sites https://namem.gov.mn/en and https://weather.gov.mn have forecasts, radar and a hazard page but no lightning data, and a December 2026 preprint says Mongolia has no domestic lightning location network. Thunder days from the weather stations would be the first thing to compare the map with, if they become open."
+  },
+  "PG": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/PG. No open lightning data from Papua New Guinea itself was found on 2026-12-28: the National Weather Service's site http://www.pngmet.gov.pg/ has forecasts, rainfall data and satellite pictures but no lightning page, and no network run by the power company or a university turned up. If one appears, compare it with the map."
   }
  }
 }
