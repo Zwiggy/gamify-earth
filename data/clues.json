@@ -291,6 +291,10 @@
   "ML": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/ML. No open Malian lightning data was found on 2026-12-28. The weather service's site https://www.malimeteo.ml/ has bulletins, rainfall, satellite images and a data request menu, but no lightning page and no licence; its WIS2 record holds station observations only. No national open data portal with weather data was found."
+  },
+  "GT": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/GT. No open Guatemalan lightning data was found on 2026-12-28. The weather service INSIVUMEH https://insivumeh.gob.gt/ shows a map of where its lightning sensors are (Sensores Remotos, 'Mapa con ubicacion de red de rayos'), but no stroke data, download or licence; its online data requests do not offer lightning. A regional Central American network (AECID, EU funds, built by DTN) counts Guatemala's weather service among its beneficiaries; no public data or licence for it was found. datos.gob.gt answered 403."
   }
  }
 }
