@@ -48,6 +48,16 @@ python3 tools/draw_map.py XX --ground                              # needs groun
 python3 tools/draw_map.py XX --close-up 61.0068 25.5234 4 "Name"   # needs close-up.csv and close_up_period
 ```
 
+## Make it sharp
+Only if you have single strikes with coordinates, and the network says how exact each position is. People who zoom in then see squares of 1 or 2 km:
+```
+python3 tools/make_fine.py XX 1 "May to September, 2014-2025" 12 5-9 strokes-2014.csv strokes-2015.csv ...
+python3 tools/build_board.py
+```
+It writes `docs/fine/XX.png` and `countries/XX/fine.json`. Strikes whose stated error is bigger than a square are left out, and the script makes up for places where more of them are left out. Use 2 km if there are under 3 counted strikes per square. Look at the picture: circles, stripes and straight edges are faults, not lightning. This gives no points, but say it in your credit.
+
+One bright square means little. In Finland and Sweden, single squares that were busy in the odd years were no busier than others in the even years (correlation 0.02, once the wider pattern is taken out). The wider pattern, 10 km and up, does repeat (0.56 and 0.61).
+
 ## Make it live
 If the source is a running service with dated strikes, needs no key and lets web pages read it (`Access-Control-Allow-Origin: *`), add it to `NETS` in `docs/live.js`. New strikes then appear on the map by themselves. This gives no points, but say it in your credit. Keep the requests few: ask only for what is new.
 

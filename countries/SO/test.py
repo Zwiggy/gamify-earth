@@ -63,7 +63,7 @@ def inside(rings):
     return m.reshape(X.shape)
 
 
-land = np.any([inside(b['rings']) for b in BORDERS.values()], axis=0)
+land = np.any([inside(b['rings']) for c, b in BORDERS.items() if c != 'XS'], axis=0)
 sl = inside([somaliland.ring()]) & ~land
 sea = ~land & ~sl
 so = inside(BORDERS['SO']['rings'])

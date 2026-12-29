@@ -1,0 +1,23 @@
+{
+ "country": "FI",
+ "square_km": 1.0,
+ "period": "May to September, 2014-2025",
+ "years": 12.0,
+ "strikes_counted": 1550635,
+ "strikes_left_out": 563401,
+ "left_out_because": "stated position error over 1 km",
+ "middle_error_km": 0.4,
+ "strikes_per_square": 4.8,
+ "empty_squares_percent": 5.6,
+ "cells_left_coarse": [],
+ "box": [
+  20.6,
+  59.8,
+  31.6,
+  70.1
+ ],
+ "pixels": [
+  518,
+  1133
+ ]
+}

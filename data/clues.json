@@ -318,7 +318,7 @@
   },
   "SO": {
    "difficulty": 2,
-   "clue": "Done from a world grid: see countries/SO. No open Somali lightning data was found on 2026-12-28. The weather service's site https://meteosomalia.so/ has forecasts, a map viewer and station lists, but no lightning data and no data licence; FAO SWALIM's site https://www.faoswalim.org/ gave a server error. The project's border for Somalia leaves out Somaliland, so the map does too."
+   "clue": "Done from a world grid: see countries/SO. No open Somali lightning data was found on 2026-12-28. The weather service's site https://meteosomalia.so/ has forecasts, a map viewer and station lists, but no lightning data and no data licence; FAO SWALIM's site https://www.faoswalim.org/ gave a server error. The project's border for Somalia leaves out Somaliland, which has its own entry (countries/XS)."
   },
   "KP": {
    "difficulty": 3,
@@ -327,6 +327,14 @@
   "SG": {
    "difficulty": 3,
    "clue": "Done for 2026: see countries/SG. Singapore's own network is open on data.gov.sg, back to 31 January 2025, no key needed: https://api-open.data.gov.sg/v2/real-time/api/weather?api=lightning&date=YYYY-MM-DDTHH:MM:SS (25 two-minute batches per request). A year takes about six hours without a key. Next: add 2025, and compare with a second network."
+  },
+  "XS": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/XS. No open data from inside was found on 2026-12-29."
+  },
+  "XN": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/XN. A Turkish sensor stands there, but no open archive was found on 2026-12-29."
   }
  }
 }

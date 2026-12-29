@@ -1,0 +1,23 @@
+{
+ "country": "LV",
+ "square_km": 1.0,
+ "period": "May to September, 2014-2026",
+ "years": 13.0,
+ "strikes_counted": 530950,
+ "strikes_left_out": 228832,
+ "left_out_because": "stated position error over 1 km",
+ "middle_error_km": 0.6,
+ "strikes_per_square": 8.3,
+ "empty_squares_percent": 0.6,
+ "cells_left_coarse": [[281, 562]],
+ "box": [
+  21.0,
+  55.6,
+  28.2,
+  58.1
+ ],
+ "pixels": [
+  438,
+  275
+ ]
+}

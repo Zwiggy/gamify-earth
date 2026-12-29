@@ -73,3 +73,5 @@ in the grid.
 - **Not possible with this data:** the exact point struck. A few
   hundred metres is the best to expect, and only for the best-located
   strokes.
+
+**A round patch in the south with poor positions (added 2026-12-29, when the 1 km map was made).** Within 12 km of 54.25 N 24.50 E there are as many strikes as around it (about 10 per km² against 9, 2014-2026). But hardly any has a stated position error of 1 km or less: 0 to 5 % in the years 2015 to 2024 and 15 % in 2025. 20 to 30 km away it is 36 to 70 %. The middle error there was 2 to 6.5 km up to 2021 and has been 1.8 km since. Why is not known. It does not show on the 0.1 degree map. The 1 km map keeps the big squares there, 24 of them.

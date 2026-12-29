@@ -1,0 +1,23 @@
+{
+ "country": "SE",
+ "square_km": 1.0,
+ "period": "May to September, 2015-2026",
+ "years": 12.0,
+ "strikes_counted": 1346429,
+ "strikes_left_out": 208674,
+ "left_out_because": "stated position error over 1 km",
+ "middle_error_km": 0.4,
+ "strikes_per_square": 3.0,
+ "empty_squares_percent": 17.7,
+ "cells_left_coarse": [],
+ "box": [
+  11.1,
+  55.3,
+  24.2,
+  69.1
+ ],
+ "pixels": [
+  680,
+  1518
+ ]
+}

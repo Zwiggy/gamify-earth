@@ -34,13 +34,13 @@ def inside(rings):
 
 
 so = inside(BORDERS['SO']['rings'])
-anyc = np.any([inside(b['rings']) for b in BORDERS.values()], axis=0)
+anyc = np.any([inside(b['rings']) for c, b in BORDERS.items() if c != 'XS'], axis=0)
 sl = inside([somaliland.ring()]) & ~anyc
 sea = ~anyc & ~sl                                            # cells whose centre is in no country and not in Somaliland
 area = KM2[so].sum()
 d = n[:, so].astype(float)                                   # day x cell, inside the country
 print('PART 1. cells with their centre inside Somalia\'s border:', int(so.sum()), '| their area, km2:', round(area), '| cells in the box read inside Somaliland\'s rough outline:', int(sl.sum()), round(KM2[sl].sum()), 'km2')
-over = so & np.any([inside(b['rings']) for c, b in BORDERS.items() if c != 'SO'], axis=0)
+over = so & np.any([inside(b['rings']) for c, b in BORDERS.items() if c not in ('SO', 'XS')], axis=0)
 print('cells inside Somalia\'s border that are also inside another country\'s border:', int(over.sum()))
 cs = so.sum(1)
 print('cells per row of quarter degrees, from south to north:', [int(x) for x in cs[cs > 0]])

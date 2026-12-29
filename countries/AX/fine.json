@@ -1,0 +1,23 @@
+{
+ "country": "AX",
+ "square_km": 2.0,
+ "period": "May to September, 2014-2026",
+ "years": 13.0,
+ "strikes_counted": 1904,
+ "strikes_left_out": 129,
+ "left_out_because": "stated position error over 2 km",
+ "middle_error_km": 0.2,
+ "strikes_per_square": 7.5,
+ "empty_squares_percent": 3.6,
+ "cells_left_coarse": [],
+ "box": [
+  19.5,
+  59.9,
+  21.1,
+  60.5
+ ],
+ "pixels": [
+  45,
+  36
+ ]
+}

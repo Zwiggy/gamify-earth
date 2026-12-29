@@ -1,5 +1,5 @@
 """Rebuild the game board from the files: docs/board.js, GAPS.md and the scores in README.md. Standard library only."""
-import csv, json, math, os, re
+import csv, hashlib, json, math, os, re
 from common import BORDERS, CELL, LEVELS, ROOT, country_folders, folder, level, load
 C = load(ROOT + '/data/clues.json')
 REPO = 'https://github.com/esaruoho/gamify-earth'
@@ -31,6 +31,10 @@ for cc, b in BORDERS.items():
         o = sorted(den); lo, hi = o[len(o) // 50], o[int(len(o) * .995)]
         e['g'] = [v for (x, y, _), t in zip(R, den) for v in (x, y, round(99 * min(1, max(0, (t - lo) / ((hi - lo) or 1)))))]
         e['t'] = sum(v for *_, v in R)
+    if os.path.exists(folder(cc) + '/fine.json') and os.path.exists(f'{ROOT}/docs/fine/{cc}.png'):
+        f = load(folder(cc) + '/fine.json')                                # the sharp map (tools/make_fine.py)
+        v = hashlib.md5(open(f'{ROOT}/docs/fine/{cc}.png', 'rb').read()).hexdigest()[:8]
+        e['f'] = dict(b=f['box'], km=f['square_km'], p=f['period'], out=f['strikes_left_out'], n=f['strikes_counted'], v=v, c=[v for xy in f['cells_left_coarse'] for v in xy])
     out[cc] = e
 
 people = {}

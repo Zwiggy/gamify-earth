@@ -1,0 +1,16 @@
+{
+ "country": "XS",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 by 27 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. Nothing here comes from inside the country",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. The checks also read WGLC (Kaplan and Lau, CC BY-SA 4.0); nothing from it is in the map.",
+ "found_how": "A search on 2026-12-29 found no weather service or open lightning data from inside Somaliland, only forecast sites. FLASHMAP covers it evenly, as it does Somalia (countries/SO), whose map leaves Somaliland out.",
+ "coverage_note": "Somaliland has its own entry because the border file draws it on its own."
+}

@@ -1,0 +1,23 @@
+{
+ "country": "SG",
+ "square_km": 1.0,
+ "period": "1 January to 27 December 2026",
+ "years": 1.0,
+ "strikes_counted": 15658,
+ "strikes_left_out": 0,
+ "left_out_because": "nothing left out: the network states no position error",
+ "middle_error_km": null,
+ "strikes_per_square": 30.9,
+ "empty_squares_percent": 0.0,
+ "cells_left_coarse": [],
+ "box": [
+  103.6,
+  1.2,
+  104.1,
+  1.5
+ ],
+ "pixels": [
+  56,
+  33
+ ]
+}

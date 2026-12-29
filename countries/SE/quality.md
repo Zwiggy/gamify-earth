@@ -10,3 +10,5 @@ Checked 2026-12-29, on every day file from 1 January 2012 to 28 December 2026.
 - **Season.** The map covers May to September, about 99 % of the ground strokes on land.
 - **Not checked:** how many strokes are missed. The dark mountains in the north-west may be partly that.
 - **Not possible with this data:** the exact point struck. A few hundred metres is the best to expect.
+
+**The 1 km map (added 2026-12-29).** Zoom in on the site to see it. It counts 1,346,429 ground strikes, May to September, 2015-2026, whose stated position error is 1 km or less, and leaves out 208,674 (13 %). The share kept is between 0.8 and 0.9 everywhere (by degree of latitude), and the map makes up for the difference. On average a square has 3.0 strikes and 18 % have none. So single squares are mostly chance: odd years against even years, their correlation is 0.02 once the wider pattern is taken out. The wider pattern repeats, at 0.61.

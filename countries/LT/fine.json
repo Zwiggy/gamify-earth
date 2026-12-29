@@ -1,0 +1,23 @@
+{
+ "country": "LT",
+ "square_km": 1.0,
+ "period": "May to September, 2014-2026",
+ "years": 13.0,
+ "strikes_counted": 458065,
+ "strikes_left_out": 200233,
+ "left_out_because": "stated position error over 1 km",
+ "middle_error_km": 0.5,
+ "strikes_per_square": 7.1,
+ "empty_squares_percent": 3.2,
+ "cells_left_coarse": [[244, 539], [245, 539], [246, 539], [247, 539], [244, 540], [245, 540], [246, 540], [247, 540], [248, 540], [243, 541], [244, 541], [245, 541], [246, 541], [247, 541], [243, 542], [244, 542], [245, 542], [246, 542], [247, 542], [243, 543], [244, 543], [245, 543], [246, 543], [247, 543]],
+ "box": [
+  20.9,
+  53.8,
+  26.8,
+  56.5
+ ],
+ "pixels": [
+  375,
+  297
+ ]
+}
