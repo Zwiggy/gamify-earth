@@ -163,6 +163,10 @@
   "CD": {
    "difficulty": 2,
    "clue": "Done from the WGLC world grid: see countries/CD. A national source with single strokes would be better."
+  },
+  "NA": {
+   "difficulty": 2,
+   "clue": "Done from the FLASHMAP world grid: see countries/NA. A national source with single strokes would be better."
   }
  }
 }
