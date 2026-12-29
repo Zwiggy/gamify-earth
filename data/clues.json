@@ -299,6 +299,10 @@
   "ET": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/ET. No open Ethiopian lightning data was found on 2026-12-28. The weather institute's data policy https://www.ethiomet.gov.et/data-policy sells data on request, mostly on paper, and forbids passing it on; it does not mention lightning. A search summary says its station network master plan includes a 12-station lightning network; nothing found says it was built or that its data is open."
+  },
+  "NE": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/NE. No open lightning data from Niger was found on 2026-12-28. The weather service (Direction de la Meteorologie Nationale) publishes bulletins and seasonal forecasts but no lightning data; the address www.meteo-niger.net named in one of its papers now holds a travel blog. ASECNA uses commercial Earth Networks lightning data for aviation, which is not open."
   }
  }
 }
