@@ -103,6 +103,10 @@
   "VE": {
    "difficulty": 2,
    "clue": "Done: see countries/VE. A Venezuelan ground network with single strokes would be better than the world grid used there."
+  },
+  "AO": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/AO. No open Angolan lightning data was found on 2026-12-28. The weather service INAMET's site http://inamet.gov.ao/ao/ has forecasts, bulletins and climate normals but no lightning data and no open data section; news says INAMET showed a thunderstorm warning system in 2024, made with Brazil's storm and lightning monitoring centre, with no published data."
   }
  }
 }
