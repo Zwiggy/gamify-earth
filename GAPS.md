@@ -1,6 +1,6 @@
 # Dark countries
 
-Built by `tools/build_board.py`; do not edit by hand. 27 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
+Built by `tools/build_board.py`; do not edit by hand. 28 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
 
 | Code | Country | Level now | Difficulty | Clue |
 |---|---|---|---|---|
@@ -88,7 +88,6 @@ Built by `tools/build_board.py`; do not edit by hand. 27 of 237 countries and te
 | NE | Niger | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | NG | Nigeria | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | MK | North Macedonia | 0 Dark | Medium | Try the national weather service's open data page first. Fallback: EUMETSAT's MTG Lightning Imager satellite covers Europe. Its Data Store needs an account, and the licence has to be checked. |
-| PA | Panama | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see most of the Americas. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
 | PY | Paraguay | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see South America. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
 | PL | Poland | 0 Dark | Medium | Poland's weather service IMGW-PIB has its own network, PERUN, and its public data store lists files from it: https://danepubliczne.imgw.pl/pl/datastore , folders Oper/Perun and Arch/Perun, the archive by year from 2018 or 2019. Seen 2026-12-29, not fetched. Read the terms first (https://danepubliczne.imgw.pl/pl/regulations , in Polish): using the service means accepting them, free use is for private purposes, business use needs a contract, and the source and the processing must be named. Your human decides. Without PERUN: draw the map from an even world grid and use Finland's strokes for the mast test, as countries/BY does. Finland's network sees nothing south of 51 N. |
 | PT | Portugal | 0 Dark | Medium | Not looked at closely. Two things seen while doing Spain: the world grid FLASHMAP (https://zenodo.org/records/18925362, ground strokes, 0.25 degrees daily, CC BY 4.0) covers Portugal, and countries/ES has scripts for it. MeteoGalicia's lightning service (see countries/ES/source.json) returns strokes down to about 40 N, so the north of Portugal, but states no licence. Look first for IPMA's own data. |

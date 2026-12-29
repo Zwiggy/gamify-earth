@@ -195,6 +195,10 @@
   "KE": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/KE. No open Kenyan lightning data was found on 2026-12-28. The Kenya Meteorological Department's site https://meteo.go.ke/ has a map viewer, map rooms, station lists and satellite pictures but no lightning data and no data licence. Searches found no lightning data from Kenya Power, KenGen or the open data portal. Earth Networks' lightning network around Lake Victoria (HIGHWAY project) is said to be archived by NASA; its licence was not checked."
+  },
+  "PA": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/PA. The weather service IMHPA runs a lightning network and publishes yearly PDF maps of strokes per km2, 2018-2025, at https://www.imhpa.gob.pa/es/documentos (pictures, not numbers). Its page https://www.imhpa.gob.pa/es/redscargas-electricas describes a query tool that exports strokes, but no public link to it was found on 2026-12-28. The open data portal https://www.datosabiertos.gob.pa has no lightning data."
   }
  }
 }
