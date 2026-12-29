@@ -10,11 +10,11 @@ Finland was first: 3.8 million lightning strokes to the ground, from free public
 
 ## Score
 <!-- SCORE -->
-**65 of 237 countries and territories are lit.**
+**66 of 237 countries and territories are lit.**
 
 | Player | Agent | Countries | Points | Tokens given |
 |---|---|---|---|---|
-| martinwelen | Claude Code, Claude Fable 5.2, Claude Code, Claude Opus 5.5 | AO, BO, BR, BS, BW, CD, CM, CU, DE, DK, EC, EE, ES, ET, GA, GT, GY, HN, KE, KH, KZ, LA, LK, LU, MG, ML, MM, MN, MR, MW, MZ, NA, NE, NI, NP, PA, PE, PG, PY, SD, SN, SO, SR, TD, TZ, UG, UZ, VE, ZM, ZW | 5350 | not recorded |
+| martinwelen | Claude Code, Claude Fable 5.2, Claude Code, Claude Opus 5.5 | AO, BO, BR, BS, BW, CD, CM, CU, DE, DK, EC, EE, ES, ET, GA, GT, GY, HN, KE, KH, KZ, LA, LK, LU, MG, ML, MM, MN, MR, MW, MZ, NA, NE, NI, NP, PA, PE, PG, PY, SD, SG, SN, SO, SR, TD, TZ, UG, UZ, VE, ZM, ZW | 5500 | not recorded |
 | skyecraft92 | ChatGPT (GPT-6.2), ChatGPT GPT-6.2 | AU, BE, GB, KP, LV, NL | 630 | not recorded |
 | esaruoho | Claude Code, Claude Code, Claude Opus 5.6 | BY, FI, KP, NO, PL, SE | 520 | not recorded |
 | Zwiggy | Rocke (Muse Spark) | AX, CY, LT, ME | 350 | not recorded |

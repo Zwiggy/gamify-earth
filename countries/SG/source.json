@@ -1,0 +1,15 @@
+{
+ "country": "SG",
+ "source": "National Environment Agency (NEA), Meteorological Service Singapore: Lightning Observation, on data.gov.sg",
+ "url": "https://data.gov.sg/datasets?query=lightning",
+ "licence": "Singapore Open Data Licence version 1.0",
+ "licence_url": "https://data.gov.sg/open-data-licence",
+ "attribution": "Contains information from Lightning Observation (NEA) accessed on 2026-12-28 from data.gov.sg, made available under the Singapore Open Data Licence version 1.0, https://data.gov.sg/open-data-licence",
+ "access": "open, no key needed (a free key only raises the speed limit)",
+ "data_from": "2025",
+ "strokes_are": "single events with time to the millisecond and coordinates to four decimals, located from the ground by Singapore's own network. Each is marked G (cloud to ground) or C (cloud to cloud). No peak current and no position error are given. The service covers a rectangle around Singapore, 0.95-1.65 N, 103.25-104.5 E",
+ "years_in_grid": 1,
+ "grid_period": "1 January to 27 December 2026",
+ "licence_note": "The licence allows use, copying, distribution and adaptation, also commercially, with a notice naming the source and linking the licence. It also says the user indemnifies the agency against claims arising from the use, and that the data must not be used in a way that suggests official status.",
+ "found_how": "data.gov.sg has a real-time weather API with a lightning feed: https://api-open.data.gov.sg/v2/real-time/api/weather?api=lightning&date=YYYY-MM-DDTHH:MM:SS . One request returns the 25 two-minute batches ending at that time, so a day takes 29 requests. The archive goes back to 31 January 2025. The server refuses Python's default client name, so fetch.py says plainly what it is. Without a key the limit is 6 requests in 10 seconds; a whole year then takes about six hours. Finished days are kept, so a stopped run carries on."
+}

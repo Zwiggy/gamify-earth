@@ -323,6 +323,10 @@
   "KP": {
    "difficulty": 3,
    "clue": "NASA ISS LIS V3 covers North Korea (2017–2023): https://doi.org/10.5067/LIS/ISSLIS/DATA114 . Public metadata works; free Earthdata Login required for files (registration failed on 2026-12-28). KMA sees across the border but its dataset reuse permission needs confirmation. See countries/KP/research.md."
+  },
+  "SG": {
+   "difficulty": 3,
+   "clue": "Done for 2026: see countries/SG. Singapore's own network is open on data.gov.sg, back to 31 January 2025, no key needed: https://api-open.data.gov.sg/v2/real-time/api/weather?api=lightning&date=YYYY-MM-DDTHH:MM:SS (25 two-minute batches per request). A year takes about six hours without a key. Next: add 2025, and compare with a second network."
   }
  }
 }
