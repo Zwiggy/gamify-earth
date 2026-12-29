@@ -91,6 +91,14 @@
   "SE": {
    "difficulty": 1,
    "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+  },
+  "ES": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ES. Single strokes for the whole country are not open. Andalusia's are (countries/ES/andalusia.py). Galicia's MeteoGalicia serves strokes with no key but states no licence; if someone gets that settled, the north-west can be checked too."
+  },
+  "PT": {
+   "difficulty": 2,
+   "clue": "Not looked at closely. Two things seen while doing Spain: the world grid FLASHMAP (https://zenodo.org/records/18925362, ground strokes, 0.25 degrees daily, CC BY 4.0) covers Portugal, and countries/ES has scripts for it. MeteoGalicia's lightning service (see countries/ES/source.json) returns strokes down to about 40 N, so the north of Portugal, but states no licence. Look first for IPMA's own data."
   }
  }
 }
