@@ -1,6 +1,6 @@
 # Dark countries
 
-Built by `tools/build_board.py`; do not edit by hand. 31 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
+Built by `tools/build_board.py`; do not edit by hand. 32 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
 
 | Code | Country | Level now | Difficulty | Clue |
 |---|---|---|---|---|
@@ -18,7 +18,6 @@ Built by `tools/build_board.py`; do not edit by hand. 31 of 237 countries and te
 | BM | Bermuda | 0 Dark | Medium | NOAA's daily 0.1 degree files of the US ground network reach here: https://www.ncei.noaa.gov/pub/data/swdi/database-csv/v2/ (18.0-51.7 N, no key). Read countries/BS/quality.md first: the files stop along an arc that has moved over the years, the network fades with distance from the United States, and whole weeks are missing. Compare with the WGLC world grid, which also comes at 5 arc-minutes: https://zenodo.org/doi/10.5281/zenodo.4774528 |
 | BA | Bosnia and Herzegovina | 0 Dark | Medium | Try the national weather service's open data page first. Fallback: EUMETSAT's MTG Lightning Imager satellite covers Europe. Its Data Store needs an account, and the licence has to be checked. |
 | BW | Botswana | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
-| BR | Brazil | 0 Dark | Medium | INPE publishes a 0.25 degree table of ground lightning density, Creative Commons Attribution. It is built from satellite data: https://dados.gov.br/dados/conjuntos-dados/descargas-atmosfericas-ng |
 | VG | British Virgin Islands | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see most of the Americas. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
 | BG | Bulgaria | 0 Dark | Medium | Try the national weather service's open data page first. Fallback: EUMETSAT's MTG Lightning Imager satellite covers Europe. Its Data Store needs an account, and the licence has to be checked. |
 | BF | Burkina Faso | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |

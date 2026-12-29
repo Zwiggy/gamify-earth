@@ -57,7 +57,7 @@
   },
   "BR": {
    "difficulty": 2,
-   "clue": "INPE publishes a 0.25 degree table of ground lightning density, Creative Commons Attribution. It is built from satellite data: https://dados.gov.br/dados/conjuntos-dados/descargas-atmosfericas-ng"
+   "clue": "Done from a world grid: see countries/BR. INPE's own open map (a 0.25 degree table of average ground lightning, estimated from the TRMM satellite) could not be read on 2026-12-28: https://dados.gov.br/dados/conjuntos-dados/descargas-atmosfericas-ng is drawn by a script and its API asks for a token, and the catalogue record https://data.inpe.br/geonetwork/srv/api/records/5ea5ae5a-8b1d-4a0c-a8fc-067bda964569 answered 502. When it answers, read its licence and compare it with the map. No open archive of single strokes from INPE's BrasilDAT network was found."
   },
   "KR": {
    "difficulty": 2,
