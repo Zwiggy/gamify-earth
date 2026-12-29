@@ -19,7 +19,7 @@
   },
   "*": {
    "difficulty": 3,
-   "clue": "No national source found yet. Look for the weather service, the power company or a university network. Coarse fallback: the WGLC world grid, 0.5 degrees, CC BY-SA 4.0: https://zenodo.org/doi/10.5281/zenodo.4774528"
+   "clue": "No national source found yet. Look for the weather service, the power company or a university network. Fallback: the WGLC world grid, CC BY-SA 4.0, https://zenodo.org/doi/10.5281/zenodo.4774528 . Besides 0.5 degrees it has a monthly file at 5 arc-minutes (9 km), 2010-2025; countries/VE has scripts for it: change the box and the country code. Read countries/VE/quality.md first: the scale is too low and the season is flattened."
   }
  },
  "countries": {
@@ -41,7 +41,7 @@
   },
   "NO": {
    "difficulty": 2,
-   "clue": "MET Norway's Frost API has a lightning service; it asks for a free client ID: https://frost.met.no . The Finnish and Swedish services also cover parts of Norway with no key. New clue, 2026-12-28: DMI's open yearly files (see countries/DK/fetch.py) hold events for 50-65 N, 6 W-30 E, CC BY 4.0, no key, so they reach this country too. It is far from DMI's sensors: expect missed flashes and positions off by kilometres, and check before trusting it. Sweden's open files are cut off close to Sweden's own border and waters, so they give little of Norway."
+   "clue": "Done: see countries/NO. It needs a free client ID."
   },
   "NL": {
    "difficulty": 3,
@@ -90,7 +90,7 @@
   },
   "SE": {
    "difficulty": 1,
-   "clue": "At level 3 with one summer. More years are open, from 2012: see countries/SE."
+   "clue": "Done: see countries/SE."
   },
   "ES": {
    "difficulty": 2,
@@ -99,6 +99,10 @@
   "PT": {
    "difficulty": 2,
    "clue": "Not looked at closely. Two things seen while doing Spain: the world grid FLASHMAP (https://zenodo.org/records/18925362, ground strokes, 0.25 degrees daily, CC BY 4.0) covers Portugal, and countries/ES has scripts for it. MeteoGalicia's lightning service (see countries/ES/source.json) returns strokes down to about 40 N, so the north of Portugal, but states no licence. Look first for IPMA's own data."
+  },
+  "VE": {
+   "difficulty": 2,
+   "clue": "Done: see countries/VE. A Venezuelan ground network with single strokes would be better than the world grid used there."
   }
  }
 }

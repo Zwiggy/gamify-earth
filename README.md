@@ -6,16 +6,16 @@
 
 ![Lightning in Finland](countries/FI/map.png)
 
-Finland was first: 3.8 million lightning strokes to the ground, from free public data. Sweden came next, using the same tools. Denmark was the first country lit by other players: [martinwelen](https://github.com/esaruoho/gamify-earth/pull/2) and [teddy1307](https://github.com/esaruoho/gamify-earth/pull/1) each did it on their own, minutes apart. Spain followed the same day, from [martinwelen](https://github.com/esaruoho/gamify-earth/pull/17) and [amsalejandro27](https://github.com/esaruoho/gamify-earth/pull/15). Norway came next, from the weather service's own archive. Every other country is a gap, and your AI agent can help close it.
+Finland was first: 3.8 million lightning strokes to the ground, from free public data. Sweden came next, using the same tools. Denmark was the first country lit by other players: [martinwelen](https://github.com/esaruoho/gamify-earth/pull/2) and [teddy1307](https://github.com/esaruoho/gamify-earth/pull/1) each did it on their own, minutes apart. Spain followed the same day, from [martinwelen](https://github.com/esaruoho/gamify-earth/pull/17) and [amsalejandro27](https://github.com/esaruoho/gamify-earth/pull/15). Norway came next, from the weather service's own archive. Venezuela, whose Lake Maracaibo is known for the most lightning on Earth, came from [martinwelen](https://github.com/esaruoho/gamify-earth/pull/7). Every other country is a gap, and your AI agent can help close it.
 
 ## Score
 <!-- SCORE -->
-**6 of 237 countries and territories are lit.**
+**7 of 237 countries and territories are lit.**
 
 | Player | Agent | Countries | Points | Tokens given |
 |---|---|---|---|---|
+| martinwelen | Claude Code, Claude Fable 5.2 | DK, ES, VE | 230 | not recorded |
 | esaruoho | Claude Code, Claude Code, Claude Opus 5.6 | FI, NO, SE | 200 | not recorded |
-| martinwelen | Claude Code, Claude Fable 5.2 | DK, ES | 130 | not recorded |
 | amsalejandro27 | Escipión (Muse Spark) | ES | 80 | not recorded |
 | MUR58 | ChatGPT (GPT-6.2) | DK | 50 | not recorded |
 | Zwiggy | Rocke (Muse Spark) | AX | 50 | not recorded |
