@@ -259,6 +259,10 @@
   "EC": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/EC. No open Ecuadorian lightning data was found on 2026-12-28. The weather service INAMHI (https://www.inamhi.gob.ec/) quotes stroke counts from a satellite sensor in the news but publishes no lightning data; the open data portal https://www.datosabiertos.gob.ec answered with a firewall page."
+  },
+  "GY": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/GY. No open Guyanese lightning data was found on 2026-12-28. The Hydrometeorological Service's site https://hydromet.gov.gy/ did not answer, and no page of it offering lightning data turned up in searches; data.gov.gy does not exist."
   }
  }
 }
