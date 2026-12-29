@@ -1,0 +1,15 @@
+{
+ "country": "ZM",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The whole country inside the project's border is covered",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py and test.py also read WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28 for open lightning data from the Zambia Meteorological Department (ZMD), the power company ZESCO and Zambian open data portals. The ZMD site https://zmd.gov.zm/ has forecasts, nowcasting, satellite images, a map viewer and a data request form, but no lightning data. The form https://zmd.gov.zm/data-request/ offers rainfall, temperatures, dew point and air pressure, asks for name, e-mail and organisation, says requests are reviewed, and states no licence; lightning is not on its list. A ZMD presentation on the EUMETSAT site (https://www-cdn.eumetsat.int/files/2026-05/6-%20Zambia_MTG_Weather_Revolution_PDF.pdf, seen only in a search summary) says ZMD uses the MTG satellite's Lightning Imager for storm tracking; that data is EUMETSAT's, its Data Store needs an account, and it was not used. No lightning network run by ZESCO was found: search results only show ZESCO as a partner of ACLE-Zambia, a lightning safety centre. ACLE's page https://aclenet.org/programs/research/detecting-lightning-strikes/worldwide-lightning-detection---gld360.html shows GLD360 stroke density maps of Africa as pictures 'courtesy of Vaisala', with no data files, and allows use 'for the user's personal use only'. A 2023 conference paper, 'Towards a Lightning Detection and Warning System in Zambia' (https://ieomsociety.org/proceedings/2023zambia/96.pdf), used GLD360 data for 2016-2022 according to a search summary; its text could not be read here, and no data file for it was found. No Zambian open data portal with lightning data was found (Open Data for Zambia, zambia.opendataforafrica.org, holds social and economic figures). So the map comes from the world grid FLASHMAP: ground strokes only, daily, 2019-2025."
+}

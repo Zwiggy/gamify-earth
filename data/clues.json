@@ -219,6 +219,10 @@
   "LA": {
    "difficulty": 3,
    "clue": "Done from a world grid: see countries/LA. No open Lao lightning data was found on 2026-12-28. The weather service's address http://www.dmh.gov.la/ did not resolve. A 2013 World Bank and UNISDR report (https://www.uncclearn.org/wp-content/uploads/library/unisdr33.pdf) proposed a lightning detection system for the weather service; no sign was found that one was built. Nothing from the power company EDL or the Mekong River Commission."
+  },
+  "ZM": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ZM. No open Zambian lightning data was found on 2026-12-28. The weather service's data request form https://zmd.gov.zm/data-request/ offers rainfall, temperatures and pressure, not lightning, and states no licence. ACLE's GLD360 maps of Africa are pictures for personal use only. The weather service uses EUMETSAT's MTG Lightning Imager, whose Data Store needs an account."
   }
  }
 }
