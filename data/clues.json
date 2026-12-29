@@ -162,11 +162,11 @@
   },
   "CD": {
    "difficulty": 2,
-   "clue": "Done from the WGLC world grid: see countries/CD. A national source with single strokes would be better."
+   "clue": "Done: see countries/CD. The world grid used there is fourteen times too low over the Congo; a source from a better network would improve it. FLASHMAP (https://zenodo.org/records/18925362, 0.25 degrees daily, ground strokes, CC BY 4.0) is one: countries/CD/check.py reads it."
   },
   "NA": {
    "difficulty": 2,
-   "clue": "Done from the FLASHMAP world grid: see countries/NA. A national source with single strokes would be better."
+   "clue": "Done from a world grid: see countries/NA. No open Namibian lightning data was found on 2026-12-28. The weather service's WMO WIS2 entries are only station reports, and its site https://www.meteona.com/ had an expired certificate. Papers using South Africa's network (SALDN) give its data only on request; nothing found shows it covers Namibia or is open."
   }
  }
 }
