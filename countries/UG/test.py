@@ -7,7 +7,7 @@ usage: python3 test.py FLASHMAP_FILE lakes.geojson WGLC_FILE
   WGLC_FILE      wglc_timeseries_05m_monthly.nc (see check.py); everything is run in it too, as a second opinion
 The data is a count per day and cell of about 28 km, so masts cannot be tested. Things 30 km wide or more can.
 Waters: the cells whose centre is on the water, against the land cells within 100 km. Lake Victoria is taken whole, with its
-parts in Kenya and Tanzania (as in the Tanzania pull request, #42), and with only Uganda's part (the lake cells inside
+parts in Kenya and Tanzania (as in countries/TZ), and with only Uganda's part (the lake cells inside
 Uganda's border). Lakes Albert, Edward and Kyoga (with Lake Kwania, its western arm, which Natural Earth draws apart) are
 taken whole. Lake George is not in Natural Earth's 1:10 million lakes and is smaller than a cell, so it is tested as a place:
 the cells whose centre is within 20 km of a point typed in by hand, against the land cells 50 to 150 km away.

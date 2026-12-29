@@ -263,6 +263,10 @@
   "GY": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/GY. No open Guyanese lightning data was found on 2026-12-28. The Hydrometeorological Service's site https://hydromet.gov.gy/ did not answer, and no page of it offering lightning data turned up in searches; data.gov.gy does not exist."
+  },
+  "TZ": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/TZ. No open Tanzanian lightning data was found on 2026-12-28. The weather service's site https://www.meteo.go.tz/ has forecasts, warnings and bulletins but no lightning data and no data licence. Earth Networks' lightning network around Lake Victoria (HIGHWAY project) is said to be archived by NASA's GHRC for a box from 12 S to 4 N, 26 to 40 E; its pages could not be read and its licence was not checked."
   }
  }
 }
