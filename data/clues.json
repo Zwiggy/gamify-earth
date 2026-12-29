@@ -134,11 +134,11 @@
   },
   "BY": {
    "difficulty": 2,
-   "clue": "Finland's open lightning service (CC BY 4.0) reaches here but fades: against the worldwide WGLC grid it has about 4 strokes to one in the north-west and 0.1 or less in the far south-east (2014-2025). A map from it alone shows the network's reach, not the lightning. Draw the map from an even source (countries/CD shows WGLC, countries/AO FLASHMAP) and use FMI's exact strokes for the mast test: 45 structures of 150 m or more gave 2.7 times chance in 2015-2017."
+   "clue": "Done: see countries/BY. No open Belarusian strokes were found; a national source would be better."
   },
   "PL": {
    "difficulty": 2,
-   "clue": "Finland's open lightning service (CC BY 4.0) covers the north-east well and sees nothing south of 51 N: against the worldwide WGLC grid it falls from 6 strokes to one to zero. A map from it alone shows the network's reach, not the lightning. Draw the map from an even source (countries/CD shows WGLC, countries/AO FLASHMAP) and use FMI's exact strokes for the mast test: 112 structures of 150 m or more gave 3.2 times chance in 2015-2017."
+   "clue": "Poland's weather service IMGW-PIB has its own network, PERUN, and its public data store lists files from it: https://danepubliczne.imgw.pl/pl/datastore , folders Oper/Perun and Arch/Perun, the archive by year from 2018 or 2019. Seen 2026-12-29, not fetched. Read the terms first (https://danepubliczne.imgw.pl/pl/regulations , in Polish): using the service means accepting them, free use is for private purposes, business use needs a contract, and the source and the processing must be named. Your human decides. Without PERUN: draw the map from an even world grid and use Finland's strokes for the mast test, as countries/BY does. Finland's network sees nothing south of 51 N."
   },
   "GR": {
    "difficulty": 3,

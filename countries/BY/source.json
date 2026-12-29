@@ -1,0 +1,15 @@
+{
+ "country": "BY",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. Single strokes for the mast test come from Finland's open service (fmi.py) and are not in the map",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. The mast test uses strokes from the Finnish Meteorological Institute, CC BY 4.0. check.py also reads WGLC (Kaplan and Lau, CC BY-SA 4.0); nothing from it is in the map.",
+ "found_how": "Searched in Russian and English on 2026-12-29 for open lightning data from Belarus's weather service Belhydromet: papers on thunderstorm days and a warnings feed turned up, but no strokes, no network and no open archive. It was one search, not a deep one. Finland's open service reaches Belarus with single strokes, but fades from the north-west to the south-east (quality.md), so a map from it would show the network's reach. So the map comes from an even world grid, and Finland's exact strokes are used for what they are good at: the mast test."
+}
