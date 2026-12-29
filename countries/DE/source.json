@@ -1,0 +1,14 @@
+{
+ "country": "DE",
+ "source": "Deutscher Wetterdienst (DWD), Monthly lightning climatology for central Europe, from the LINET ground network of nowcast GmbH",
+ "url": "https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://www.dwd.de/copyright",
+ "attribution": "Deutscher Wetterdienst (DWD), LINET data, CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2007",
+ "strokes_are": "already a grid, not single strokes: the number of strokes per month in each 0.05 degree cell, from a ground network. The data set does not say whether cloud strokes are counted; the numbers, about 10 per km2 a year, suggest they are, so every row is marked unknown and the map shows all of them. The source cells are centred on multiples of 0.05 degrees, so each count was shared among the cells of this grid it overlaps: whole, half or a quarter (grid.py)",
+ "years_in_grid": 19,
+ "grid_period": "All months, 2007-2025",
+ "found_how": "DWD's open data server has no lightning under weather or observations, and the single strokes are not open. But its climate section (CDC) has a folder of grids for Europe: opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ . Look in a weather service's climate grids as well as in its observations. The files reach 5-15 E, 46-56 N, so they also hold Luxembourg, Liechtenstein, most of Switzerland and parts of the other neighbours."
+}

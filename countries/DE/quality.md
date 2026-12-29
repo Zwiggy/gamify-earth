@@ -1,0 +1,12 @@
+# Germany: how good is the data?
+Checked 2026-12-28. The source is a finished product: one count per month and 0.05 degree cell. The single strokes are not open, so much cannot be checked.
+
+- **What is counted is not stated.** The files say "number of lightning strikes" from the LINET network. Inside Germany that is 10.6 per km² per year. Germany's ground flashes are usually put at 1 to 3 per km², so cloud strokes are almost certainly included. The paper that describes the data set could not be opened by a script and was not read. The map's scale therefore shows all strokes, not strokes to ground.
+- **Years cannot be compared.** Strokes per km² per year inside Germany: 5.7 to 8.4 in 2009-2015, 13.5 to 16.8 in 2016-2019, 8.2 in 2020, 9.9 to 14.7 in 2021-2024, 6.7 in 2025. Denmark's network sees Schleswig-Holstein and Hamburg (53.5-54.8 N, 8.8-11 E) and gives a yardstick: this data set has 2 to 6 times Denmark's events there in 2007-2014, 6 times in 2015, 11 to 25 times in 2016-2019, 3 times in 2020 and 5 to 14 times in 2021-2025. Denmark's network changed too, but not in those steps. So the counting changed, most likely in how much cloud lightning is caught. The map is an average over all of that.
+- **The months agree with a second network.** Within each year, the monthly counts in that northern area follow Denmark's closely (correlation 0.92 to 1.00 in 18 of 19 years; 0.75 in 2015). No month has lightning in one network and none in the other there.
+- **One month looks empty by mistake.** December 2024 is zero everywhere in the file, while Denmark's network recorded 96 events over northern Germany. February 2011 is zero inside Germany too, but Denmark saw one event: that one is real.
+- **Not cut short.** All 228 monthly files from January 2007 to December 2025 are there and unpack cleanly. Nothing for 2026 was published by 28 December 2026; the newest file is dated April 2026.
+- **The east edge is clipped.** The files reach 5-16 E on paper but hold nothing east of 14.975 E. Germany's easternmost corner near Görlitz is cut: the last column of cells on the map is about a quarter too low, and beyond it there is nothing.
+- **No positions, no times.** Only a count per cell and month. A cell is about 3.5 by 5.6 km. Sharing the counts among this project's cells blurs the map by a quarter of a cell.
+- **Season.** 96 % of the strokes fall in May to September.
+- **Not checked:** how many strokes are missed, how exact the positions behind the grid are, and whether the network sees the coasts and the Alps as well as the middle.

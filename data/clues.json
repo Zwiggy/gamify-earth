@@ -107,6 +107,30 @@
   "AO": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/AO. No open Angolan lightning data was found on 2026-12-28. The weather service INAMET's site http://inamet.gov.ao/ao/ has forecasts, bulletins and climate normals but no lightning data and no open data section; news says INAMET showed a thunderstorm warning system in 2024, made with Brazil's storm and lightning monitoring centre, with no published data."
+  },
+  "DE": {
+   "difficulty": 2,
+   "clue": "Done: see countries/DE."
+  },
+  "LU": {
+   "difficulty": 2,
+   "clue": "Germany's weather service publishes a monthly lightning grid, 0.05 degrees, 2007 on, CC BY 4.0, no key, that covers 5-15 E, 46-56 N and so reaches here: https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ . countries/DE has the scripts; change the box and the country code. Read countries/DE/quality.md: cloud strokes are probably counted and the years cannot be compared. A national source with single strokes would be better. Coverage of this country: all of it."
+  },
+  "LI": {
+   "difficulty": 2,
+   "clue": "Germany's weather service publishes a monthly lightning grid, 0.05 degrees, 2007 on, CC BY 4.0, no key, that covers 5-15 E, 46-56 N and so reaches here: https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ . countries/DE has the scripts; change the box and the country code. Read countries/DE/quality.md: cloud strokes are probably counted and the years cannot be compared. A national source with single strokes would be better. Coverage of this country: all of it."
+  },
+  "CH": {
+   "difficulty": 2,
+   "clue": "Germany's weather service publishes a monthly lightning grid, 0.05 degrees, 2007 on, CC BY 4.0, no key, that covers 5-15 E, 46-56 N and so reaches here: https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ . countries/DE has the scripts; change the box and the country code. Read countries/DE/quality.md: cloud strokes are probably counted and the years cannot be compared. A national source with single strokes would be better. Coverage of this country: all but the southern tip, south of 46 N."
+  },
+  "CZ": {
+   "difficulty": 2,
+   "clue": "Germany's weather service publishes a monthly lightning grid, 0.05 degrees, 2007 on, CC BY 4.0, no key, that covers 5-15 E, 46-56 N and so reaches here: https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ . countries/DE has the scripts; change the box and the country code. Read countries/DE/quality.md: cloud strokes are probably counted and the years cannot be compared. A national source with single strokes would be better. Coverage of this country: only the west, up to 15 E."
+  },
+  "AT": {
+   "difficulty": 2,
+   "clue": "Germany's weather service publishes a monthly lightning grid, 0.05 degrees, 2007 on, CC BY 4.0, no key, that covers 5-15 E, 46-56 N and so reaches here: https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ . countries/DE has the scripts; change the box and the country code. Read countries/DE/quality.md: cloud strokes are probably counted and the years cannot be compared. A national source with single strokes would be better. Coverage of this country: only the west, up to 15 E, and north of 46 N."
   }
  }
 }
