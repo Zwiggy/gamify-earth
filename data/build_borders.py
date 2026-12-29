@@ -5,13 +5,13 @@ or makes it more than 5 % too big, its outline comes from the finer 1:10m file i
 import json, math, os, sys
 
 
-def shrink(g):
-    """A country's outer rings, to a hundredth of a degree."""
+def shrink(g, places=2):
+    """A country's outer rings, to a hundredth of a degree (a thousandth for the finer outlines)."""
     rings = []
     for poly in (g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]):
         r = []
         for x, y in (c[:2] for c in poly[0]):
-            q = [round(x, 2), round(y, 2)]
+            q = [round(x, places), round(y, places)]
             if not r or r[-1] != q:
                 r.append(q)
         if len(r) > 3:
@@ -31,10 +31,10 @@ for f in json.load(open(sys.argv[1]))['features']:
         continue
     if cc == 'AU' and p['ADMIN'] != 'Australia':
         continue
-    out[cc] = dict(name=p['ADMIN'], continent=p['CONTINENT'], rings=shrink(g))
+    out[cc] = dict(name={'Aland': 'Åland'}.get(p['ADMIN'], p['ADMIN']), continent=p['CONTINENT'], rings=shrink(g))
 fine = {}
 for f in json.load(open(sys.argv[2]))['features']:
-    fine.setdefault(f['properties'].get('ISO_A2_EH'), []).extend(shrink(f['geometry']))
+    fine.setdefault(f['properties'].get('ISO_A2_EH'), []).extend(shrink(f['geometry'], 3))
 for cc, b in out.items():
     a = km2(fine.get(cc, []))
     if 0 < a < 30000 and not .95 <= km2(b['rings']) / a <= 1.05:

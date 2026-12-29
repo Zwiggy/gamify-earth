@@ -1,20 +1,15 @@
 # Åland: how good is the data?
 Checked 2026-12-29.
 
-The grid is ground strokes in May to September, 2005-2026: 6,860 strokes
-in 19 cells of 0.1 degrees whose centre is inside Åland. In the same
+The grid is ground strokes in May to September, 2005-2026: 7,470 strokes
+in 20 cells of 0.1 degrees whose centre is inside Åland. In the same
 period 5,134 ground strokes and 2,552 cloud strokes were located inside
 Åland's land polygon itself, out of 99,346 strokes in the bounding box
 (which is mostly sea, with edges of Sweden and mainland Finland). The
 grid count is larger than the in-Åland count because archipelago cells
 are mostly water: a cell whose centre lands on an island also collects
 the sea strokes around it. That is the project's cell rule, stated
-plainly; the map is an archipelago map, not a land-only map. One further
-centre-inside cell in the south-east (59.9 N, 20.9 E, 610 strokes) is
-dropped from the grid because the repo's simplified Åland border in
-`data/borders.json` does not reach it and the validator rejects cells
-outside that border's bounding box; the strokes are still in the sample
-and the counts above.
+plainly; the map is an archipelago map, not a land-only map.
 
 **Why the grid starts in 2005.** The FMI archive reaches back to 1998,
 but July probes in the Åland box show the early years are a different

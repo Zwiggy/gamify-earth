@@ -33,7 +33,7 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
 ENDPOINT = "https://opendata.fmi.fi/wfs"
-# west, south, east, north: Lithuania (about 21.8-28.2 E, 57.5-59.7 N) + margin
+# west, south, east, north: Lithuania (about 20.9-26.8 E, 53.9-56.5 N) + margin
 BBOX = "20.7,53.8,27.0,56.6"
 WINDOW = dt.timedelta(days=5)
 

@@ -4,7 +4,7 @@
  "url": "https://en.ilmatieteenlaitos.fi/open-data",
  "licence": "CC BY 4.0",
  "licence_url": "https://en.ilmatieteenlaitos.fi/open-data-licence",
- "attribution": "Lightning data: Finnish Meteorological Institute (NORDLIS network), CC BY 4.0, retrieved 2026-12-29; aggregated into 0.1-degree grid cells",
+ "attribution": "Finnish Meteorological Institute (NORDLIS network), CC BY 4.0",
  "access": "open, no key",
  "data_from": "1998 for the FMI network; cloud/ground separation and sub-kilometre stated errors in the Åland box appear from mid-2004, so the grid starts with the first full season after that change, 2005",
  "strokes_are": "single located strokes with coordinates, from ground sensors; cloud and ground separated; the grid counts ground strokes (every stroke, not flashes: a flash has about 2.2 ground strokes in Åland, measured May-September 2023 and 2025)",

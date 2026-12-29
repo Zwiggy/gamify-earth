@@ -37,7 +37,7 @@
   },
   "LT": {
    "difficulty": 1,
-   "clue": "Finland's weather service also covers this area. Change the box in countries/FI/fetch.py. CC BY 4.0, from 1998. Check how accuracy falls with distance from Finland. From Estonia, 2026-12-28: stated errors were 9-21 km before 2005, about 1 km in 2005-2013 and 0.5 km from 2014, so pick the years with care. countries/EE/fetch.py waits longer after HTTP 429."
+   "clue": "Done: see countries/LT."
   },
   "NO": {
    "difficulty": 2,
@@ -82,7 +82,7 @@
   },
   "AX": {
    "difficulty": 1,
-   "clue": "Finland's weather service also covers this area. Change the box in countries/FI/fetch.py. CC BY 4.0, from 1998."
+   "clue": "Done: see countries/AX."
   },
   "FI": {
    "difficulty": 1,

@@ -1,8 +1,8 @@
 # Lithuania: how good is the data?
 Checked 2026-12-29.
 
-The grid is ground strokes in May to September, 2014-2026: 660,748 strokes
-in 920 cells of 0.1 degrees whose centre is inside Lithuania. In the same
+The grid is ground strokes in May to September, 2014-2026: 658,665 strokes
+in 917 cells of 0.1 degrees whose centre is inside Lithuania. In the same
 period 658,857 ground strokes and 1,602,325 cloud strokes were located
 inside Lithuania itself, out of 3,900,203 strokes in the bounding box
 (which also covers parts of Latvia, Belarus, Poland and Kaliningrad).
