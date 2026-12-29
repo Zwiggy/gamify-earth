@@ -1,0 +1,40 @@
+# Greece: what does lightning prefer?
+Greece is a mainland of mountains (the Pindus spine, Olympus at 2,918 m) wrapped in coast and islands, from the Ionian to the Aegean to Crete. The data is a number per month and 9 km cell, 2010-2025, so masts cannot be tested here. Mountains, coast and islands can: do the high cells get more lightning than the low land, do coastal and island cells get more than inland and mainland, and does the answer change with the season? Summer storms build over the mainland mountains; autumn and winter storms come off the sea. The seasons are tested separately as well as together.
+
+**Method:** the 1,359 cells of the grid are grouped by their mean land elevation (`elevation.csv`, from the Copernicus DEM; see below), coastal cells (part sea, land share under 99 %) are compared with inland cells, and island cells (centre inside any border ring except the largest, mainland ring; 239 cells, Crete and Euboea included) with mainland cells (1,120). Strokes per km² in each elevation band are compared with the lowest band, and each band is shown separately so a pooled "mountains" figure cannot hide where an effect lives. No two bands overlap, so no stroke is counted twice. The ranges (95 %) come from resampling whole years, and separately whole months, 2,000 times. Strokes arrive in storms, so single strokes are not independent; with monthly data the year and the month are the clusters that can be resampled. That is the monthly-data adaptation of resampling whole storm days, and both ranges are shown. `test.py` does all of it. The numbers per km² are about two times too low (quality.md); the ratios do not depend on that.
+
+| Mean elevation of cell | Cells | Strokes per km2 a year | Low cells | Strokes per km2 a year | Times the low land | Range, years resampled | Range, months resampled |
+|---|---|---|---|---|---|---|---|
+| At least 1000 m | 156 | 1.28 | 365 | 1.18 | 1.09 | 0.97-1.24 | 0.92-1.27 |
+| 500 to 1000 m | 392 | 1.28 | 365 | 1.18 | 1.09 | 1.01-1.19 | 0.99-1.20 |
+| 200 to 500 m | 446 | 1.28 | 365 | 1.18 | 1.09 | 1.05-1.12 | 1.05-1.13 |
+| **At least 500 m, pooled, against under 500 m** | 548 | 1.28 | 811 | 1.23 | 1.04 | 0.96-1.14 | 0.93-1.16 |
+| At least 500 m, June to August | 548 | 0.58 | 811 | 0.34 | 1.74 | 1.55-1.97 | 1.54-1.98 |
+| At least 500 m, September to November | 548 | 0.32 | 811 | 0.48 | 0.66 | 0.60-0.74 | 0.60-0.74 |
+| At least 500 m, December to February | 548 | 0.13 | 811 | 0.20 | 0.63 | 0.55-0.70 | 0.56-0.70 |
+| At least 500 m, March to May | 548 | 0.25 | 811 | 0.21 | 1.18 | 0.97-1.49 | 0.98-1.45 |
+| Coastal cells (part sea) against inland cells | 348 | 1.31 | 1011 | 1.23 | 1.06 | 0.93-1.18 | 0.92-1.22 |
+| Coastal against inland, June to August | 348 | 0.22 | 1011 | 0.51 | 0.44 | 0.38-0.50 | 0.37-0.51 |
+| Coastal against inland, September to November | 348 | 0.61 | 1011 | 0.35 | 1.74 | 1.65-1.85 | 1.55-1.92 |
+| Coastal against inland, December to February | 348 | 0.28 | 1011 | 0.13 | 2.19 | 1.89-2.56 | 1.94-2.52 |
+| Island cells against mainland cells | 239 | 1.28 | 1120 | 1.24 | 1.03 | 0.88-1.19 | 0.86-1.22 |
+| Island against mainland, June to August | 239 | 0.14 | 1120 | 0.50 | 0.27 | 0.22-0.35 | 0.21-0.35 |
+| Island against mainland, December to February | 239 | 0.36 | 1120 | 0.13 | 2.77 | 2.31-3.31 | 2.31-3.35 |
+| Island against mainland, September to November | 239 | 0.59 | 1120 | 0.38 | 1.57 | 1.37-1.79 | 1.27-1.94 |
+
+**Reading:** over the whole year there is no clear winner, and that is a plain result, not a lack of data. Cells of at least 500 m mean elevation get 1.04 times the cells under 500 m (range 0.96-1.14), coastal cells 1.06 times inland (0.93-1.18), island cells 1.03 times mainland (0.88-1.19). The 548 high cells hold 41.2 % of the grid's strokes on 40.2 % of its area, about 1,076,000 counted strokes; a Montenegro-autumn-sized effect (four times) would have put about 2,900,000 there. The year-round ranges rule out a large permanent lead for mountains, coast or islands alike. Each elevation band separately sits at 1.09 times the lowest land, so no band is hiding a peak either.
+
+The seasons reverse everything, strongly. From June to August the high cells get 1.74 times the low land, coastal cells only 0.44 times inland, and island cells 0.27 times mainland: summer lightning is mainland-mountain lightning. From September to November the high cells fall to 0.66 times, coastal cells rise to 1.74 times inland and islands to 1.57 times mainland. In winter the reversal is complete: high cells 0.63 times, coast 2.19 times, islands 2.77 times mainland. Cyprus showed the same reversal (mountains 1.60 in July to October, 0.73 in November to February; coast 1.38 in winter) and Montenegro a stronger coastal version (coast 4.11 in autumn, 1.01 in summer); Greece sits between them, with the island contrast the sharpest of the three.
+
+**Second network.** `second.py` repeats the test in FLASHMAP (GLD360 ground strokes, daily, 0.25 degree cells, 2019-2025), reading its lat and lon as the south-west corners of its cells. On the same quarter-degree cells and years the two networks agree closely: high cells June to August 1.36 times in FLASHMAP against 1.47 in WGLC, September to November 0.70 against 0.67, winter 0.63 against 0.58; coast September to November 2.00 against 2.12, winter 2.59 against 2.83, summer 0.52 against 0.53; islands winter 2.57 against 2.73, summer 0.31 against 0.29. The year-round figures are near 1 in both. Cell rank correlation is 0.85 (quality.md).
+
+**Compared with chance.** The outline of the 39 Euboea and Skyros island cells was moved to every other place it fits inside the country outline, and each place was compared with the rest of the country in the same way. It fits in 101 other places; those get 0.60 to 1.68 times the rest (95 % range), middle 0.76. The real Euboea cells, at 1.04, sit above the middle, with 19 of the 101 places as high: no clear island lead for Euboea over the whole year, which matches the year-round island figure above. The full island, coastal and high outlines span the whole country and fit nowhere else, so they cannot be moved; the seasonal split is the test there, the same cells in different months, repeated in a second network.
+
+**What could mislead:**
+- **This network under-weights summer** (quality.md). The summer mountain lead of 1.74 is measured with the data at its weakest, so the true lead is probably larger; FLASHMAP's 1.36 on coarser cells is the more conservative figure. The autumn and winter coastal and island leads are measured where the data is strongest.
+- **Elevation is a cell mean.** A cell of mean 1000 m contains valleys and ridges; the busiest cell (39.6 N, 20.2 E, in the north-west) has mean elevation 461 m. Nothing here can see a single peak, mast or slope.
+- **Coastal and island cells are part sea.** Their strokes are divided by the whole cell area, sea included, so the coastal and island leads are, if anything, understated per km² of land. Radio waves also travel better over water, so a network may hear coastal strokes more easily; that could add to the autumn and winter leads, but it cannot explain why they reverse in summer, in two networks.
+- **Edge cells hold neighbours' and the sea's strokes** (quality.md), and the outline is simplified, small islands most of all. Some island cells are mostly sea; the seasonal reversal is not explained by that.
+- Cloud and ground strokes are not separated in WGLC. Nothing was tested about masts, towers or the ground itself; the cells are far too coarse.
+
+Elevation: Copernicus DEM GLO-90, European Space Agency, free to use with attribution, https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model . `elevation.csv` gives, for each grid cell, the share of land and the mean, 90th percentile and highest land elevation from the DEM, sampled every 300 m. The highest sampled point is 2,850 m; Greece's highest peak, Olympus, is 2,918 m and falls between samples. FLASHMAP: https://zenodo.org/records/18925362 .
