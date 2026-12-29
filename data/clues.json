@@ -223,6 +223,10 @@
   "ZM": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/ZM. No open Zambian lightning data was found on 2026-12-28. The weather service's data request form https://zmd.gov.zm/data-request/ offers rainfall, temperatures and pressure, not lightning, and states no licence. ACLE's GLD360 maps of Africa are pictures for personal use only. The weather service uses EUMETSAT's MTG Lightning Imager, whose Data Store needs an account."
+  },
+  "BW": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/BW. No open lightning data from Botswana was found on 2026-12-28. The Department of Meteorological Services takes requests for climatological data on a form (https://www.gov.bw/environmental-management/request-climatological-data; its certificate had expired when tried), and no lightning network or data set of its own, or of the power company BPC, was found. South Africa's SALDN may reach into Botswana, but its data is given on request, with no open licence found."
   }
  }
 }
