@@ -1,0 +1,15 @@
+{
+ "country": "NO",
+ "source": "MET Norway (Meteorologisk institutt), Frost API",
+ "url": "https://frost.met.no/",
+ "licence": "CC BY 4.0 (also NLOD)",
+ "licence_url": "https://www.met.no/en/free-meteorological-data/Licensing-and-crediting",
+ "attribution": "MET Norway, CC BY 4.0, processed",
+ "access": "open, free client ID by email address",
+ "data_from": "2001",
+ "strokes_are": "single strokes with coordinates; cloud and ground separated from 2014",
+ "years_in_grid": 12,
+ "grid_period": "May to September, 2015-2026",
+ "close_up_period": "All months, 2015-2026",
+ "found_how": "MET Norway's Frost API lists a lightning service. It answers 401 without a client ID; the ID is free and comes at once. The address is lightning/v0.ualf, plain text with one stroke per line. No start year was found in the pages read; asking for older and older days showed data in 2001 and none on the one day tried in 2000."
+}
