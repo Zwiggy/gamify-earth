@@ -143,6 +143,22 @@
   "GR": {
    "difficulty": 3,
    "clue": "The weather service (HNMS/EMY) has run eight lightning sensors since 2007 and ordered a new network of twelve in 2025. No open download was found (2026-12-29); there may have been an interface that is now being renewed. Ask HNMS, or the National Observatory of Athens about its ZEUS network: https://www.meteo.gr/talos/en/index.cfm . Fallback: FLASHMAP or WGLC, see countries/AO."
+  },
+  "BS": {
+   "difficulty": 2,
+   "clue": "Done from the US network's daily counts: see countries/BS. A source with single strokes would be better."
+  },
+  "CU": {
+   "difficulty": 2,
+   "clue": "NOAA's daily 0.1 degree files of the US ground network reach here: https://www.ncei.noaa.gov/pub/data/swdi/database-csv/v2/ (18.0-51.7 N, no key). Read countries/BS/quality.md first: the files stop along an arc that has moved over the years, the network fades with distance from the United States, and whole weeks are missing. Compare with the WGLC world grid, which also comes at 5 arc-minutes: https://zenodo.org/doi/10.5281/zenodo.4774528"
+  },
+  "TC": {
+   "difficulty": 2,
+   "clue": "NOAA's daily 0.1 degree files of the US ground network reach here: https://www.ncei.noaa.gov/pub/data/swdi/database-csv/v2/ (18.0-51.7 N, no key). Read countries/BS/quality.md first: the files stop along an arc that has moved over the years, the network fades with distance from the United States, and whole weeks are missing. Compare with the WGLC world grid, which also comes at 5 arc-minutes: https://zenodo.org/doi/10.5281/zenodo.4774528"
+  },
+  "BM": {
+   "difficulty": 2,
+   "clue": "NOAA's daily 0.1 degree files of the US ground network reach here: https://www.ncei.noaa.gov/pub/data/swdi/database-csv/v2/ (18.0-51.7 N, no key). Read countries/BS/quality.md first: the files stop along an arc that has moved over the years, the network fades with distance from the United States, and whole weeks are missing. Compare with the WGLC world grid, which also comes at 5 arc-minutes: https://zenodo.org/doi/10.5281/zenodo.4774528"
   }
  }
 }
