@@ -307,6 +307,10 @@
   "SD": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/SD. No open Sudanese lightning data was found on 2026-12-28. The Sudan Meteorological Authority's site https://ersad.gov.sd/ showed only 'loading...', so no data section or licence could be read. News stories quote its thunderstorm warnings, not lightning counts. EUMETSAT's MTG Lightning Imager needs an account."
+  },
+  "MR": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/MR. No open Mauritanian lightning data was found on 2026-12-28: no website of the weather service (Office National de la Météorologie) came up, the WMO WIS2 catalogue has no Mauritanian record, and the lightning network ASECNA uses for aviation (Earth Networks) is commercial."
   }
  }
 }
