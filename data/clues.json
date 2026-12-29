@@ -231,6 +231,10 @@
   "MZ": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/MZ. No open Mozambican lightning data was found on 2026-12-28. The weather service INAM (https://inam.gov.mz/) has a data request form and a WIS2 box with station observations only. It has lightning sensors through a 2018 partnership with Earth Networks, but no open archive of their strokes was found."
+  },
+  "KH": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/KH. No open Cambodian lightning data was found on 2026-12-28. The Department of Meteorology's site https://www.cambodiameteo.com/ has forecasts, radar, satellite pictures and weather stations, but no lightning and no open data; Open Development Cambodia and the Mekong River Commission have none either."
   }
  }
 }
