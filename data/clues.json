@@ -199,6 +199,10 @@
   "PA": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/PA. The weather service IMHPA runs a lightning network and publishes yearly PDF maps of strokes per km2, 2018-2025, at https://www.imhpa.gob.pa/es/documentos (pictures, not numbers). Its page https://www.imhpa.gob.pa/es/redscargas-electricas describes a query tool that exports strokes, but no public link to it was found on 2026-12-28. The open data portal https://www.datosabiertos.gob.pa has no lightning data."
+  },
+  "MN": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/MN. No open Mongolian lightning data was found on 2026-12-28: the weather service's sites https://namem.gov.mn/en and https://weather.gov.mn have forecasts, radar and a hazard page but no lightning data, and a December 2026 preprint says Mongolia has no domestic lightning location network. Thunder days from the weather stations would be the first thing to compare the map with, if they become open."
   }
  }
 }
