@@ -22,7 +22,7 @@ Checked 2026-12-28. The map covers the whole country, from a world grid: ground 
 - Files up to 2015 cover a rectangle, 35.9-38.8 N, 7.6-1.6 W; from 2016 they are cut to Andalusia's outline.
 - In 2018 a hundred records are in a different order in the two files; `andalusia.py` matches on time and place, and every record finds its partner.
 
-**A second map, by another player.** amsalejandro27 lit Spain first, in [pull request #15](https://github.com/esaruoho/gamify-earth/pull/15), from WGLC's long-term average (May to October). Its pattern agrees with this map (correlation 0.90 over the shared cells). It also tried a mast test and reported plainly that cells of about 95 km² cannot show masts.
+**A second map, by another player.** amsalejandro27 lit Spain first, in [pull request #15](https://github.com/esaruoho/gamify-earth/pull/15), from WGLC's long-term average (May to October). It is kept whole in [second-map](second-map/quality.md). Its pattern agrees with this map (correlation 0.90 over the shared cells). It also tried a mast test and reported plainly that cells of about 95 km² cannot show masts.
 
 **Not checked:** how many strokes either network misses, and the grid outside Andalusia against any national data.
 
