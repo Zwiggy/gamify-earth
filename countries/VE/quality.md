@@ -12,4 +12,4 @@ Checked 2026-12-28. The source is a finished product for the whole world: one nu
 - **The dark band is real ground.** The dark stripe from the Colombian border toward the north-east follows the high Andes of Mérida. Both networks show it. Whether lightning is rare there or only hard to hear was not tested.
 - **Not checked:** how many strokes are missed in any one place, and anything about single storms or times of day, which this data cannot show.
 
-FLASHMAP: Vrije Universiteit Amsterdam and University of East Anglia, https://doi.org/10.5281/zenodo.17376946 , CC BY 4.0 in the record and the file, CC BY-SA 4.0 in its README. German network: Deutscher Wetterdienst, CC BY 4.0 (pull request #5).
+FLASHMAP: Vrije Universiteit Amsterdam and University of East Anglia, https://doi.org/10.5281/zenodo.17376946 , CC BY 4.0 in the record and the file, CC BY-SA 4.0 in its README. German network: Deutscher Wetterdienst, CC BY 4.0 (`countries/DE`).

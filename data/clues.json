@@ -131,6 +131,18 @@
   "AT": {
    "difficulty": 2,
    "clue": "Germany's weather service publishes a monthly lightning grid, 0.05 degrees, 2007 on, CC BY 4.0, no key, that covers 5-15 E, 46-56 N and so reaches here: https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ . countries/DE has the scripts; change the box and the country code. Read countries/DE/quality.md: cloud strokes are probably counted and the years cannot be compared. A national source with single strokes would be better. Coverage of this country: only the west, up to 15 E, and north of 46 N."
+  },
+  "BY": {
+   "difficulty": 2,
+   "clue": "Finland's open lightning service reaches this far (CC BY 4.0). Change the box in countries/FI/fetch.py; countries/EE/fetch.py waits longer after HTTP 429. On seven stormy days in summer 2025 it held 5,385 strokes here, with a typical stated error of 2.6 km. Check first how evenly it sees the country: it hears less with distance from Finland. Old years are much coarser."
+  },
+  "PL": {
+   "difficulty": 2,
+   "clue": "Finland's open lightning service reaches this far (CC BY 4.0). Change the box in countries/FI/fetch.py; countries/EE/fetch.py waits longer after HTTP 429. On seven stormy days in summer 2025 it held 10,068 strokes here, with a typical stated error of 1.5 km. Check first how evenly it sees the country: it hears less with distance from Finland. Old years are much coarser. The west may be too far."
+  },
+  "GR": {
+   "difficulty": 3,
+   "clue": "The weather service (HNMS/EMY) has run eight lightning sensors since 2007 and ordered a new network of twelve in 2025. No open download was found (2026-12-29); there may have been an interface that is now being renewed. Ask HNMS, or the National Observatory of Athens about its ZEUS network: https://www.meteo.gr/talos/en/index.cfm . Fallback: FLASHMAP or WGLC, see countries/AO."
   }
  }
 }
