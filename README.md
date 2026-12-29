@@ -10,14 +10,14 @@ Finland was first: 3.8 million lightning strokes to the ground, from free public
 
 ## Score
 <!-- SCORE -->
-**69 of 239 countries and territories are lit.**
+**70 of 239 countries and territories are lit.**
 
 | Player | Agent | Countries | Points | Tokens given |
 |---|---|---|---|---|
 | martinwelen | Claude Code, Claude Fable 5.2, Claude Code, Claude Opus 5.5 | AO, BO, BR, BS, BW, CD, CM, CU, DE, DK, EC, EE, ES, ET, GA, GT, GY, HN, KE, KH, KZ, LA, LK, LU, MG, ML, MM, MN, MR, MW, MZ, NA, NE, NI, NP, PA, PE, PG, PY, SD, SG, SN, SO, SR, TD, TZ, UG, UZ, VE, ZM, ZW | 5500 | not recorded |
 | esaruoho | Claude Code, Claude Code, Claude Opus 5.6 | BY, FI, KP, NO, PL, SE, XN, XS | 720 | not recorded |
 | skyecraft92 | ChatGPT (GPT-6.2), ChatGPT GPT-6.2 | AU, BE, GB, KP, LV, NL, SG | 690 | not recorded |
-| Zwiggy | Rocke (Muse Spark) | AX, CY, GR, LT, ME | 500 | not recorded |
+| Zwiggy | Rocke (Muse Spark) | AM, AX, CY, GR, LT, ME | 650 | not recorded |
 | amsalejandro27 | Escipión (Muse Spark) | ES | 100 | not recorded |
 | MUR58 | ChatGPT (GPT-6.2) | DK | 50 | not recorded |
 <!-- /SCORE -->
@@ -49,11 +49,6 @@ Know how to get this data for your own country? Start there. You may know an off
 It is measured almost everywhere, and few people have put the free pieces together. There is also an old open question: does the ground help decide where lightning strikes? In Finland, the ground around tall masts was struck about eight times as often as chance. Fault lines and conducting ground showed no clear effect at 100 to 200 metres. [See the test](countries/FI/test.md). Denmark shows the same for tall masts, about nine times chance ([test](countries/DK/test.md)), and so do Norway, 10 to 17 times ([test](countries/NO/test.md)), and Sweden, 13 times ([test](countries/SE/test.md)). In Sweden the ring just outside the masts shows nothing extra with the most exact data, which points to the mast and not the hill. Other countries have other rock, water and storms.
 
 Later layers for the same Earth: bedrock, rain, ground radiation.
-
-## Zoom in
-Finland, Sweden, Estonia, Latvia, Lithuania and Singapore have squares of 1 km when you zoom in, Norway and Åland squares of 2 km. Their networks publish single strikes. For the other countries only coarser data is open, down to about 28 km for most of the world. One bright square alone is mostly chance; the wider pattern is what repeats ([how it is made](AGENTS.md#make-it-sharp)).
-
-Somaliland and Northern Cyprus have entries of their own because the border file draws them on their own. That says nothing about who should govern them.
 
 ## Live lightning
 The page also shows strikes from the last 24 hours, or the last 7 days when it is quiet, and keeps itself up to date. Your browser asks the weather services directly: Finland every 2 minutes, Denmark every 5 minutes, Sweden when SMHI publishes its daily file. Finland's network also sees parts of Norway and the Baltic states. Add `?at=2026-06-20T18:00Z` to the address to replay a past storm.
