@@ -1,5 +1,5 @@
-# Spain: what does lightning prefer?
-**This test covers Andalusia only**, a sixth of Spain. So Spain stands at level 4: its map is checked, but the country as a whole is not tested. The country map is a coarse grid and cannot see a mast. Andalusia publishes single flashes from Spain's own network (`andalusia.py`), and has 2,045 wind turbines, at 1,191 sites when turbines within 300 m of each other count as one. Flashes to ground, all months: 331,530 in 2018-2026, when each flash has a stated position error (median 0.3 to 0.6 km), and 1,422,772 in 2000-2017, with no stated error.
+# Andalusia: what does lightning prefer?
+**This test covers Andalusia only**, a sixth of Spain. The country as a whole is tested in [test.md](test.md), at a coarser scale. The country map is a coarse grid and cannot see a mast. Andalusia publishes single flashes from Spain's own network (`andalusia.py`), and has 2,045 wind turbines, at 1,191 sites when turbines within 300 m of each other count as one. Flashes to ground, all months: 331,530 in 2018-2026, when each flash has a stated position error (median 0.3 to 0.6 km), and 1,422,772 in 2000-2017, with no stated error.
 
 **Method:** count flashes within a radius of each thing. Then move every flash 3 to 8 km in a random direction and count again, 200 times. 1.00 means no different from chance. The ranges (95 %) come from resampling the 3,765 storm days 2,000 times. `test.py` does all of it.
 
