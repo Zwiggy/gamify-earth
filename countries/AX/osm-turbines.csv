@@ -1,0 +1,33 @@
+name,lat,lon,start_year,start_year_source,height_m,hub_height_m,operator,manufacturer,model,osm_type,osm_id
+,60.0779759,20.0253951,1997,OSM start_date,,45,Ålands Vindenergi Andelslag,Vestas,,node,1735500956
+,60.0785161,20.0223765,1997,OSM start_date,,45,Ålands Vindenergi Andelslag,Vestas,,node,1735501528
+,60.080302,20.0276728,1997,OSM start_date,,45,Ålands Vindenergi Andelslag,Vestas,,node,1735501723
+,60.0806736,20.0242989,1997,OSM start_date,,45,Ålands Vindenergi Andelslag,Vestas,,node,1735501765
+Altai,60.2260258,20.3966537,1998,OSM start_date,,,Ålands Vindenergi Andelslag,Enercon,,node,3687384425
+,60.1017133,20.2450011,2003,OSM start_date,,65,Ålands Vindenergi Andelslagh,Enercon,,node,5280385328
+,60.1049622,20.2438716,2003,OSM start_date,,65,Ålands Vindenergi Andelslagh,Enercon,,node,5280385329
+Oskar,60.1152059,20.6716931,2005,OSM start_date,,55,Ålands Vindenergi Andelslag,Vestas,,node,419004769
+,59.9645921,19.9496865,2007,OSM start_date,100,64,Leovind Ab,Enercon,,node,4990429387
+,59.9649047,19.9581161,2007,OSM start_date,100,64,Leovind Ab,Enercon,,node,4990429635
+,59.9649327,19.968463,2007,OSM start_date,100,64,Leovind Ab,Enercon,,node,4990429647
+,59.9621476,19.9676922,2007,OSM start_date,100,64,Leovind Ab,Enercon,,node,4990429675
+,59.9673125,19.9543654,2007,OSM start_date,100,64,Leovind Ab,Enercon,,node,4990429694
+,59.9588052,19.954192,2007,OSM start_date,100,64,Leovind Ab,Enercon,,node,5303244301
+,60.1544412,19.5681075,2022,Långnabba inaugurated 2022-05-17 (Rabbalshede Kraft interim report H1 2022); OSM has no start_date,,,Vind AX Ab,Vestas,V136,node,10695148423
+,60.1576713,19.5624548,2022,Långnabba inaugurated 2022-05-17 (Rabbalshede Kraft interim report H1 2022); OSM has no start_date,,,Vind AX Ab,Vestas,V136,node,10695148424
+,60.1593709,19.5700047,2022,Långnabba inaugurated 2022-05-17 (Rabbalshede Kraft interim report H1 2022); OSM has no start_date,,,Vind AX Ab,Vestas,V136,node,10695148425
+,60.1564949,19.5756314,2022,Långnabba inaugurated 2022-05-17 (Rabbalshede Kraft interim report H1 2022); OSM has no start_date,,,Vind AX Ab,Vestas,V136,node,10695148426
+,60.1645595,19.5636012,2022,Långnabba inaugurated 2022-05-17 (Rabbalshede Kraft interim report H1 2022); OSM has no start_date,,,Vind AX Ab,Vestas,V136,node,10695148427
+,60.1655379,19.5727537,2022,Långnabba inaugurated 2022-05-17 (Rabbalshede Kraft interim report H1 2022); OSM has no start_date,,,Vind AX Ab,Vestas,V136,node,10695148428
+,60.1688504,19.5612062,2022,Långnabba inaugurated 2022-05-17 (Rabbalshede Kraft interim report H1 2022); OSM has no start_date,,,Vind AX Ab,Vestas,V136,node,10695148429
+,60.1699304,19.5718162,2022,Långnabba inaugurated 2022-05-17 (Rabbalshede Kraft interim report H1 2022); OSM has no start_date,,,Vind AX Ab,Vestas,V136,node,10695148430
+,60.1629836,19.5496744,2022,Långnabba inaugurated 2022-05-17 (Rabbalshede Kraft interim report H1 2022); OSM has no start_date,,,Vind AX Ab,Vestas,V136,node,10695148431
+,60.1568105,19.548809,2022,Långnabba inaugurated 2022-05-17 (Rabbalshede Kraft interim report H1 2022); OSM has no start_date,,,Vind AX Ab,Vestas,V136,node,10695148432
+,60.363385,19.9675339,,,,55,Ålands Vindkraft Ab,Enercon,,node,3759027017
+,60.363956,19.9737074,,,,55,Ålands Vindkraft Ab,Enercon,,node,3759027030
+,60.3645127,19.9790098,,,,55,Ålands Vindkraft Ab,Enercon,,node,3759027050
+,60.3434163,20.0926882,,,,,,,,node,5370749645
+,60.3673999,19.7017266,,,,,,,,node,7125815871
+,60.3650902,19.7061926,,,,,,,,node,7125815872
+,60.4274053,19.7262156,,,,,,,,node,7128266146
+,59.9937133,20.3103282,,,,,,,,node,14177216753

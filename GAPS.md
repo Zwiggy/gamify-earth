@@ -1,10 +1,9 @@
 # Dark countries
 
-Built by `tools/build_board.py`; do not edit by hand. 5 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
+Built by `tools/build_board.py`; do not edit by hand. 6 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
 
 | Code | Country | Level now | Difficulty | Clue |
 |---|---|---|---|---|
-| AX | Aland | 0 Dark | Easy | Finland's weather service also covers this area. Change the box in countries/FI/fetch.py. CC BY 4.0, from 1998. |
 | EE | Estonia | 0 Dark | Easy | Finland's weather service also covers this area. Change the box in countries/FI/fetch.py. CC BY 4.0, from 1998. Check how accuracy falls with distance from Finland. |
 | LV | Latvia | 0 Dark | Easy | Finland's weather service also covers this area. Change the box in countries/FI/fetch.py. CC BY 4.0, from 1998. Check how accuracy falls with distance from Finland. |
 | LT | Lithuania | 0 Dark | Easy | Finland's weather service also covers this area. Change the box in countries/FI/fetch.py. CC BY 4.0, from 1998. Check how accuracy falls with distance from Finland. |
