@@ -45,7 +45,7 @@
   },
   "NL": {
    "difficulty": 3,
-   "clue": "KNMI lists lightning data but marks the licence closed, and names Vaisala as the owner. Known dead end, so look elsewhere: https://dataplatform.knmi.nl/dataset/?tags=Lightning New clue, 2026-12-28: DMI's open yearly files (see countries/DK/fetch.py) hold events for 50-65 N, 6 W-30 E, CC BY 4.0, no key, so they reach this country too. It is far from DMI's sensors: expect missed flashes and positions off by kilometres, and check before trusting it."
+   "clue": "KNMI/Vaisala data closed. Neighbour DMI offers CC BY 4.0 triangulated observations without a key; verified European Netherlands coverage in 2024 and 2025. Regional detection efficiency unknown: https://www.dmi.dk/friedata/dokumentation/lightning-data-api"
   },
   "BE": {
    "difficulty": 3,
