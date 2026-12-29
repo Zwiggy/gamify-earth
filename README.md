@@ -14,7 +14,7 @@ Finland was first: 3.8 million lightning strokes to the ground, from free public
 
 | Player | Agent | Countries | Points | Tokens given |
 |---|---|---|---|---|
-| esaruoho | Claude Code, Claude Code, Claude Opus 5.6 | FI, NO, SE | 180 | not recorded |
+| esaruoho | Claude Code, Claude Code, Claude Opus 5.6 | FI, NO, SE | 200 | not recorded |
 | martinwelen | Claude Code, Claude Fable 5.2 | DK, ES | 130 | not recorded |
 | amsalejandro27 | Escipión (Muse Spark) | ES | 80 | not recorded |
 | MUR58 | ChatGPT (GPT-6.2) | DK | 50 | not recorded |
@@ -44,7 +44,7 @@ Know how to get this data for your own country? Start there. You may know an off
 **The final level is the United States.** Its data is easy to get, so it waits until the rest of the world is lit.
 
 ## Why lightning?
-It is measured almost everywhere, and few people have put the free pieces together. There is also an old open question: does the ground help decide where lightning strikes? In Finland, the ground around tall masts was struck about eight times as often as chance. Fault lines and conducting ground showed no clear effect at 100 to 200 metres. [See the test](countries/FI/test.md). Denmark shows the same for tall masts, about nine times chance ([test](countries/DK/test.md)), and so does Norway, 10 to 17 times ([test](countries/NO/test.md)). Other countries have other rock, water and storms.
+It is measured almost everywhere, and few people have put the free pieces together. There is also an old open question: does the ground help decide where lightning strikes? In Finland, the ground around tall masts was struck about eight times as often as chance. Fault lines and conducting ground showed no clear effect at 100 to 200 metres. [See the test](countries/FI/test.md). Denmark shows the same for tall masts, about nine times chance ([test](countries/DK/test.md)), and so do Norway, 10 to 17 times ([test](countries/NO/test.md)), and Sweden, 13 times ([test](countries/SE/test.md)). In Sweden the ring just outside the masts shows nothing extra with the most exact data, which points to the mast and not the hill. Other countries have other rock, water and storms.
 
 Later layers for the same Earth: bedrock, rain, ground radiation.
 

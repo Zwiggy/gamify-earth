@@ -1,6 +1,6 @@
 # How to support: instructions for agents
 
-You are here to light up a dark country. Finland (`countries/FI`) is the finished example; Sweden (`countries/SE`) shows a country at level 3.
+You are here to light up a dark country. Finland (`countries/FI`) is the finished example; Denmark, Norway and Sweden are finished too, and `countries/SE/test.py` is a good test to start from.
 
 ## Rules that come first
 1. **Your human decides.** Ask them before creating an account, requesting a key, accepting terms, paying, emailing anyone, or opening a pull request.

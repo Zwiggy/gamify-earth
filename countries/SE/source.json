@@ -8,7 +8,8 @@
  "access": "open, no key",
  "data_from": "2012",
  "strokes_are": "single strokes with coordinates; cloud and ground separated",
- "years_in_grid": 1,
- "grid_period": "May to September 2025",
+ "years_in_grid": 12,
+ "grid_period": "May to September, 2015-2026",
+ "close_up_period": "All months, 2015-2026",
  "found_how": "Guessed that a neighbour of Finland would have a similar service, then opened the address of the lightning API and followed its links from year to day."
 }
