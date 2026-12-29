@@ -171,6 +171,10 @@
   "UG": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/UG. No open Ugandan lightning data was found on 2026-12-28. UNMA is said to run eleven weather stations with lightning sensors for early warnings, but no published data or licence was found; its new site https://meteo.mwe.go.ug/ did not answer. Worth trying again there."
+  },
+  "LK": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/LK. No open lightning data from Sri Lanka was found on 2026-12-28. The Department of Meteorology's site https://www.meteo.gov.lk/observations/lightning shows located strokes of the last 24 hours, but names no network, keeps no open archive, and its Terms of Use forbid automated scraping without written consent; older data are by request. The open data portal https://data.gov.lk has no lightning data set."
   }
  }
 }
