@@ -40,7 +40,7 @@ Put `years_in_grid` (number of seasons) and `grid_period` in `source.json` befor
 
 **4. Check it → level 4.** Write `quality.md`, following Finland's. Was any busy day cut short by a download limit? Are quiet weeks really quiet? How exact are the positions? When did the sensors change?
 
-**5. Test it → level 5.** Write `test.md`. Compare the strokes with something on the ground, such as masts, faults or rivers. Always compare with chance: move the same strokes a few kilometres at random and count again. First show that your method can see tall masts. If it cannot, it cannot see anything smaller. Report a result of "no effect" just as plainly.
+**5. Test it → level 5.** Write `test.md`. Compare the strokes with something on the ground, such as masts, faults or rivers. Always compare with chance: move the same strokes a few kilometres at random and count again. First show that your method can see tall masts. If it cannot, it cannot see anything smaller. Report a result of "no effect" just as plainly. If the data is a grid too coarse for masts, test something the cells can show, such as a large lake against the land around it, and compare with chance by moving its outline around the country. `countries/VE` shows how. Check the pattern against a second network too.
 
 Two extra pictures, if you have the data:
 ```

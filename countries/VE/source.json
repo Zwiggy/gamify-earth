@@ -1,0 +1,15 @@
+{
+ "country": "VE",
+ "source": "WWLLN Global Lightning Climatology and time series (WGLC), by J. O. Kaplan and K. H.-K. Lau, built from the World Wide Lightning Location Network (WWLLN), a worldwide radio network run by the University of Washington",
+ "url": "https://zenodo.org/records/20277101",
+ "licence": "CC BY-SA 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "attribution": "WGLC, Kaplan and Lau (WWLLN data), CC BY-SA 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2010",
+ "strokes_are": "already a grid, not single strokes: for each month and each cell of 5 arc-minutes (about 9 km), strokes per km2 per day heard from the ground by a worldwide radio network, already scaled up by the authors for the strokes the network misses. Cloud and ground are not separated, so every row is marked unknown. The numbers are about a third of what a better network counts as ground strokes alone (quality.md), so the map's scale is too low. The source cells are 1/12 degree, so each count was shared among the cells of this grid it overlaps (grid.py). The map also shows Lake Maracaibo, which the border file leaves out",
+ "years_in_grid": 16,
+ "grid_period": "All months, 2010-2025",
+ "licence_note": "Share-alike: a map or table made from this data must be shared under CC BY-SA 4.0 too. The Zenodo record's licence field says CC BY 4.0, but its text and its README say CC BY-SA 4.0; the stricter one is followed here.",
+ "found_how": "A web search found no open data from a Venezuelan ground network (a paper describes a network run by the power company EDELCA in the 2000s; nothing downloadable turned up). The project's clue for hard countries names WGLC as a coarse 0.5 degree fallback. The same Zenodo record also holds a monthly file at 5 arc-minutes, six times finer: wglc_timeseries_05m_monthly.nc, one file of 896 MB for the whole world. So this trick works for any country: change BOX in fetch.py and the country code in grid.py. A second world grid, FLASHMAP (https://zenodo.org/records/18925362, 0.5 degrees monthly, from another network), is there to check it against."
+}
