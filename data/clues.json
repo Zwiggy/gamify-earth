@@ -159,6 +159,10 @@
   "BM": {
    "difficulty": 2,
    "clue": "NOAA's daily 0.1 degree files of the US ground network reach here: https://www.ncei.noaa.gov/pub/data/swdi/database-csv/v2/ (18.0-51.7 N, no key). Read countries/BS/quality.md first: the files stop along an arc that has moved over the years, the network fades with distance from the United States, and whole weeks are missing. Compare with the WGLC world grid, which also comes at 5 arc-minutes: https://zenodo.org/doi/10.5281/zenodo.4774528"
+  },
+  "CD": {
+   "difficulty": 2,
+   "clue": "Done from the WGLC world grid: see countries/CD. A national source with single strokes would be better."
   }
  }
 }
