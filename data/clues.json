@@ -235,6 +235,10 @@
   "KH": {
    "difficulty": 3,
    "clue": "Done from a world grid: see countries/KH. No open Cambodian lightning data was found on 2026-12-28. The Department of Meteorology's site https://www.cambodiameteo.com/ has forecasts, radar, satellite pictures and weather stations, but no lightning and no open data; Open Development Cambodia and the Mekong River Commission have none either."
+  },
+  "ZW": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ZW. No open Zimbabwean lightning data was found on 2026-12-28. The weather service's site https://www.weatherzw.org.zw/ has a map viewer, stations, satellite images and rainfall reports, but no lightning data. ZESA put lightning counters at weather stations and planned a national lightning map with the University of Zimbabwe from 1996, according to articles kept by ACLE; no map or data from it was found."
   }
  }
 }
