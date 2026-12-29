@@ -19,7 +19,7 @@ import numpy as np
 from matplotlib.path import Path
 ROOT = os.path.join(os.path.dirname(os.path.abspath(sys.argv[0])), '..')
 mode, CC, ff, wf, lf = sys.argv[1:6]
-sys.path[:0] = [os.path.join(ROOT, 'tools'), os.path.join(ROOT, 'countries', CC)]
+sys.path[:0] = [os.path.join(ROOT, 'tools'), os.path.join(ROOT, 'countries', CC, 'world'), os.path.join(ROOT, 'countries', CC)]
 from common import BORDERS
 import fetch, wglc
 b = fetch.BOX
@@ -106,6 +106,8 @@ if mode == 'coast':
         print(HEAD)
         show('The coast', both(strip, mine & within(strip, 100) & ~strip), R)
     far = mine & ~n150
+    if not far.any():
+        sys.exit('no cell of the country is more than 150 km from the sea')
     for T, net in ((F, 'FLASHMAP'), (G, 'WGLC')):
         v, e = T[strip].sum() / KM2[strip].sum(), (T / KM2)[far]
         print(net, '| cells more than 150 km from the sea:', len(e), '| with as little as the coast on average:', int((e <= v).sum()), '| the darkest of them, times the coast:', round(float(e.min() / v), 2))

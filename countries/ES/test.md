@@ -95,6 +95,7 @@ And for the groups: as many random places on mainland Spain and the Balearics, t
 - **The coast could not be tested.** The coast strip fits nowhere inland, and many inland cells have as little lightning as the coast does.
 
 **What could mislead:**
+- **The groups pool all their cells,** so a place in a stormy region weighs more. Taking the mean of the ratios instead (`tools/around.py`) gives 1.12 and 1.27 for the cities and 1.23 and 1.13 for the peaks. Random groups as high: 151 and 39 of 1,000 for the cities, 39 and 167 for the peaks. Each is unusual in one network and not in the other, so the reading stays: not shown.
 - **It does not show why the Maestrazgo is bright.** Mountains near a warm sea are one likely reason; this test cannot separate them, or say anything about the rock.
 - **Two to four cells per place,** and a centre can sit near a cell's edge.
 - **This network may see the west too dark** (`quality.md`). Comparing with land at most 150 km away limits that.
