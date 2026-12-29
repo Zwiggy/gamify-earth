@@ -1,16 +1,19 @@
 """Chance tests for countries drawn from FLASHMAP, in both world networks, 2019-2025. Needs netCDF4, numpy, matplotlib.
 usage: python3 tools/moved.py coast  CC FLASHMAP_FILE WGLC_FILE LAKES
        python3 tools/moved.py lakes  CC FLASHMAP_FILE WGLC_FILE LAKES 'Name' 'Name' ...
+       python3 tools/moved.py islands CC FLASHMAP_FILE WGLC_FILE LAKES 'Name,lat,lon' ...
        python3 tools/moved.py places CC FLASHMAP_FILE WGLC_FILE LAKES 'Name,lat,lon' ...
 coast   the country's land within 50 km of the sea against its other land within 100 km of that strip; then the same strip of cells
         moved to every inland place where at least 80 % of it falls on the country's land more than 100 km from the sea. Then single
         cells: how many of the country's cells more than 150 km from the sea have as little as the coast has on average.
 lakes   a lake's cells against the land within 100 km; then its shape moved, four ways up, to places in the country where all of it
         is land and no lake is within a cell of it.
+islands the land cells of the border ring that holds the point against the sea within 100 km; then its shape moved, four ways up, to
+        open sea at least 50 km from any land.
 places  the land cells within 25 km of a point against the land 50 to 150 km away; then the same round every land cell of the country
         and every corner between cells.
 Cells are FLASHMAP's (0.25 degree; three by three WGLC cells make one). Land is any country's land without lakes. Moved places
-overlap, so they are not that many separate trials. LAKES is Natural Earth's ne_10m_lakes.geojson."""
+overlap, so they are not that many separate trials. A place whose surroundings have no stroke at all in one network is left out. LAKES is Natural Earth's ne_10m_lakes.geojson."""
 import json, os, sys
 import numpy as np
 from matplotlib.path import Path
@@ -63,10 +66,16 @@ def within(mask, km):
 
 
 def both(a, b):
+    if min(T[b].sum() for T in (F, G)) == 0:
+        return None
     return [(T[a].sum() / KM2[a].sum()) / (T[b].sum() / KM2[b].sum()) for T in (F, G)]
 
 
 def show(name, real, R):
+    R = [x for x in R if x]
+    if not real or not R:
+        print(f'| {name} | both | not testable | {len(R)} | | | | |', flush=True)
+        return
     for k, net in enumerate(('FLASHMAP', 'WGLC')):
         r, v = np.array([x[k] for x in R]), real[k]
         far = (r <= v).sum() if v < 1 else (r >= v).sum()
@@ -100,6 +109,34 @@ if mode == 'coast':
     for T, net in ((F, 'FLASHMAP'), (G, 'WGLC')):
         v, e = T[strip].sum() / KM2[strip].sum(), (T / KM2)[far]
         print(net, '| cells more than 150 km from the sea:', len(e), '| with as little as the coast on average:', int((e <= v).sum()), '| the darkest of them, times the coast:', round(float(e.min() / v), 2))
+elif mode == 'islands':
+    sea = ~ground
+    free = sea & ~within(ground, 50)
+    print(HEAD)
+    for arg in sys.argv[6:]:
+        name, y, x = arg.split(',')
+        ring = [r for r in BORDERS[CC]['rings'] if Path(np.array(r)[:, :2]).contains_point((float(x), float(y)))]
+        assert len(ring) == 1, name
+        L = inside(ring)
+        if not L.any():
+            show(f'{name} (0 cells)', None, [])
+            continue
+        q = np.argwhere(L)
+        q = q - q.min(0)
+        h, wd = q.max(0)
+        R, seen = [], set()
+        for Q in (q, np.c_[h - q[:, 0], q[:, 1]], np.c_[q[:, 0], wd - q[:, 1]], np.c_[h - q[:, 0], wd - q[:, 1]]):
+            key = tuple(sorted(map(tuple, Q.tolist())))
+            if key in seen:
+                continue
+            seen.add(key)
+            for a in range(0, len(S) - h, 2):
+                for c in range(0, len(W) - wd, 2):
+                    if free[Q[:, 0] + a, Q[:, 1] + c].all():
+                        m = np.zeros(X.shape, bool)
+                        m[Q[:, 0] + a, Q[:, 1] + c] = True
+                        R.append(both(m, within(m, 100) & sea & ~m))
+        show(f'{name} ({int(L.sum())} cells)', both(L, within(L, 100) & sea), R)
 elif mode == 'lakes':
     dry = home & land & ~within(water, 28)
     print(HEAD)

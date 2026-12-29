@@ -5,7 +5,7 @@ cells of this grid it overlaps, by the share of its area in each. So the map can
 it looks like blocks of two or three cells. Totals are rounded to whole numbers at the end.
 Keeps cells whose centre is inside the country, as tools/make_grid.py does. The border has two rings: the mainland (with
 Kenya's parts of Lakes Victoria and Turkana) and a small island in the Lamu archipelago. If a ring
-got no cell centre inside, the cells its line passes through would be kept for it (the rule Papua New Guinea uses, pull request #22); the script
+got no cell centre inside, the cells its line passes through would be kept for it (the rule of countries/PG); the script
 says for each ring which way it went."""
 import os, sys
 import numpy as np

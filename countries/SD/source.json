@@ -1,0 +1,15 @@
+{
+ "country": "SD",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The whole country inside the project's border is covered, the desert in the north too. That border is Natural Earth's (1:50 million): Sudan without South Sudan, the 22 N line in the north (so the Hala'ib triangle is in Egypt and Bir Tawil in Sudan), and Abyei, Heglig and Kafia Kingi inside Sudan",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py also reads WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28, in English and Arabic, for open lightning data from Sudan's weather service (the Sudan Meteorological Authority, al-Hay'a al-'Amma lil-Arsad al-Jawwiya), for a Sudanese lightning network, the power company and a national open data portal. The authority's site https://ersad.gov.sd/ returned only the word 'loading...' (its pages are drawn by script), so no data section, terms or licence could be read there. News stories (Al Arabiya, August 2025) quote the authority's warnings of thunderstorms, not lightning counts. A WMO members page found in the search (community.wmo.int/members/sdn) answered 404. A page of the ACLE network maps lightning deaths from news reports, not strokes. No Sudanese lightning network, open data portal or lightning archive was found. GAPS.md points to EUMETSAT's MTG Lightning Imager satellite; its Data Store needs an account, so it was not tried. So the map comes from the world grid FLASHMAP, as for Paraguay and Chad: ground strokes only, daily, 2019-2025."
+}

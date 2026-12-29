@@ -1,0 +1,15 @@
+{
+ "country": "SR",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The whole country inside the project's border is covered",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py also reads WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28, in Dutch (Suriname's official language) and English, for open lightning data from Suriname's weather service (Meteorologische Dienst Suriname, MDS), the power company EBS (Energiebedrijven Suriname), the water information system SWRIS and a national open data portal. The MDS site https://meteosur.sr/ (and www.) could not be reached: its name did not resolve. The searches found no MDS page offering lightning data or maps; they found MDS seasonal outlooks and newsletters on gov.sr, and news of KNMI (the Dutch weather service) working with MDS on weather balloons, stations and early warning, nothing on lightning sensors. SWRIS (https://swris.sr/), which holds Suriname's climate data, takes data requests through a form; its page on data policy could not be read because the site's certificate has expired, so that path was stopped there. No mention of lightning data from EBS was found, and no Surinamese open data portal turned up in the search. The nearest regional record found is STARNET data from Cayenne, French Guiana, in the NCAR archive: not Suriname, not the whole country. So the map comes from the world grid FLASHMAP, as for Guyana, Brazil and Paraguay: ground strokes only, daily, 2019-2025."
+}

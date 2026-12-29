@@ -8,7 +8,7 @@ usage: python3 test.py FLASHMAP_FILE lakes.geojson WGLC_FILE
 The data is a count per day and cell of about 28 km, so masts cannot be tested. Things 30 km wide or more can.
 Every split below was chosen before its result was seen.
 Lakes: the cells whose centre is on the water, against the land cells within 100 km. Lake Victoria is taken whole, with its
-parts in Uganda and Tanzania (as in the Tanzania pull request, #42), and also with only Kenya's part (the lake cells
+parts in Uganda and Tanzania (as in countries/TZ), and also with only Kenya's part (the lake cells
 inside Kenya's border) against the land within 100 km of it. Lake Turkana is taken whole (all its cells are inside Kenya's border).
 Shore: the land cells whose centre is within 25 km of Lake Victoria's outline, against the land cells 50 to 100 km from it;
 for the whole lake and for Kenya's land alone.

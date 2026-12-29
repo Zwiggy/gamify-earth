@@ -57,7 +57,7 @@
   },
   "BR": {
    "difficulty": 2,
-   "clue": "INPE publishes a 0.25 degree table of ground lightning density, Creative Commons Attribution. It is built from satellite data: https://dados.gov.br/dados/conjuntos-dados/descargas-atmosfericas-ng"
+   "clue": "Done from a world grid: see countries/BR. INPE's own open map (a 0.25 degree table of average ground lightning, estimated from the TRMM satellite) could not be read on 2026-12-28: https://dados.gov.br/dados/conjuntos-dados/descargas-atmosfericas-ng is drawn by a script and its API asks for a token, and the catalogue record https://data.inpe.br/geonetwork/srv/api/records/5ea5ae5a-8b1d-4a0c-a8fc-067bda964569 answered 502. When it answers, read its licence and compare it with the map. No open archive of single strokes from INPE's BrasilDAT network was found."
   },
   "KR": {
    "difficulty": 2,
@@ -203,6 +203,122 @@
   "MN": {
    "difficulty": 3,
    "clue": "Done from a world grid: see countries/MN. No open Mongolian lightning data was found on 2026-12-28: the weather service's sites https://namem.gov.mn/en and https://weather.gov.mn have forecasts, radar and a hazard page but no lightning data, and a December 2026 preprint says Mongolia has no domestic lightning location network. Thunder days from the weather stations would be the first thing to compare the map with, if they become open."
+  },
+  "PG": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/PG. No open lightning data from Papua New Guinea itself was found on 2026-12-28: the National Weather Service's site http://www.pngmet.gov.pg/ has forecasts, rainfall data and satellite pictures but no lightning page, and no network run by the power company or a university turned up. If one appears, compare it with the map."
+  },
+  "MG": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/MG. No open lightning data from Meteo Madagascar was found on 2026-12-28: https://www.meteomadagascar.mg/ has forecasts, warnings and rainfall maps, and gives weather data on request. The Indian Ocean Commission is buying it a lightning detection system (https://fr.allafrica.com/stories/202611160788.html); if its data is ever opened, read the licence and compare it with the map."
+  },
+  "PY": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/PY. No open Paraguayan lightning data was found on 2026-12-28. The weather service's site http://tesai-reka.meteorologia.gov.py/rayos-distribucion-espacial shows average ground strokes 2012-2020 from DMH data, but only for six north-eastern departments, as maps and charts, with no licence. The open data portal https://www.datos.gov.py was down for maintenance."
+  },
+  "LA": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/LA. No open Lao lightning data was found on 2026-12-28. The weather service's address http://www.dmh.gov.la/ did not resolve. A 2013 World Bank and UNISDR report (https://www.uncclearn.org/wp-content/uploads/library/unisdr33.pdf) proposed a lightning detection system for the weather service; no sign was found that one was built. Nothing from the power company EDL or the Mekong River Commission."
+  },
+  "ZM": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ZM. No open Zambian lightning data was found on 2026-12-28. The weather service's data request form https://zmd.gov.zm/data-request/ offers rainfall, temperatures and pressure, not lightning, and states no licence. ACLE's GLD360 maps of Africa are pictures for personal use only. The weather service uses EUMETSAT's MTG Lightning Imager, whose Data Store needs an account."
+  },
+  "BW": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/BW. No open lightning data from Botswana was found on 2026-12-28. The Department of Meteorological Services takes requests for climatological data on a form (https://www.gov.bw/environmental-management/request-climatological-data; its certificate had expired when tried), and no lightning network or data set of its own, or of the power company BPC, was found. South Africa's SALDN may reach into Botswana, but its data is given on request, with no open licence found."
+  },
+  "MZ": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/MZ. No open Mozambican lightning data was found on 2026-12-28. The weather service INAM (https://inam.gov.mz/) has a data request form and a WIS2 box with station observations only. It has lightning sensors through a 2018 partnership with Earth Networks, but no open archive of their strokes was found."
+  },
+  "KH": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/KH. No open Cambodian lightning data was found on 2026-12-28. The Department of Meteorology's site https://www.cambodiameteo.com/ has forecasts, radar, satellite pictures and weather stations, but no lightning and no open data; Open Development Cambodia and the Mekong River Commission have none either."
+  },
+  "ZW": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ZW. No open Zimbabwean lightning data was found on 2026-12-28. The weather service's site https://www.weatherzw.org.zw/ has a map viewer, stations, satellite images and rainfall reports, but no lightning data. ZESA put lightning counters at weather stations and planned a national lightning map with the University of Zimbabwe from 1996, according to articles kept by ACLE; no map or data from it was found."
+  },
+  "MM": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/MM. No open Myanmar lightning data was found on 2026-12-28. The weather service (DMH, https://www.moezala.gov.mm/) shows forecasts, satellite and radar images but no lightning data and no licence; its 'Data Portal' link http://dmh-cdp.wowspace.org did not answer. A 2015 announcement of a private nationwide lightning network (Earth Networks with Lucky Bird) says nothing of open data."
+  },
+  "KZ": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/KZ. No open Kazakh lightning data was found on 2026-12-28. Kazhydromet's site https://www.kazhydromet.kz/ru has radar, snow and river maps but no lightning; its station database https://meteo.kazhydromet.kz/database_meteo/ did not answer, so whether it holds thunder days is open. A research network, KazLDN (Institute of Space Techniques and Technologies, Almaty, from 2015), publishes no data that could be found."
+  },
+  "MW": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/MW. The weather service (DCCMS) runs a lightning network (Nowcast LINET, bought in 2019), but no open data from it was found on 2026-12-28. Its data request form https://www.metmalawi.gov.mw/data-requests/ offers rainfall, temperature, wind and vegetation, states no licence and does not mention lightning; its WIS2 box https://wis2.metmalawi.gov.mw/oapi/collections holds only station observations."
+  },
+  "NI": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/NI. No open Nicaraguan lightning data was found on 2026-12-28. INETER's sites https://www.ineter.gob.ni/ and https://servmet.ineter.gob.ni/ fail certificate checking, so they could not be read. A regional network of 32 sensors in six Central American countries, Nicaragua among them, is processed in Panama; no open data from it was found. NCAR's EOL archive has Vaisala strokes for Central America, but only for May to October 2004 and with no licence named: https://doi.org/10.26023/N7H8-G9HQ-620W"
+  },
+  "EC": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/EC. No open Ecuadorian lightning data was found on 2026-12-28. The weather service INAMHI (https://www.inamhi.gob.ec/) quotes stroke counts from a satellite sensor in the news but publishes no lightning data; the open data portal https://www.datosabiertos.gob.ec answered with a firewall page."
+  },
+  "GY": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/GY. No open Guyanese lightning data was found on 2026-12-28. The Hydrometeorological Service's site https://hydromet.gov.gy/ did not answer, and no page of it offering lightning data turned up in searches; data.gov.gy does not exist."
+  },
+  "TZ": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/TZ. No open Tanzanian lightning data was found on 2026-12-28. The weather service's site https://www.meteo.go.tz/ has forecasts, warnings and bulletins but no lightning data and no data licence. Earth Networks' lightning network around Lake Victoria (HIGHWAY project) is said to be archived by NASA's GHRC for a box from 12 S to 4 N, 26 to 40 E; its pages could not be read and its licence was not checked."
+  },
+  "HN": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/HN. No open Honduran lightning data was found on 2026-12-28. The weather service CENAOS (COPECO) https://cenaos.copeco.gob.hn/ has no lightning page. A regional Central American network (AECID, EU funds, built by DTN, 32 sensors, seven of them in Honduras) exists, but no public data or licence for it was found. The IRI Data Library holds weather-service data behind a sign-in."
+  },
+  "UZ": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/UZ. No open Uzbek lightning data was found on 2026-12-28. Uzhydromet's portal https://data.meteo.uz/ has weather, radar and climate counts but no lightning; its API needs an application by e-mail. Uzhydromet's open data page on gov.uz answered 403. Thunder days from its stations would be the first thing to try."
+  },
+  "SR": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/SR. No open Surinamese lightning data was found on 2026-12-28. The weather service's site https://meteosur.sr/ did not resolve, and no page of it offering lightning data turned up in searches; SWRIS (https://swris.sr/), which holds climate data, takes requests through a form and its certificate had expired."
+  },
+  "TD": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/TD. No open Chadian lightning data was found on 2026-12-28. The weather service's site https://meteotchad.org has bulletins, satellite pictures, station data through WIS2 and a data request menu, but no lightning data and no licence. A news story quotes the private network Meteorage, which is not open. EUMETSAT's MTG Lightning Imager needs an account."
+  },
+  "GA": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/GA. No open Gabonese lightning data was found on 2026-12-28: no website of the weather service (DGM) came up, and its WMO entry lists only a warning feed and a forecast page. EUMETSAT's MTG Lightning Imager covers Gabon, but its Data Store needs an account."
+  },
+  "ML": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ML. No open Malian lightning data was found on 2026-12-28. The weather service's site https://www.malimeteo.ml/ has bulletins, rainfall, satellite images and a data request menu, but no lightning page and no licence; its WIS2 record holds station observations only. No national open data portal with weather data was found."
+  },
+  "GT": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/GT. No open Guatemalan lightning data was found on 2026-12-28. The weather service INSIVUMEH https://insivumeh.gob.gt/ shows a map of where its lightning sensors are (Sensores Remotos, 'Mapa con ubicacion de red de rayos'), but no stroke data, download or licence; its online data requests do not offer lightning. A regional Central American network (AECID, EU funds, built by DTN) counts Guatemala's weather service among its beneficiaries; no public data or licence for it was found. datos.gob.gt answered 403."
+  },
+  "ET": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ET. No open Ethiopian lightning data was found on 2026-12-28. The weather institute's data policy https://www.ethiomet.gov.et/data-policy sells data on request, mostly on paper, and forbids passing it on; it does not mention lightning. A search summary says its station network master plan includes a 12-station lightning network; nothing found says it was built or that its data is open."
+  },
+  "NE": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/NE. No open lightning data from Niger was found on 2026-12-28. The weather service (Direction de la Meteorologie Nationale) publishes bulletins and seasonal forecasts but no lightning data; the address www.meteo-niger.net named in one of its papers now holds a travel blog. ASECNA uses commercial Earth Networks lightning data for aviation, which is not open."
+  },
+  "SD": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/SD. No open Sudanese lightning data was found on 2026-12-28. The Sudan Meteorological Authority's site https://ersad.gov.sd/ showed only 'loading...', so no data section or licence could be read. News stories quote its thunderstorm warnings, not lightning counts. EUMETSAT's MTG Lightning Imager needs an account."
+  },
+  "MR": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/MR. No open Mauritanian lightning data was found on 2026-12-28: no website of the weather service (Office National de la Météorologie) came up, the WMO WIS2 catalogue has no Mauritanian record, and the lightning network ASECNA uses for aviation (Earth Networks) is commercial."
+  },
+  "SN": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/SN. No open Senegalese lightning data was found on 2026-12-28. The weather service ANACIM's site https://www.anacim.sn/ has forecasts, climate bulletins, a Maproom and a form to request weather data, but no lightning page and no licence. No national open data portal with weather data was found."
+  },
+  "SO": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/SO. No open Somali lightning data was found on 2026-12-28. The weather service's site https://meteosomalia.so/ has forecasts, a map viewer and station lists, but no lightning data and no data licence; FAO SWALIM's site https://www.faoswalim.org/ gave a server error. The project's border for Somalia leaves out Somaliland, so the map does too."
   }
  }
 }
