@@ -303,6 +303,10 @@
   "NE": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/NE. No open lightning data from Niger was found on 2026-12-28. The weather service (Direction de la Meteorologie Nationale) publishes bulletins and seasonal forecasts but no lightning data; the address www.meteo-niger.net named in one of its papers now holds a travel blog. ASECNA uses commercial Earth Networks lightning data for aviation, which is not open."
+  },
+  "SD": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/SD. No open Sudanese lightning data was found on 2026-12-28. The Sudan Meteorological Authority's site https://ersad.gov.sd/ showed only 'loading...', so no data section or licence could be read. News stories quote its thunderstorm warnings, not lightning counts. EUMETSAT's MTG Lightning Imager needs an account."
   }
  }
 }
