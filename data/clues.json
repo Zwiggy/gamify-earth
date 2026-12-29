@@ -134,7 +134,7 @@
   },
   "BY": {
    "difficulty": 2,
-   "clue": "Finland's open lightning service (CC BY 4.0) reaches here but fades: against the worldwide WGLC grid it has 4.5 strokes to one in the north-west and 0.1 or less in the south-east (2014-2025). A map from it alone shows the network's reach, not the lightning. Draw the map from an even source (countries/CD shows WGLC, countries/AO FLASHMAP) and use FMI's exact strokes for the mast test: 45 structures of 150 m or more gave 2.7 times chance in 2015-2017."
+   "clue": "Finland's open lightning service (CC BY 4.0) reaches here but fades: against the worldwide WGLC grid it has about 4 strokes to one in the north-west and 0.1 or less in the far south-east (2014-2025). A map from it alone shows the network's reach, not the lightning. Draw the map from an even source (countries/CD shows WGLC, countries/AO FLASHMAP) and use FMI's exact strokes for the mast test: 45 structures of 150 m or more gave 2.7 times chance in 2015-2017."
   },
   "PL": {
    "difficulty": 2,
