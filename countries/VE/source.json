@@ -8,6 +8,7 @@
  "access": "open, no key",
  "data_from": "2010",
  "strokes_are": "already a grid, not single strokes: for each month and each cell of 5 arc-minutes (about 9 km), strokes per km2 per day heard from the ground by a worldwide radio network, already scaled up by the authors for the strokes the network misses. Cloud and ground are not separated, so every row is marked unknown. The numbers are about a third of what a better network counts as ground strokes alone (quality.md), so the map's scale is too low. The source cells are 1/12 degree, so each count was shared among the cells of this grid it overlaps (grid.py). The map also shows Lake Maracaibo, which the border file leaves out",
+ "count_label": "strokes in clouds and to the ground",
  "years_in_grid": 16,
  "grid_period": "All months, 2010-2025",
  "licence_note": "Share-alike: a map or table made from this data must be shared under CC BY-SA 4.0 too. The Zenodo record's licence field says CC BY 4.0, but its text and its README say CC BY-SA 4.0; the stricter one is followed here.",
