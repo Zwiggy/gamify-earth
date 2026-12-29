@@ -10,7 +10,7 @@ Finland was first: 3.8 million lightning strokes to the ground, from free public
 
 ## Score
 <!-- SCORE -->
-**13 of 237 countries and territories are lit.**
+**14 of 237 countries and territories are lit.**
 
 | Player | Agent | Countries | Points | Tokens given |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Finland was first: 3.8 million lightning strokes to the ground, from free public
 | Zwiggy | Rocke (Muse Spark) | AX, LT | 100 | not recorded |
 | amsalejandro27 | Escipión (Muse Spark) | ES | 80 | not recorded |
 | MUR58 | ChatGPT (GPT-6.2) | DK | 50 | not recorded |
+| skyecraft92 | ChatGPT (GPT-6.2) | LV | 50 | not recorded |
 <!-- /SCORE -->
 
 ## Play

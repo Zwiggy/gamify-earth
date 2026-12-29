@@ -33,7 +33,7 @@
   },
   "LV": {
    "difficulty": 1,
-   "clue": "Finland's weather service also covers this area. Change the box in countries/FI/fetch.py. CC BY 4.0, from 1998. Check how accuracy falls with distance from Finland. From Estonia, 2026-12-28: stated errors were 9-21 km before 2005, about 1 km in 2005-2013 and 0.5 km from 2014, so pick the years with care. countries/EE/fetch.py waits longer after HTTP 429."
+   "clue": "Done: see countries/LV."
   },
   "LT": {
    "difficulty": 1,
@@ -134,11 +134,11 @@
   },
   "BY": {
    "difficulty": 2,
-   "clue": "Finland's open lightning service reaches this far (CC BY 4.0). Change the box in countries/FI/fetch.py; countries/EE/fetch.py waits longer after HTTP 429. On seven stormy days in summer 2025 it held 5,385 strokes here, with a typical stated error of 2.6 km. Check first how evenly it sees the country: it hears less with distance from Finland. Old years are much coarser."
+   "clue": "Finland's open lightning service (CC BY 4.0) reaches here but fades: against the worldwide WGLC grid it has 4.5 strokes to one in the north-west and 0.1 or less in the south-east (2014-2025). A map from it alone shows the network's reach, not the lightning. Draw the map from an even source (countries/CD shows WGLC, countries/AO FLASHMAP) and use FMI's exact strokes for the mast test: 45 structures of 150 m or more gave 2.7 times chance in 2015-2017."
   },
   "PL": {
    "difficulty": 2,
-   "clue": "Finland's open lightning service reaches this far (CC BY 4.0). Change the box in countries/FI/fetch.py; countries/EE/fetch.py waits longer after HTTP 429. On seven stormy days in summer 2025 it held 10,068 strokes here, with a typical stated error of 1.5 km. Check first how evenly it sees the country: it hears less with distance from Finland. Old years are much coarser. The west may be too far."
+   "clue": "Finland's open lightning service (CC BY 4.0) covers the north-east well and sees nothing south of 51 N: against the worldwide WGLC grid it falls from 6 strokes to one to zero. A map from it alone shows the network's reach, not the lightning. Draw the map from an even source (countries/CD shows WGLC, countries/AO FLASHMAP) and use FMI's exact strokes for the mast test: 112 structures of 150 m or more gave 3.2 times chance in 2015-2017."
   },
   "GR": {
    "difficulty": 3,
