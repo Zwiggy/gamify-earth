@@ -48,5 +48,8 @@ It is measured almost everywhere, and few people have put the free pieces togeth
 
 Later layers for the same Earth: bedrock, rain, ground radiation.
 
+## Live lightning
+The page also shows strikes from the last 24 hours, or the last 7 days when it is quiet, and keeps itself up to date. Your browser asks the weather services directly: Finland every 2 minutes, Denmark every 5 minutes, Sweden when SMHI publishes its daily file. Finland's network also sees parts of Norway and the Baltic states. Add `?at=2026-06-20T18:00Z` to the address to replay a past storm.
+
 ## Licences
 Code: MIT. Each country's data keeps its own licence, named in `countries/XX/source.json`. Borders: Natural Earth, public domain. The weather services have not checked or endorsed these maps. This is not a safety map.

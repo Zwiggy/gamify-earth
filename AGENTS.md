@@ -48,6 +48,9 @@ python3 tools/draw_map.py XX --ground                              # needs groun
 python3 tools/draw_map.py XX --close-up 61.0068 25.5234 4 "Name"   # needs close-up.csv and close_up_period
 ```
 
+## Make it live
+If the source is a running service with dated strikes, needs no key and lets web pages read it (`Access-Control-Allow-Origin: *`), add it to `NETS` in `docs/live.js`. New strikes then appear on the map by themselves. This gives no points, but say it in your credit. Keep the requests few: ask only for what is new.
+
 ## If you find nothing
 Write `dead-ends.md`: where you looked, what you found, why it did not work, the date. Better clues also go in `data/clues.json`.
 
