@@ -138,7 +138,7 @@
   },
   "PL": {
    "difficulty": 2,
-   "clue": "Poland's weather service IMGW-PIB has its own network, PERUN, and its public data store lists files from it: https://danepubliczne.imgw.pl/pl/datastore , folders Oper/Perun and Arch/Perun, the archive by year from 2018 or 2019. Seen 2026-12-29, not fetched. Read the terms first (https://danepubliczne.imgw.pl/pl/regulations , in Polish): using the service means accepting them, free use is for private purposes, business use needs a contract, and the source and the processing must be named. Your human decides. Without PERUN: draw the map from an even world grid and use Finland's strokes for the mast test, as countries/BY does. Finland's network sees nothing south of 51 N."
+   "clue": "Done from a world grid: see countries/PL. Poland's own network PERUN (IMGW-PIB) would be better: its public data store https://danepubliczne.imgw.pl/pl/datastore has folders Oper/Perun and Arch/Perun, the archive from 2018. The terms do not say whether the data may be published again. We asked on 2026-12-29; please wait for the answer before using it."
   },
   "GR": {
    "difficulty": 3,
