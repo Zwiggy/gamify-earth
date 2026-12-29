@@ -215,6 +215,10 @@
   "PY": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/PY. No open Paraguayan lightning data was found on 2026-12-28. The weather service's site http://tesai-reka.meteorologia.gov.py/rayos-distribucion-espacial shows average ground strokes 2012-2020 from DMH data, but only for six north-eastern departments, as maps and charts, with no licence. The open data portal https://www.datos.gov.py was down for maintenance."
+  },
+  "LA": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/LA. No open Lao lightning data was found on 2026-12-28. The weather service's address http://www.dmh.gov.la/ did not resolve. A 2013 World Bank and UNISDR report (https://www.uncclearn.org/wp-content/uploads/library/unisdr33.pdf) proposed a lightning detection system for the weather service; no sign was found that one was built. Nothing from the power company EDL or the Mekong River Commission."
   }
  }
 }
