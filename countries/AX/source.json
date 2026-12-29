@@ -1,0 +1,15 @@
+{
+ "country": "AX",
+ "source": "Finnish Meteorological Institute open data (NORDLIS lightning network)",
+ "url": "https://en.ilmatieteenlaitos.fi/open-data",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://en.ilmatieteenlaitos.fi/open-data-licence",
+ "attribution": "Lightning data: Finnish Meteorological Institute (NORDLIS network), CC BY 4.0, retrieved 2026-12-29; aggregated into 0.1-degree grid cells",
+ "access": "open, no key",
+ "data_from": "1998 for the FMI network; cloud/ground separation and sub-kilometre stated errors in the Åland box appear from mid-2004, so the grid starts with the first full season after that change, 2005",
+ "strokes_are": "single located strokes with coordinates, from ground sensors; cloud and ground separated; the grid counts ground strokes (every stroke, not flashes: a flash has about 2.2 ground strokes in Åland, measured May-September 2023 and 2025)",
+ "years_in_grid": 22,
+ "grid_period": "May to September, 2005-2026",
+ "close_up_period": "May to September, 2007-2026",
+ "found_how": "Åland is an autonomous region of Finland inside the NORDLIS network area, as the GAPS.md clue said: Finland's weather service covers it. The archive is FMI's open data service, stored query fmi::observations::lightning::multipointcoverage, asked with a bounding box around the archipelago instead of Finland. No key, at most four requests at once."
+}
