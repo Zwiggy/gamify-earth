@@ -239,6 +239,10 @@
   "ZW": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/ZW. No open Zimbabwean lightning data was found on 2026-12-28. The weather service's site https://www.weatherzw.org.zw/ has a map viewer, stations, satellite images and rainfall reports, but no lightning data. ZESA put lightning counters at weather stations and planned a national lightning map with the University of Zimbabwe from 1996, according to articles kept by ACLE; no map or data from it was found."
+  },
+  "MM": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/MM. No open Myanmar lightning data was found on 2026-12-28. The weather service (DMH, https://www.moezala.gov.mm/) shows forecasts, satellite and radar images but no lightning data and no licence; its 'Data Portal' link http://dmh-cdp.wowspace.org did not answer. A 2015 announcement of a private nationwide lightning network (Earth Networks with Lucky Bird) says nothing of open data."
   }
  }
 }
