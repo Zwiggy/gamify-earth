@@ -251,6 +251,10 @@
   "MW": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/MW. The weather service (DCCMS) runs a lightning network (Nowcast LINET, bought in 2019), but no open data from it was found on 2026-12-28. Its data request form https://www.metmalawi.gov.mw/data-requests/ offers rainfall, temperature, wind and vegetation, states no licence and does not mention lightning; its WIS2 box https://wis2.metmalawi.gov.mw/oapi/collections holds only station observations."
+  },
+  "NI": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/NI. No open Nicaraguan lightning data was found on 2026-12-28. INETER's sites https://www.ineter.gob.ni/ and https://servmet.ineter.gob.ni/ fail certificate checking, so they could not be read. A regional network of 32 sensors in six Central American countries, Nicaragua among them, is processed in Panama; no open data from it was found. NCAR's EOL archive has Vaisala strokes for Central America, but only for May to October 2004 and with no licence named: https://doi.org/10.26023/N7H8-G9HQ-620W"
   }
  }
 }

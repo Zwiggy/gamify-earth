@@ -1,0 +1,15 @@
+{
+ "country": "NI",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The whole country inside the project's border is covered. That border is one ring with no holes, so Lake Nicaragua and Lake Managua are part of the country on the map",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py also reads WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28, in Spanish and English, for open lightning data from Nicaragua's weather service INETER, the power companies (ENATREL, ENEL), civil protection and a national open data portal. INETER's sites https://www.ineter.gob.ni/ and https://servmet.ineter.gob.ni/ could not be read: both fail certificate checking ('unable to get local issuer certificate'), so that path was stopped there and the sites were not opened any other way. Searches found no lightning data from INETER, ENATREL or ENEL, and no Nicaraguan open data portal. A DTN case study (https://www.dtn.com/wp-content/uploads/2025/05/lightning-detection-networks.pdf, as summarised by the search) describes a regional network of 32 sensors in Honduras, Guatemala, Costa Rica, Nicaragua, El Salvador and Panama, paid for by AECID with AEMET, processed in Panama; no open data from it was found. NCAR's EOL archive has 'Central American National Lightning Data Network (non-Conus) Strike Positions' (https://doi.org/10.26023/N7H8-G9HQ-620W), from Vaisala, but only for 24 May to 4 October 2004, to be ordered, with no licence named; it was not used. The clue in GAPS.md points to NOAA's GOES GLM satellite: it sees flashes from space, about 10 km wide, and does not separate cloud from ground. FLASHMAP counts strokes to ground located from the ground, which is what this project maps, so the map comes from FLASHMAP, as for Paraguay: ground strokes only, daily, 2019-2025."
+}
