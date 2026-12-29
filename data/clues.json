@@ -191,6 +191,10 @@
   "CM": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/CM. No open Cameroonian lightning data was found on 2026-12-28. The climate observatory ONACC's site https://onacc.cm/en has bulletins and a climate data service but nothing on lightning and no licence; its bulletins report lightning damage, not strokes. No website with data from the weather service (Direction de la Meteorologie Nationale) was found."
+  },
+  "KE": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/KE. No open Kenyan lightning data was found on 2026-12-28. The Kenya Meteorological Department's site https://meteo.go.ke/ has a map viewer, map rooms, station lists and satellite pictures but no lightning data and no data licence. Searches found no lightning data from Kenya Power, KenGen or the open data portal. Earth Networks' lightning network around Lake Victoria (HIGHWAY project) is said to be archived by NASA; its licence was not checked."
   }
  }
 }
