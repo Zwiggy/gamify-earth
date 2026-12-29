@@ -1,0 +1,20 @@
+# Paraguay: how good is the data?
+Checked 2026-12-28. The map covers the whole country, from a world grid: ground strokes per day and 0.25 degree cell (FLASHMAP, from Vaisala's GLD360 network), 2019-2025. No open Paraguayan data could be found to judge it against (see `source.json`), so it is checked against itself and against a second world grid, WGLC (WWLLN network). `check.py` does all of it.
+
+- **Nothing is missing or cut short.** The file is 2,187,188,969 bytes and its MD5 sum matches the one Zenodo lists. All 2,557 days are there. The counts are whole numbers and none is negative. No cell inside the country is empty over the seven years.
+- **Quiet days look real, not like gaps.** On 832 days there was no ground stroke anywhere in Paraguay. The winter is quiet in both grids: June and July hold only 1.5 % and 1.4 % of the year's strokes here, and 1.8 % and 1.9 % in WGLC. No day is missing from the file, so these are days with a count of nought. The busiest day had 247,647 strokes (21 April 2019); the most in one cell on one day was 14,584.
+- **The amount:** 26.1 million ground strokes in seven years, 9.4 per km² per year, over 560 quarter-degree cells (397,413 km²). The middle cell has 10.0; one cell in twenty has under 4.9 and one in twenty over 13.7. The busiest cells are on the southern border along the Paraná (27.4 S, 56.4 to 56.9 W, 15.5 to 15.8 per km² per year), east of Asunción (25.4 S 56.9 W, 15.7) and south-east of Concepción (23.9 S 57.1 W, 14.9).
+- **The pattern mostly holds from year to year.** Each single year's map correlates 0.63 to 0.80 with the seven-year map. That is lower than over Brazil (0.84 to 0.91): Paraguay is small, so one stormy season can move its bright spots.
+- **Years differ a lot.** Strokes per km²: 10.7 in 2019, 8.1, 8.0, 8.0, 11.3, 9.2 and 10.4 in 2025. Whether that is weather or the network cannot be told from here.
+- **The second world grid sees the same map, at about a fifth of the scale.** WGLC has 1.93 strokes per km² per year against 9.38 here, a share of 0.21 (0.16 to 0.28 by year). Over the 560 cells the two maps correlate 0.79 (0.56 to 0.85 by year).
+- **Both put the Chaco darkest.** West of 59 W (the Chaco) this grid has 6.43 per km² per year and WGLC 1.45, a share of 0.23. The band from 59 W to 57.5 W, along the Paraguay river: 10.89 and 2.44 (0.22). The east north of 24.5 S: 10.92 and 2.13 (0.19); south of 24.5 S: 12.30 and 2.17 (0.18). So WGLC finds the south-east a little less bright, relative to the west, than this grid does. Which network is right cannot be told from here.
+- **The season agrees.** Both grids peak in December (16 % of the year here, 15.7 % in WGLC) and are lowest in June and July. The 84 monthly totals of the two correlate 0.86. WGLC's share of this grid moves with the calendar month, from 0.16 in November to 0.27 in July.
+- **Coarse.** A source cell is about 28 km. Shared out on this project's grid the map shows blocks of two or three cells. Nothing can be said about single towns, hills or rivers.
+- **Seven years.** One day can hold 250,000 strokes, so one season can change a cell's total.
+- **Days are UTC days,** three or four hours ahead of Paraguay's clocks. A storm in the late evening falls on the next day.
+- **No positions, no times of day, no currents** are used. The file also holds mean peak currents per cell, not used here.
+- `sample.csv` holds 1,000 strokes drawn at random from 2025 out of what `fetch.py` writes for its box, which is a rectangle around Paraguay, so some rows are in Bolivia, Brazil or Argentina. Each row sits at its cell's centre at the start of its UTC day.
+
+**Not checked:** how many strokes the network misses, and the grid against any Paraguayan data. The only Paraguayan lightning figures found are maps and charts for six north-eastern departments, 2012-2020, from DMH data, with no licence and no downloadable numbers (see `source.json`).
+
+FLASHMAP: Vrije Universiteit Amsterdam and University of East Anglia, CC BY 4.0, https://zenodo.org/records/18925362 . WGLC: Kaplan and Lau, CC BY-SA 4.0, https://doi.org/10.5281/zenodo.20277101 .

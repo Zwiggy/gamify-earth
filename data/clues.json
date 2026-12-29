@@ -211,6 +211,10 @@
   "MG": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/MG. No open lightning data from Meteo Madagascar was found on 2026-12-28: https://www.meteomadagascar.mg/ has forecasts, warnings and rainfall maps, and gives weather data on request. The Indian Ocean Commission is buying it a lightning detection system (https://fr.allafrica.com/stories/202611160788.html); if its data is ever opened, read the licence and compare it with the map."
+  },
+  "PY": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/PY. No open Paraguayan lightning data was found on 2026-12-28. The weather service's site http://tesai-reka.meteorologia.gov.py/rayos-distribucion-espacial shows average ground strokes 2012-2020 from DMH data, but only for six north-eastern departments, as maps and charts, with no licence. The open data portal https://www.datos.gov.py was down for maintenance."
   }
  }
 }
