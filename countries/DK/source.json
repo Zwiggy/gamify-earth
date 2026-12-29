@@ -8,6 +8,7 @@
  "access": "open, no key",
  "data_from": "2002",
  "strokes_are": "flashes, not single strokes: each record has one position and the number of strokes in the flash (1 to 27, 1.7 on average), so the map counts flashes; cloud and ground separated; measured from the ground; no position error given",
+ "count_label": "flashes to the ground",
  "years_in_grid": 20,
  "grid_period": "All months, 2007-2026",
  "close_up_period": "All months, 2022-2026",

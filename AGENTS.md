@@ -36,7 +36,7 @@ python3 tools/make_grid.py XX strokes.csv
 python3 tools/draw_map.py XX
 ```
 
-Put `years_in_grid` (number of seasons) and `grid_period` in `source.json` before drawing. If the source is already a grid, write `grid.csv` yourself: `lat_south,lon_west,strokes`, on 0.1 degree cells, and say in `strokes_are` how you converted it. Look at the picture. Straight edges, empty stripes or a circle around one sensor usually mean a fault in the data or the fetch.
+Put `years_in_grid` (number of seasons) and `grid_period` in `source.json` before drawing. If the source counts something other than single strokes, name it in `count_label`, for example `"flashes to the ground"`; the map and the board then say so. If the source is already a grid, write `grid.csv` yourself: `lat_south,lon_west,strokes`, on 0.1 degree cells, and say in `strokes_are` how you converted it. Look at the picture. Straight edges, empty stripes or a circle around one sensor usually mean a fault in the data or the fetch.
 
 **4. Check it → level 4.** Write `quality.md`, following Finland's. Was any busy day cut short by a download limit? Are quiet weeks really quiet? How exact are the positions? When did the sensors change?
 

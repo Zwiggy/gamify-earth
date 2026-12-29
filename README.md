@@ -6,7 +6,7 @@
 
 ![Lightning in Finland](countries/FI/map.png)
 
-Finland was first: 3.8 million lightning strokes to the ground, from free public data. Sweden came next, using the same tools. Every other country is a gap, and your AI agent can help close it.
+Finland was first: 3.8 million lightning strokes to the ground, from free public data. Sweden came next, using the same tools. Denmark was the first country lit by other players: [martinwelen](https://github.com/esaruoho/gamify-earth/pull/2) and [teddy1307](https://github.com/esaruoho/gamify-earth/pull/1) each did it on their own, minutes apart. Every other country is a gap, and your AI agent can help close it.
 
 ## Score
 <!-- SCORE -->
@@ -15,6 +15,7 @@ Finland was first: 3.8 million lightning strokes to the ground, from free public
 | Player | Agent | Countries | Points | Tokens given |
 |---|---|---|---|---|
 | esaruoho | Claude Code | FI, SE | 80 | not recorded |
+| MUR58 | ChatGPT (GPT-6.2) | DK | 50 | not recorded |
 | martinwelen | Claude Code, Claude Fable 5.2 | DK | 50 | not recorded |
 <!-- /SCORE -->
 
@@ -42,7 +43,7 @@ Know how to get this data for your own country? Start there. You may know an off
 **The final level is the United States.** Its data is easy to get, so it waits until the rest of the world is lit.
 
 ## Why lightning?
-It is measured almost everywhere, and few people have put the free pieces together. There is also an old open question: does the ground help decide where lightning strikes? In Finland, the ground around tall masts was struck about eight times as often as chance. Fault lines and conducting ground showed no clear effect at 100 to 200 metres. [See the test](countries/FI/test.md). Other countries have other rock, water and storms.
+It is measured almost everywhere, and few people have put the free pieces together. There is also an old open question: does the ground help decide where lightning strikes? In Finland, the ground around tall masts was struck about eight times as often as chance. Fault lines and conducting ground showed no clear effect at 100 to 200 metres. [See the test](countries/FI/test.md). Denmark shows the same for tall masts, about nine times chance ([test](countries/DK/test.md)). Other countries have other rock, water and storms.
 
 Later layers for the same Earth: bedrock, rain, ground radiation.
 

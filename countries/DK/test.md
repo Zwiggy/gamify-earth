@@ -22,6 +22,8 @@ Flashes to ground, all months, in 54-58 N, 7-16 E. Main test: 2022-2026, 183,956
 - Structures and turbines within 2 km of a taller group were left out of the lower groups. Things within 300 m of each other count as one site.
 - Nothing was tested about the ground itself (soil, chalk, coast). That is still open for Denmark.
 
+**A second test, by another player.** teddy1307 tested Denmark separately in [pull request #1](https://github.com/esaruoho/gamify-earth/pull/1), opened minutes before this one: 12 guyed masts of 300 m or more, May to September 2021-2025, moving whole storm days together. Result: 1.49 times chance within 1 km (1.11-1.94) and 1.32 within 2 km (1.09-1.60). A different list of masts and a different way of shifting, and it also finds more lightning near tall masts.
+
 **Picture:** `close-up.png` shows the 320 m Rødekro mast, with 11 flashes within 300 m in five years.
 
 Masts, chimneys, pylons and wind turbines: OpenStreetMap contributors, ODbL, https://www.openstreetmap.org/copyright , fetched 2026-12-28. Swedish comparison data: SMHI, CC BY 4.0.

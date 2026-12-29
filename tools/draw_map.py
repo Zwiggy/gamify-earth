@@ -70,7 +70,7 @@ def main():
         y = np.array([(float(r['lat']) - la) * 111.2 for r in S])
         f, ax = plt.subplots(figsize=(10, 11))
         m = (abs(x) < km) & (abs(y) < km)
-        ax.scatter(x[m], y[m], s=16, color='#ffb454', alpha=.75, lw=0, label=f'Lightning stroke to ground ({m.sum()})')
+        ax.scatter(x[m], y[m], s=16, color='#ffb454', alpha=.75, lw=0, label=f"{src.get('count_label', 'lightning strokes to the ground').capitalize()} ({m.sum()})")
         near = int((np.hypot(x, y) < .3).sum())
         ax.add_patch(plt.Circle((0, 0), .3, fill=False, color='#4dd0e1', lw=2.5, label=f'Within 300 m of {label} ({near})'))
         ax.plot([-km * .92, -km * .92 + 1], [-km * .92] * 2, color='white', lw=4)
