@@ -295,6 +295,10 @@
   "GT": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/GT. No open Guatemalan lightning data was found on 2026-12-28. The weather service INSIVUMEH https://insivumeh.gob.gt/ shows a map of where its lightning sensors are (Sensores Remotos, 'Mapa con ubicacion de red de rayos'), but no stroke data, download or licence; its online data requests do not offer lightning. A regional Central American network (AECID, EU funds, built by DTN) counts Guatemala's weather service among its beneficiaries; no public data or licence for it was found. datos.gob.gt answered 403."
+  },
+  "ET": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ET. No open Ethiopian lightning data was found on 2026-12-28. The weather institute's data policy https://www.ethiomet.gov.et/data-policy sells data on request, mostly on paper, and forbids passing it on; it does not mention lightning. A search summary says its station network master plan includes a 12-station lightning network; nothing found says it was built or that its data is open."
   }
  }
 }
