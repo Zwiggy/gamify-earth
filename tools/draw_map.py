@@ -19,7 +19,7 @@ plt.rcParams.update({'figure.facecolor': BG, 'axes.facecolor': BG, 'savefig.face
 def frame(cc, cells):
     """Map window: the country's mainland and every part that has data."""
     big = max(BORDERS[cc]['rings'], key=len)
-    pts = np.vstack([np.array(big), cells]) if len(cells) else np.array(big)
+    pts = np.vstack([np.array(big), cells, cells + CELL]) if len(cells) else np.array(big)
     (x0, y0), (x1, y1) = pts.min(0), pts.max(0)
     p = .03 * max(x1 - x0, y1 - y0)
     return x0 - p, x1 + p, y0 - p, y1 + p
@@ -47,9 +47,11 @@ def strokes(f, ax, cc, src):
     im = ax.pcolormesh((np.arange(Z.shape[1] + 1) + ix.min()) * CELL, (np.arange(Z.shape[0] + 1) + iy.min()) * CELL, Z,
                        cmap='inferno', norm=LogNorm(lo, max(hi, lo * 2)), rasterized=True)
     ticks = [t for e in range(-5, 4) for t in (10. ** e, 2 * 10. ** e, 5 * 10. ** e) if lo <= t <= hi]
+    if len(ticks) < 2:
+        ticks = [t for e in range(-5, 4) for t in (k * 10. ** e for k in range(1, 10)) if lo <= t <= hi]
     cb = f.colorbar(im, ax=ax, orientation='horizontal', shrink=.75, pad=.02, ticks=ticks)
     cb.ax.set_xticklabels([f'{t:g}' for t in ticks]); cb.ax.minorticks_off()
-    cb.set_label(src.get('density_label', 'Strokes per km² per year'))
+    cb.set_label(src.get('density_label') or src.get('count_label', 'strokes').capitalize() + ' per km² per year')
     if 'coverage_split_lon' in src:
         split = src['coverage_split_lon']
         ax.axvline(split, color='#8b96a8', linewidth=1, linestyle='--', alpha=.8, zorder=4, label=f'{abs(split):g}°{"W" if split < 0 else "E"}: source boundary')
@@ -74,7 +76,7 @@ def main():
         y = np.array([(float(r['lat']) - la) * 111.2 for r in S])
         f, ax = plt.subplots(figsize=(10, 11))
         m = (abs(x) < km) & (abs(y) < km)
-        ax.scatter(x[m], y[m], s=16, color='#ffb454', alpha=.75, lw=0, label=f'Lightning stroke to ground ({m.sum()})')
+        ax.scatter(x[m], y[m], s=16, color='#ffb454', alpha=.75, lw=0, label=f"{src.get('count_label', 'lightning strokes to the ground').capitalize()} ({m.sum()})")
         near = int((np.hypot(x, y) < .3).sum())
         ax.add_patch(plt.Circle((0, 0), .3, fill=False, color='#4dd0e1', lw=2.5, label=f'Within 300 m of {label} ({near})'))
         ax.plot([-km * .92, -km * .92 + 1], [-km * .92] * 2, color='white', lw=4)
