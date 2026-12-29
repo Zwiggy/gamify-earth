@@ -1,6 +1,6 @@
 # Dark countries
 
-Built by `tools/build_board.py`; do not edit by hand. 32 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
+Built by `tools/build_board.py`; do not edit by hand. 33 of 237 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
 
 | Code | Country | Level now | Difficulty | Clue |
 |---|---|---|---|---|
@@ -72,7 +72,6 @@ Built by `tools/build_board.py`; do not edit by hand. 32 of 237 countries and te
 | LR | Liberia | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | LY | Libya | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | LI | Liechtenstein | 0 Dark | Medium | Germany's weather service publishes a monthly lightning grid, 0.05 degrees, 2007 on, CC BY 4.0, no key, that covers 5-15 E, 46-56 N and so reaches here: https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ . countries/DE has the scripts; change the box and the country code. Read countries/DE/quality.md: cloud strokes are probably counted and the years cannot be compared. A national source with single strokes would be better. Coverage of this country: all of it. |
-| MG | Madagascar | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | MW | Malawi | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | ML | Mali | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | MT | Malta | 0 Dark | Medium | Try the national weather service's open data page first. Fallback: EUMETSAT's MTG Lightning Imager satellite covers Europe. Its Data Store needs an account, and the licence has to be checked. |

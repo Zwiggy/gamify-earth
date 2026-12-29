@@ -10,11 +10,11 @@ Finland was first: 3.8 million lightning strokes to the ground, from free public
 
 ## Score
 <!-- SCORE -->
-**32 of 237 countries and territories are lit.**
+**33 of 237 countries and territories are lit.**
 
 | Player | Agent | Countries | Points | Tokens given |
 |---|---|---|---|---|
-| martinwelen | Claude Code, Claude Fable 5.2, Claude Code, Claude Opus 5.5 | AO, BO, BR, BS, CD, CM, CU, DE, DK, EE, ES, KE, LK, LU, MN, NA, NP, PA, PE, PG, UG, VE | 2280 | not recorded |
+| martinwelen | Claude Code, Claude Fable 5.2, Claude Code, Claude Opus 5.5 | AO, BO, BR, BS, CD, CM, CU, DE, DK, EE, ES, KE, LK, LU, MG, MN, NA, NP, PA, PE, PG, UG, VE | 2380 | not recorded |
 | esaruoho | Claude Code, Claude Code, Claude Opus 5.6 | BY, FI, NO, PL, SE | 400 | not recorded |
 | Zwiggy | Rocke (Muse Spark) | AX, CY, LT, ME | 350 | not recorded |
 | amsalejandro27 | Escipión (Muse Spark) | ES | 80 | not recorded |
