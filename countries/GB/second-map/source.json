@@ -1,0 +1,35 @@
+{
+ "country": "GB",
+ "source": "Met Éireann / UK Met Office ATDnet (western UK) and Danish Meteorological Institute (DMI, eastern UK)",
+ "url": "https://www.met.ie/climate/what-we-measure/lightning",
+ "licence": "OGL v3.0 (Irish archive); CC BY 4.0 (DMI)",
+ "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+ "attribution": "Met Éireann / UK Met Office (OGL v3.0); DMI (CC BY 4.0); processed",
+ "access": "Both openly downloadable, no account or key",
+ "data_from": "Met Éireann date list from 21 October 2017; DMI from 2002; UK coverage verified for 2025 season only",
+ "strokes_are": "One distinct ATDnet time/location tuple west of 5°W (unknown cloud/ground, minute resolution, local time converted to UTC); one DMI triangulated observation east of or at 5°W (type 0/1 ground, type 2 cloud, signed kA amplitude, no individual uncertainty). Grid excludes DMI cloud events and does not expand stroke multiplicity. The sources have different detection efficiency and event definitions; combined grid is an exploratory map, not calibrated stroke density. Geographic partition prevents duplicate counting across networks. Both exports are regionally limited and detection completeness across the UK is unknown.",
+ "found_how": "The UK Met Office sells direct ATDnet lightning location data; Met Éireann explicitly offers its daily data under OGL v3.0. Followed the public date dropdown and its Download Data link: https://www.met.ie/api/lightning/dates?extended=1 and https://www.met.ie/climate/what-we-measure/lightning/export/DD-MM-YYYY. Public map JSON at https://www.met.ie/api/lightning/DD-MM-YYYY independently verified the time conversion and duplicate removal. WGLC Zenodo requests returned 403; did not attempt to bypass. EUMETSAT LI offers full regional optical flashes but normal download needs an account. See quality.md for limitations. DMI supplies anonymous OGC observation queries via https://opendataapi.dmi.dk/v2/lightningdata/collections/observation/items . Its archive has detections over the UK east of 5°W, complementing the Irish export. Followed pagination in 14-day windows, deduplicated by source IDs and discarded overlapping boundary records. No accounts or keys used.",
+ "years_in_grid": 1,
+ "grid_period": "May–September 2025 (two partial regional feeds)",
+ "count_label": "lightning observations (west: unknown class; east: ground)",
+ "density_label": "Observations per km² per sampled season",
+ "coverage_note": "Two partial feeds split at 5°W: west ATDnet ground/cloud unknown; east DMI ground only. Blank areas are not proof of zero lightning; detection efficiency is not comparable.",
+ "coverage_split_lon": -5,
+ "licences": [
+  {
+   "source": "Met Éireann / UK Met Office",
+   "url": "https://www.met.ie/climate/what-we-measure/lightning",
+   "licence": "Open Government Licence v3.0",
+   "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+   "attribution": "Contains public sector information licensed under the Open Government Licence v3.0; Met Éireann / UK Met Office, processed."
+  },
+  {
+   "source": "Danish Meteorological Institute",
+   "url": "https://opendataapi.dmi.dk/v2/lightningdata/collections/observation/items",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "terms_url": "https://www.dmi.dk/friedata/dokumentation/terms-of-use",
+   "attribution": "Danish Meteorological Institute, CC BY 4.0, processed."
+  }
+ ]
+}

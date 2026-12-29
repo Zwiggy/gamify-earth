@@ -51,6 +51,7 @@ function card(k){const e=k&&E[k];let h;
  else{h=`<h2>${esc(e.n)}</h2><div class="lv">${[1,2,3,4,5].map(i=>`<i class="${i<=e.l?'on':''}"></i>`).join('')}</div><p>Level ${e.l} of 5: ${LEVELS[e.l]}${e.l?'':'. '+(e.last?'The final level.':DIFF[e.d]+(e.tried?', and someone has already tried.':'.'))}</p>`;
   if(e.t)h+=`<p>${e.t.toLocaleString('en')} ${esc(e.s.count_label || 'strokes to the ground')}.<br>${esc(e.s.p)}.</p>`;
   if(window.LIVE)h+=LIVE.card(k);
+  if(e.l&&e.s.cn)h+=`<p class="d">${esc(e.s.cn)}</p>`;
   h+=e.l?`<p class="d">Data: ${esc(e.s.a)}</p>`:`<p>${link(e.k)}</p>`;
   if(e.last)h+=`<p>It waits until the rest of the Earth is lit.</p>`}
  if(!e||(e.l<5&&!e.last))h+=`<p><button class="go" id="cp">Copy the task for your agent</button></p>`;

@@ -21,6 +21,8 @@ for cc, b in BORDERS.items():
     if n:
         s = load(folder(cc) + '/source.json')
         e['s'] = dict(a=s['attribution'], p=s.get('grid_period', ''), u=s['url'])
+        if s.get('coverage_note'):
+            e['s']['cn'] = s['coverage_note']
         if s.get('count_label'):
             e['s']['count_label'] = s['count_label']
     if n >= 3:
