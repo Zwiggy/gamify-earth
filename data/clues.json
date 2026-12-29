@@ -243,6 +243,10 @@
   "MM": {
    "difficulty": 3,
    "clue": "Done from a world grid: see countries/MM. No open Myanmar lightning data was found on 2026-12-28. The weather service (DMH, https://www.moezala.gov.mm/) shows forecasts, satellite and radar images but no lightning data and no licence; its 'Data Portal' link http://dmh-cdp.wowspace.org did not answer. A 2015 announcement of a private nationwide lightning network (Earth Networks with Lucky Bird) says nothing of open data."
+  },
+  "KZ": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/KZ. No open Kazakh lightning data was found on 2026-12-28. Kazhydromet's site https://www.kazhydromet.kz/ru has radar, snow and river maps but no lightning; its station database https://meteo.kazhydromet.kz/database_meteo/ did not answer, so whether it holds thunder days is open. A research network, KazLDN (Institute of Space Techniques and Technologies, Almaty, from 2015), publishes no data that could be found."
   }
  }
 }
