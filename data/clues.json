@@ -287,6 +287,10 @@
   "GA": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/GA. No open Gabonese lightning data was found on 2026-12-28: no website of the weather service (DGM) came up, and its WMO entry lists only a warning feed and a forecast page. EUMETSAT's MTG Lightning Imager covers Gabon, but its Data Store needs an account."
+  },
+  "ML": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/ML. No open Malian lightning data was found on 2026-12-28. The weather service's site https://www.malimeteo.ml/ has bulletins, rainfall, satellite images and a data request menu, but no lightning page and no licence; its WIS2 record holds station observations only. No national open data portal with weather data was found."
   }
  }
 }
