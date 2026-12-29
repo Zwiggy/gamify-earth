@@ -167,6 +167,10 @@
   "NA": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/NA. No open Namibian lightning data was found on 2026-12-28. The weather service's WMO WIS2 entries are only station reports, and its site https://www.meteona.com/ had an expired certificate. Papers using South Africa's network (SALDN) give its data only on request; nothing found shows it covers Namibia or is open."
+  },
+  "UG": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/UG. No open Ugandan lightning data was found on 2026-12-28. UNMA is said to run eleven weather stations with lightning sensors for early warnings, but no published data or licence was found; its new site https://meteo.mwe.go.ug/ did not answer. Worth trying again there."
   }
  }
 }
