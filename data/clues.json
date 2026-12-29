@@ -227,6 +227,10 @@
   "BW": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/BW. No open lightning data from Botswana was found on 2026-12-28. The Department of Meteorological Services takes requests for climatological data on a form (https://www.gov.bw/environmental-management/request-climatological-data; its certificate had expired when tried), and no lightning network or data set of its own, or of the power company BPC, was found. South Africa's SALDN may reach into Botswana, but its data is given on request, with no open licence found."
+  },
+  "MZ": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/MZ. No open Mozambican lightning data was found on 2026-12-28. The weather service INAM (https://inam.gov.mz/) has a data request form and a WIS2 box with station observations only. It has lightning sensors through a 2018 partnership with Earth Networks, but no open archive of their strokes was found."
   }
  }
 }
