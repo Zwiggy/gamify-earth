@@ -271,6 +271,10 @@
   "HN": {
    "difficulty": 2,
    "clue": "Done from a world grid: see countries/HN. No open Honduran lightning data was found on 2026-12-28. The weather service CENAOS (COPECO) https://cenaos.copeco.gob.hn/ has no lightning page. A regional Central American network (AECID, EU funds, built by DTN, 32 sensors, seven of them in Honduras) exists, but no public data or licence for it was found. The IRI Data Library holds weather-service data behind a sign-in."
+  },
+  "UZ": {
+   "difficulty": 3,
+   "clue": "Done from a world grid: see countries/UZ. No open Uzbek lightning data was found on 2026-12-28. Uzhydromet's portal https://data.meteo.uz/ has weather, radar and climate counts but no lightning; its API needs an application by e-mail. Uzhydromet's open data page on gov.uz answered 403. Thunder days from its stations would be the first thing to try."
   }
  }
 }
