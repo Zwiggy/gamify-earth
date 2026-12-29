@@ -1,0 +1,15 @@
+{
+ "country": "CU",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The box (85 to 74 W, 19.75 to 23.25 N) holds all seven rings of the project's border for Cuba: the main island, Isla de la Juventud and five keys off the north coast. The ring around Cayo Coco has no 0.1 degree cell centre inside it, so grid.py also keeps every cell the border line passes through, as for Papua New Guinea and Sri Lanka",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py also reads WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28 for open lightning data from Cuba: the Instituto de Meteorología (INSMET), the national open data portal and studies. The sites insmet.cu and datos.gob.cu could not be reached from here (their names did not resolve), so their pages could not be read. Web searches in Spanish and English found no public INSMET lightning map, archive or download. They found papers in the Revista Cubana de Meteorología (INSMET's journal, on redalyc.org) whose search summaries say that a station of the Earth Networks lightning network was donated to Cuba in 2017 and put up at Casablanca, Havana, in early 2018, and that studies of Havana's lightning in 2020 used Earth Networks data; one says that the data available covered only ten days of August. Earth Networks is a company; no open release of its Cuban data was found. A 2025 conference paper on sciforum.net (behind a login, not read) is said to map thunderstorm days in Cuba from the GOES-16 satellite's lightning mapper, 2018-2022. These papers were seen only as search results; one PDF was fetched but its text could not be read here. So no open national source was found, and the map comes from the world grid FLASHMAP, as for Brazil, Paraguay and Sri Lanka: ground strokes only, daily, 0.25 degrees, 2019-2025. GAPS.md's clue, NOAA's GLM satellite files, gives flashes seen from space, not ground strokes, and was not used."
+}
