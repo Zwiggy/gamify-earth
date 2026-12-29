@@ -1,0 +1,15 @@
+{
+ "country": "DK",
+ "source": "Danish Meteorological Institute (DMI), open data",
+ "url": "https://www.dmi.dk/friedata/dokumentation/lightning-data",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://www.dmi.dk/friedata/dokumentation/terms-of-use",
+ "attribution": "Danish Meteorological Institute (DMI), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2002",
+ "strokes_are": "flashes, not single strokes: each record has one position and the number of strokes in the flash (1 to 27, 1.7 on average), so the map counts flashes; cloud and ground separated; measured from the ground; no position error given",
+ "years_in_grid": 20,
+ "grid_period": "All months, 2007-2026",
+ "close_up_period": "All months, 2022-2026",
+ "found_how": "Started from the clue in GAPS.md. The API's own list of collections (https://opendataapi.dmi.dk/v2/lightningdata/collections) links to a bulk download that the lightning pages do not advertise: one zip per year at /v2/lightningdata/bulk/YYYY/YYYY.zip, a text file per day inside, one JSON record per line. 25 requests fetch everything from June 2002, with no key and no paging. The records cover 50-65 N, 6 W-30 E, far beyond Denmark; fetch.py keeps 54-58 N, 7-16 E."
+}

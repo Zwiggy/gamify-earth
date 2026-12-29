@@ -25,7 +25,7 @@
  "countries": {
   "DK": {
    "difficulty": 1,
-   "clue": "DMI's lightning API answered with no key on 2026-12-27: https://opendataapi.dmi.dk/v2/lightningdata/collections/observation/items . CC BY 4.0, from 2002. Docs: https://www.dmi.dk/friedata/dokumentation/lightning-data-api"
+   "clue": "Done: see countries/DK."
   },
   "EE": {
    "difficulty": 1,
@@ -41,15 +41,15 @@
   },
   "NO": {
    "difficulty": 2,
-   "clue": "MET Norway's Frost API has a lightning service; it asks for a free client ID: https://frost.met.no . The Finnish and Swedish services also cover parts of Norway with no key."
+   "clue": "MET Norway's Frost API has a lightning service; it asks for a free client ID: https://frost.met.no . The Finnish and Swedish services also cover parts of Norway with no key. New clue, 2026-12-28: DMI's open yearly files (see countries/DK/fetch.py) hold events for 50-65 N, 6 W-30 E, CC BY 4.0, no key, so they reach this country too. It is far from DMI's sensors: expect missed flashes and positions off by kilometres, and check before trusting it. Sweden's open files are cut off close to Sweden's own border and waters, so they give little of Norway."
   },
   "NL": {
    "difficulty": 3,
-   "clue": "KNMI lists lightning data but marks the licence closed, and names Vaisala as the owner. Known dead end, so look elsewhere: https://dataplatform.knmi.nl/dataset/?tags=Lightning"
+   "clue": "KNMI lists lightning data but marks the licence closed, and names Vaisala as the owner. Known dead end, so look elsewhere: https://dataplatform.knmi.nl/dataset/?tags=Lightning New clue, 2026-12-28: DMI's open yearly files (see countries/DK/fetch.py) hold events for 50-65 N, 6 W-30 E, CC BY 4.0, no key, so they reach this country too. It is far from DMI's sensors: expect missed flashes and positions off by kilometres, and check before trusting it."
   },
   "BE": {
    "difficulty": 3,
-   "clue": "The weather institute describes its BELLS lightning data (from 1998, CC BY 4.0) but says it is not publicly available yet. Ask, or watch: https://opendata.meteo.be"
+   "clue": "The weather institute describes its BELLS lightning data (from 1998, CC BY 4.0) but says it is not publicly available yet. Ask, or watch: https://opendata.meteo.be New clue, 2026-12-28: DMI's open yearly files (see countries/DK/fetch.py) hold events for 50-65 N, 6 W-30 E, CC BY 4.0, no key, so they reach this country too. It is far from DMI's sensors: expect missed flashes and positions off by kilometres, and check before trusting it."
   },
   "CA": {
    "difficulty": 2,
