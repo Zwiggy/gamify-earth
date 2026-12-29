@@ -1,0 +1,14 @@
+{
+  "country": "AU",
+  "source": "Kaplan and Lau (2019), WWLLN Global Lightning Climatology (WGLC), monthly stroke density",
+  "url": "https://doi.org/10.1594/PANGAEA.904253",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Kaplan & Lau (2019), WGLC / WWLLN, PANGAEA.904253, CC BY 4.0; regridded",
+  "access": "Open ZIP, no account or key; https://store.pangaea.de/Publications/KaplanJ-LauH_2019/WWLLN.zip",
+  "data_from": "2010-01 through 2018-12",
+  "strokes_are": "Detection-efficiency-corrected monthly stroke densities from WWLLN, native 0.5-degree cells, no individual events or cloud/ground separation. 0.1-degree display cells use constant density within each native cell, area weighting, country polygon centre mask and count-preserving rounding; not increased spatial resolution. Counts are estimates, not event totals. Sample rows represent selected nonzero native cell-month aggregates with month-start labels, not stroke locations/times.",
+  "years_in_grid": 9,
+  "grid_period": "2010–2018 (108 months; native 0.5° density, regridded)",
+  "found_how": "Australian national maps restrict reuse; searched the global WWLLN research climatology instead. PANGAEA hosts the openly licensed 2019 release and a direct ZIP with monthly and climatological NetCDFs. Use the native monthly density, not inferred point strikes. Newer archive access was blocked; not bypassed."
+}
