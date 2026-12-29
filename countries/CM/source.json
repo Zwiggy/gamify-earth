@@ -1,0 +1,15 @@
+{
+ "country": "CM",
+ "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
+ "url": "https://zenodo.org/records/18925362",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "FLASHMAP, Vrije Universiteit Amsterdam and University of East Anglia (GLD360 data), CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "2019",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Cloud strokes are in a separate file and are not used. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The whole country inside the project's border is covered (3,778 cells of 0.1 degree)",
+ "years_in_grid": 7,
+ "grid_period": "All months, 2019-2025",
+ "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. check.py and test.py also read WGLC (Kaplan and Lau, CC BY-SA 4.0) as a second opinion; nothing from it is in the map.",
+ "found_how": "Searched on 2026-12-28, in French and English, for open lightning data from Cameroon's weather service (Direction de la Meteorologie Nationale, DMN, under the Ministry of Transport), the climate observatory ONACC, the power company ENEO and Cameroonian open data portals. No DMN website with data was found in the search; the DMN appears only in WMO's member list and as a data provider credited in ONACC's climate reviews and bulletins. ONACC's site https://onacc.cm/en has bulletins and alerts, publications, a 'Data & Maps' link and a 'Climate data' service, but no open data section, nothing on lightning and no licence; its ten-day bulletins (for example on onacc.cm and minader.cm, 2024) name storms and lightning as a risk and report lightning damage and casualties, but give no located strokes or grid. A DMN warning reported in the press (July 2025) told people in the West region to avoid isolated trees during storms; no data. A student thesis on lightning at Orange Cameroun's telecom sites (memoireonline.com) is about protection, not a detection network. A World Bank text says Cameroon's central public data platform publishes in formats that cannot be reused. No lightning network run by ENEO or anyone else in Cameroon was found. Search results also pointed to NASA's NAMMA lightning data, a 2006 field campaign, not a Cameroonian source and far too short. So the map comes from the world grid FLASHMAP: ground strokes only, daily, 2019-2025."
+}

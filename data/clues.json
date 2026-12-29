@@ -187,6 +187,10 @@
   "NP": {
    "difficulty": 3,
    "clue": "Done from a world grid: see countries/NP. No open Nepali lightning data was found on 2026-12-28. The weather service (DHM) has had nine lightning sensors since 2017, but its data page https://dhm.gov.np/pages/data sells hydrological and meteorological data, does not list lightning and states no licence. Nepali studies found used Vaisala's GLD360 data, which is sold."
+  },
+  "CM": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/CM. No open Cameroonian lightning data was found on 2026-12-28. The climate observatory ONACC's site https://onacc.cm/en has bulletins and a climate data service but nothing on lightning and no licence; its bulletins report lightning damage, not strokes. No website with data from the weather service (Direction de la Meteorologie Nationale) was found."
   }
  }
 }
