@@ -175,6 +175,10 @@
   "LK": {
    "difficulty": 3,
    "clue": "Done from a world grid: see countries/LK. No open lightning data from Sri Lanka was found on 2026-12-28. The Department of Meteorology's site https://www.meteo.gov.lk/observations/lightning shows located strokes of the last 24 hours, but names no network, keeps no open archive, and its Terms of Use forbid automated scraping without written consent; older data are by request. The open data portal https://data.gov.lk has no lightning data set."
+  },
+  "BO": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/BO. No open Bolivian lightning data was found on 2026-12-28. The weather service SENAMHI (https://senamhi.gob.bo/) has no lightning or open data section, and the open data portal https://datos.gob.bo/ answered 403 Forbidden. A WWLLN sensor stands in La Paz (Universidad Mayor de San Andres), but WWLLN's archive is sold, not open."
   }
  }
 }
