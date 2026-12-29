@@ -275,6 +275,10 @@
   "UZ": {
    "difficulty": 3,
    "clue": "Done from a world grid: see countries/UZ. No open Uzbek lightning data was found on 2026-12-28. Uzhydromet's portal https://data.meteo.uz/ has weather, radar and climate counts but no lightning; its API needs an application by e-mail. Uzhydromet's open data page on gov.uz answered 403. Thunder days from its stations would be the first thing to try."
+  },
+  "SR": {
+   "difficulty": 2,
+   "clue": "Done from a world grid: see countries/SR. No open Surinamese lightning data was found on 2026-12-28. The weather service's site https://meteosur.sr/ did not resolve, and no page of it offering lightning data turned up in searches; SWRIS (https://swris.sr/), which holds climate data, takes requests through a form and its certificate had expired."
   }
  }
 }
