@@ -13,4 +13,6 @@ Checked 2026-12-28. Source: Kaplan & Lau (2019), [WWLLN Global Lightning Climato
 - **Visual inspection:** broad tropical north/northwest maximum and much quieter south, with native grid squares plainly visible. No unexplained empty strips or circular sensor artefact visible. Tasmania is dark due to low density and the shared logarithmic colour scale, not omitted.
 - **Not testable:** exact struck points, daily completeness, peak current, mast-scale attraction, or sensor-level uncertainty. Do not mistake the display grid for 0.1° measurements.
 
+**Rebuilt in review, 2026-12-29:** the ZIP was downloaded from PANGAEA again and its SHA-256 matches. `fetch.py` gives the same grid and sample, byte for byte, and `test.py` gives every figure in the tables.
+
 National Bureau of Meteorology maps have reuse restrictions (see GAPS). A newer WGLC distribution returned an access block and was not used. The PANGAEA archive is separately published under CC BY 4.0, with attribution and conversion recorded in source.json.
