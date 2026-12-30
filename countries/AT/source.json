@@ -1,0 +1,16 @@
+{
+ "country": "AT",
+ "source": "Binary CG lightning over Austria on ERA5 grid cells, from the Austrian network ALDIS",
+ "url": "https://zenodo.org/records/16761852",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "ALDIS (Austrian Lightning Detection and Information System), published by Mayr, Wieser and others, CC BY 4.0, processed",
+ "access": "open, no key",
+ "data_from": "1992",
+ "strokes_are": "not strokes: hours. For every hour and every square of 0.25 degree (about 28 by 19 km) the source says whether there was at least one flash to the ground. The map counts those hours. An hour with one flash weighs as much as an hour with a thousand. Each count was shared among the 0.1 degree cells it overlaps (grid.py), so the map shows nothing finer than 0.25 degree",
+ "count_label": "hours with lightning to the ground, added up over squares of 28 by 19 km",
+ "density_label": "Hours with lightning per year in a square of 28 by 19 km, per km² of it",
+ "years_in_grid": 33,
+ "grid_period": "All months, 1992-2024",
+ "found_how": "The Austrian network's own strokes are sold, not open. Searching Zenodo for ALDIS found this set, which researchers published with a paper: coarser, but the national network and 33 years long. Look for the name of a country's lightning network in research archives, not only on its own site."
+}

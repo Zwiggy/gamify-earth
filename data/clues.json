@@ -129,7 +129,7 @@
   },
   "AT": {
    "difficulty": 2,
-   "clue": "Germany's weather service publishes a monthly lightning grid, 0.05 degrees, 2007 on, CC BY 4.0, no key, that covers 5-15 E, 46-56 N and so reaches here: https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ . countries/DE has the scripts; change the box and the country code. Read countries/DE/quality.md: cloud strokes are probably counted and the years cannot be compared. A national source with single strokes would be better. Coverage of this country: only the west, up to 15 E, and north of 46 N."
+   "clue": "Done: see countries/AT."
   },
   "BY": {
    "difficulty": 2,
