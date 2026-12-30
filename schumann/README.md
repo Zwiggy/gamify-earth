@@ -26,7 +26,7 @@ Source: Price 2016, *ELF Electromagnetic Waves from Lightning: The Schumann Reso
 The Spanish files are 26 GB for 2013 and 2017, but single hours can be picked out of them.
 
 ## The first test: does the hum follow the world's lightning?
-**Probably, but this is not proof yet.** The test passed by the rules set beforehand. It then turned out to lean heavily on one year.
+**Month by month: probably, but not proof.** The test passed by the rules set beforehand. It then turned out to lean heavily on one year. The [day-by-day test](#day-by-day-yes-but-weakly) after it is the stronger one.
 
 ![Hum and lightning, month by month](months.png)
 
@@ -52,11 +52,28 @@ The rules were [written down and published](plan.md) before any result was seen.
 
 So most of the match is slow: both were high in 2015 and fell in 2016. Something else that changes that slowly could do the same, such as the Sun, which moves the ceiling the hum rings under, or a lightning network that slowly changes. Four days a month is also a rough sample.
 
-**Next:** the same question day by day, where slow changes cannot help.
+## Day by day: yes, but weakly
+**On days with more lightning in the world than usual for that month, the hum was a little louder. It held twice, on separate days.** Here slow changes cannot help, because each day is compared only with other days of the same month.
+
+Both plans were published first: [the first test](plan-daily.md), and [the confirmation](plan-confirm.md) on 135 days that nobody had looked at.
+
+| | First days (181) | New days (133) | All together (317) |
+|---|---|---|---|
+| **Test 1: both coils and the lightning of the whole world** | **+0.16, chance 3.8 %** | **+0.18, chance 4.0 %** | **+0.13, chance 1.8 %** |
+| North-south coil and the lightning it should hear | +0.23, 0.5 % | +0.18, 4.1 % | +0.19, 0.1 % |
+| East-west coil and the lightning it should hear | +0.20, 0.9 % | +0.15, 8.5 % | +0.17, 0.2 % |
+| *Should fail:* lightning of the same date a year later | +0.04, 30 % | +0.08, 21 % | +0.04, 20 % |
+| *Should fail:* lightning of the same date a year earlier | +0.08, 14 % | +0.05, 36 % | 0.00, 41 % |
+
+"Chance" is how often shuffled days do at least as well.
+
+- **Test 1 passed both times,** each time just under the 5 % line. The checks that should fail did fail.
+- **The single coils did not pass on the new days.** They needed under 2.5 % there and got 4.1 % and 8.5 %. They point the same way as before, but that part is not confirmed.
+- **It is weak.** The lightning explains only a few hundredths of the hum's change from day to day. The rest may be the ionosphere, nearby storms and noise at the station, and lightning that the network misses.
 
 ### Run it again
-`lists.py` and `sample.py` pick the 2.4 GB sample out of the four zips on Zenodo, `hum.py` measures it into [hum.csv](hum.csv), `lightning.py` makes [lightning.csv](lightning.csv) from [WGLC](https://zenodo.org/records/20277101), and `test.py` tests. `test.py ... y1` and `n1` check the test itself with made-up hums.
+`lists.py` and `sample.py` pick the 2.4 GB sample out of the four zips on Zenodo, `hum.py` measures it into [hum.csv](hum.csv), `lightning.py` makes [lightning.csv](lightning.csv) from [WGLC](https://zenodo.org/records/20277101), and `test.py` tests. `test.py ... y1` and `n1` check the test itself with made-up hums. Day by day: `lightning-daily.py`, then `test-daily.py` with `hum.csv` and `lightning-daily.csv`, and for the new days `hum-new.csv` and `lightning-daily-new.csv`.
 
 Heckman, Williams and Boldi asked how to read the world's lightning from the hum in 1998.
 
-Licences: `hum.csv` comes from the Sierra Nevada data, CC BY 4.0. `lightning.csv` and `months.png` use WGLC by Kaplan and Lau, so they are CC BY-SA 4.0.
+Licences: `hum.csv` and `hum-new.csv` come from the Sierra Nevada data, CC BY 4.0. The `lightning` files and `months.png` use WGLC by Kaplan and Lau, so they are CC BY-SA 4.0.
