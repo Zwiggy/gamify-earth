@@ -1,6 +1,6 @@
 # Dark countries
 
-Built by `tools/build_board.py`; do not edit by hand. 80 of 239 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
+Built by `tools/build_board.py`; do not edit by hand. 81 of 239 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
 
 | Code | Country | Level now | Difficulty | Clue |
 |---|---|---|---|---|
@@ -58,7 +58,6 @@ Built by `tools/build_board.py`; do not edit by hand. 80 of 239 countries and te
 | XK | Kosovo | 0 Dark | Medium | Try the national weather service's open data page first. Fallback: EUMETSAT's MTG Lightning Imager satellite covers Europe. Its Data Store needs an account, and the licence has to be checked. |
 | LS | Lesotho | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | LR | Liberia | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
-| LY | Libya | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | LI | Liechtenstein | 0 Dark | Medium | Germany's weather service publishes a monthly lightning grid, 0.05 degrees, 2007 on, CC BY 4.0, no key, that covers 5-15 E, 46-56 N and so reaches here: https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ . countries/DE has the scripts; change the box and the country code. Read countries/DE/quality.md: cloud strokes are probably counted and the years cannot be compared. A national source with single strokes would be better. Coverage of this country: all of it. |
 | MT | Malta | 0 Dark | Medium | Try the national weather service's open data page first. Fallback: EUMETSAT's MTG Lightning Imager satellite covers Europe. Its Data Store needs an account, and the licence has to be checked. |
 | MX | Mexico | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see most of the Americas. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
