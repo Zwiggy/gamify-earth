@@ -8,7 +8,11 @@ const NETS = {FI: {async get(a, b) {
     const cut = m => { const i = s.indexOf(m); return i < 0 ? [] : s.slice(s.indexOf('>', i) + 1, s.indexOf('</', i)).split('\n').map(l => l.trim()).filter(Boolean).map(l => l.split(/\s+/).map(Number)) }, pos = cut('<gmlcov:positions'), v = cut('doubleOrNilReasonTupleList'); if (pos.length !== v.length) throw Error('unexpected answer');
     const at = {}; for (const m of s.matchAll(/<gml:Point gml:id="point-(\d+)"[\s\S]*?<gml:name>([^<]*)<\/gml:name>\s*<gml:pos>\s*([\d.]+)\s+([\d.]+)/g)) at[+m[3] + ',' + +m[4]] = [m[1], m[2]];
     return pos.map((q, i) => [q[2] * 1000, ...(at[q[0] + ',' + q[1]] || ['', '']), q[0], q[1], v[i][0]]) };
-  const R = await Promise.allSettled([one('mareograph', 'TW_PT1H_AVG'), one('wave', 'TWATER')]); if (R.every(r => r.status !== 'fulfilled')) throw R[0].reason; return R.flatMap(r => r.status === 'fulfilled' ? r.value : []) }}};
+  const R = await Promise.allSettled([one('mareograph', 'TW_PT1H_AVG'), one('wave', 'TWATER')]); if (R.every(r => r.status !== 'fulfilled')) throw R[0].reason; return R.flatMap(r => r.status === 'fulfilled' ? r.value : []) }}, EE: {async get(a, b) {
+  const q = `https://keskkonnaandmed.envir.ee/f_hydroseire?select=jaam_kood,jaam_nimi,jaam_laiuskraad,jaam_pikkuskraad,timeline_ts_utc,vaartus&aegrida_nimi=eq.WT%20avg&jaam_taisnimi=like.*ranniku*&timeline_ts_utc=gte.${iso(a).slice(0, 19)}&timeline_ts_utc=lt.${iso(b).slice(0, 19)}&order=timeline_ts_utc.asc`;
+  const r = await fetch(q, {signal: AbortSignal.timeout(45000)}); if (!r.ok) throw Error('HTTP ' + r.status);
+  const d = await r.json();
+  return d.filter(x => x.vaartus != null).map(x => [Date.parse(x.timeline_ts_utc + 'Z'), String(x.jaam_kood), x.jaam_nimi, x.jaam_laiuskraad, x.jaam_pikkuskraad, x.vaartus]) }}};
 let now = {}, last = 0, next = 0, fails = 0, busy = false, hit = null;
 /* What is usual today: between the middles of the ten-day stretches */
 function usual(s, t = Date.now()) { if (!s.m) return null; const d = new Date(t), p = d.getUTCMonth() * 3 + Math.min(2.99, (d.getUTCDate() - 1) / 10) - .5, i = Math.floor(p), f = p - i, a = s.m[(i + 36) % 36], b = s.m[(i + 1) % 36]; return a && b ? a.map((q, j) => q * (1 - f) + b[j] * f) : a || b }
