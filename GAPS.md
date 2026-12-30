@@ -1,6 +1,6 @@
 # Dark countries
 
-Built by `tools/build_board.py`; do not edit by hand. 95 of 239 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
+Built by `tools/build_board.py`; do not edit by hand. 96 of 239 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
 
 | Code | Country | Level now | Difficulty | Clue |
 |---|---|---|---|---|
@@ -79,7 +79,6 @@ Built by `tools/build_board.py`; do not edit by hand. 95 of 239 countries and te
 | TW | Taiwan | 0 Dark | Medium | The Central Weather Administration publishes the last hour of lightning every 5 minutes, open licence. Someone has to collect it over time: https://data.gov.tw/en/datasets/30372 |
 | TG | Togo | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | TT | Trinidad and Tobago | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see most of the Americas. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
-| TN | Tunisia | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | TC | Turks and Caicos Islands | 0 Dark | Medium | NOAA's daily 0.1 degree files of the US ground network reach here: https://www.ncei.noaa.gov/pub/data/swdi/database-csv/v2/ (18.0-51.7 N, no key). Read countries/BS/quality.md first: the files stop along an arc that has moved over the years, the network fades with distance from the United States, and whole weeks are missing. Compare with the WGLC world grid, which also comes at 5 arc-minutes: https://zenodo.org/doi/10.5281/zenodo.4774528 |
 | VI | United States Virgin Islands | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see most of the Americas. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
 | UY | Uruguay | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see South America. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
