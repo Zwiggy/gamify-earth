@@ -64,14 +64,14 @@ The same Earth, one measurement at a time.
 - [x] **Hear the thunder:** click a live strike, choose where you stand, and listen in [Boomtect](https://github.com/janne-s/Boomtect) by Janne Särkelä
 - [x] **Aurora:** live, with Finland measured
 - [x] **Lightning from space:** the Americas and the Caribbean, live from the GOES-19 satellite
+- [x] **Earthquakes:** [live for the whole world](https://esaruoho.github.io/gamify-earth/#EARTHQUAKES), the last 30 days, from the US Geological Survey
 - [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). The first test says it [probably follows the world's lightning](schumann/README.md#the-first-test-does-the-hum-follow-the-worlds-lightning), but it leans on one year. Next: the same day by day
 - [ ] **2. The Earth's electric field:** the voltage between air and ground in fair weather, which thunderstorms help to keep up. Start: GloCAEM stations, CC BY 4.0, free account
-- [ ] **3. Earthquakes:** live for the whole world, from the US Geological Survey
-- [ ] **4. Volcanoes:** Smithsonian Global Volcanism Program
-- [ ] **5. Water temperature:** sea buoys, lakes and rivers
-- [ ] **6. Rain**
-- [ ] **7. Snow and ice**
-- [ ] **8. Radiation in the ground and air:** Safecast, measured by volunteers
+- [ ] **3. Volcanoes:** Smithsonian Global Volcanism Program
+- [ ] **4. Water temperature:** sea buoys, lakes and rivers
+- [ ] **5. Rain**
+- [ ] **6. Snow and ice**
+- [ ] **7. Radiation in the ground and air:** Safecast, measured by volunteers
 
 After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
 
