@@ -21,7 +21,7 @@ Source: Price 2016, *ELF Electromagnetic Waves from Lightning: The Schumann Reso
 | Station | What | Licence |
 |---|---|---|
 | Sierra Nevada, Spain | raw, 256 samples a second, March 2013 to February 2017, hourly files; [2013 and 2017](https://zenodo.org/records/6348930), [2014](https://zenodo.org/records/6348691), [2015](https://zenodo.org/records/6348773), [2016](https://zenodo.org/records/6348838) | CC BY 4.0 |
-| Finland: Sodankylä observatory's chain, Kevo to Nurmijärvi | search coils, most at 250 samples a second, [able to hear the resonance](https://www.sgo.fi/Data/Pulsation/pulDescr.php) | free for academic research only; anything published needs an agreement with the observatory. **Ask first** |
+| Finland: Sodankylä observatory's chain, Kevo to Nurmijärvi | search coils, most at 250 samples a second, [able to hear the resonance](https://www.sgo.fi/Data/Pulsation/pulDescr.php) | [free for science and education](https://www.sgo.fi/Data/Pulsation/pulArchive.php); publishing results has to be agreed with the observatory. **Ask first** |
 
 The Spanish files are 26 GB for 2013 and 2017, but single hours can be picked out of them.
 
