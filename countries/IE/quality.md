@@ -38,7 +38,7 @@ grid used for Italy and France covers 5-15 E, 46-56 N and does not reach
 Ireland at all. If Met Éireann ever publishes the years before October 2017
 in the same way, this should be rebuilt over the longer record.
 
-- **The export repeats every stroke, and busy days are capped.** The 2,922
+- **The export repeats every stroke, up to 30,000 rows a day.** The 2,922
   daily exports of 2018-2025 hold 2,663,512 rows but only 174,051 distinct
   minute/location tuples in the whole footprint (51-56 N, 11-5 W); a tuple
   is typically repeated up to 30 times. `fetch.py` collapses exact
@@ -56,23 +56,22 @@ in the same way, this should be rebuilt over the longer record.
   The CSV clock is Irish civil time, converted to UTC in `fetch.py` (the
   repeated October hour is read as its first pass; no skipped-hour rows
   occurred in 2018-2025), at minute precision.
-- **One day is anomalous and capped: 13 July 2025.** Its export also hits
-  30,000 rows, but with almost no duplicate rows: 28,474 distinct tuples in
-  the footprint, against 1,000-2,700 on the other 34 capped days, and
-  13,468 of them in Ireland's land cells, 14.8 % of the whole eight years.
-  It was a real exceptional storm day (heatwave-breaking thunderstorms,
-  status-orange warning for Mayo), and FLASHMAP also makes it Ireland's
-  second-busiest day of 2019-2025, but FLASHMAP counts 3,895 ground strokes
-  in the wider box that day, so the ATDnet distinct count is about seven
-  times the second network's ground count, where the usual ratio is about
-  two. The public map JSON for that date returns an error page, so the day
-  could not be verified the way the other capped days were, and because it
-  is capped it is truncated as well as anomalous. It is kept in the map —
-  deleting a real storm would be its own distortion — but `test.py` repeats
-  every main ratio without it, and any claim that flips without it (the
-  north and west leads, the plains' and ranges' quietness) is marked not
-  settled in test.md. The ten busiest days hold 45 % of the land strokes;
-  single storms weigh a lot here, as in the United Kingdom.
+- **One day stands out: 13 July 2025.** It holds 28,474 distinct tuples in the footprint, against 1,091 to 6,291 on the other
+  34 days whose export hits 30,000 rows, and 13,468 of them in Ireland's land cells, 14.8 % of the whole eight years.
+  - **The file is complete, not cut short.** An export writes the day's whole list again and again until it has 30,000 rows.
+    That day the list starts again from its first row at row 28,520, and nothing new follows. A long list leaves little room for
+    repeats, which is why the day has almost no duplicates.
+  - **The storm was real.** Met Éireann's report for July 2025 describes "a thundery breakdown" late on the 13th and through the
+    14th (https://www.met.ie/warmer-than-average-july-for-ireland-with-variable-rainfall-nationwide). It gives no stroke count.
+  - **The strokes are in the right places.** 99.8 % of them lie in quarter-degree cells where FLASHMAP also has strokes that day,
+    and the two networks rank the cells alike (rank correlation 0.95).
+  - **The number itself is not confirmed.** It is 7.3 times FLASHMAP's 3,899 ground strokes in the same box. On the nine other days
+    of May to September 2025 with at least 200 FLASHMAP strokes the ratio was 1.4 to 6.5, so this is the highest, but not by much.
+    The public map JSON for that date returns an error page.
+
+  The day is kept in the map. `test.py` repeats every main ratio without it, and any claim that flips without it (the north and
+  west leads, the plains' and ranges' quietness) is marked not settled in test.md. The ten busiest days hold 45 % of the land
+  strokes; single storms weigh a lot here, as in the United Kingdom.
 - **The scale is higher than the world networks, and unevenly.** On the
   144 quarter-degree cells whose centre is inside Ireland, 2019-2025,
   ATDnet counts 2.40 times FLASHMAP's ground strokes (by year 1.36 to 2.91,
@@ -94,7 +93,7 @@ in the same way, this should be rebuilt over the longer record.
   exact. Trust a pattern where the second network backs it, not the scale.
 - **The years cannot be compared.** Counted land strokes run from 4,300 in
   2019 and 6,466 in 2018 to 29,335 in 2025 (13 July alone is 13,468 of
-  those) and 12,720 in 2024. That is storm luck and the anomalous day, not
+  those) and 12,720 in 2024. That is storm luck and that one day, not
   a trend. Ratios within the same years are used throughout; pooled and
   mean-of-yearly ratios are shown side by side in test.md because the busy
   years carry the pooled figure, and several pooled figures (the loughs,

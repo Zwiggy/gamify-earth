@@ -68,9 +68,9 @@ for the loughs and plains; fake coasts are same-size sets drawn from inland
 cells under 100 m, the coast cells' own low band. Each fake is compared in the
 same way as the real group.
 Sensitivity: the main ratios are also shown without 13 July 2025, the one
-day whose export is capped at 30,000 rows with almost no duplicate rows
-(28,474 distinct tuples in the footprint, against 1,000-2,700 on the other
-34 capped days; see quality.md), and for the two period halves
+day with far more strokes than any other (28,474 distinct tuples in the
+footprint, against 1,091-6,291 on the other 34 days whose export is filled
+up to 30,000 rows; see quality.md), and for the two period halves
 2018-2021 and 2022-2025, the high ratio north and south of 53.5 N and west and
 east of 8.0 W, the pooled-range ratio north and south, and the coast ratio
 north and south and west and east.
@@ -545,7 +545,7 @@ print('busiest days in land cells',
       [(str(days_sorted[i]), int(day_land[i])) for i in top])
 print('share of strokes on 10 busiest days',
       round(float(day_land[top].sum() / day_land.sum()), 3))
-# Sensitivity without the anomalous capped day, 13 July 2025 (UTC).
+# Sensitivity without the busiest day, 13 July 2025 (UTC).
 keep_day = days_sorted != '2025-07-13'
 tot_ex = GD[keep_day].sum(0).reshape(land.shape)
 print(f'13 July 2025: strokes in land cells {int(total[land].sum() - tot_ex[land].sum())} '

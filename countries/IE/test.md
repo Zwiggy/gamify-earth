@@ -6,8 +6,8 @@ and west (2.61) are busy and the Midland plain quiet (0.31), settled in all
 three networks (this one, Met Éireann's ATDnet, which counts 2.40 times
 FLASHMAP's ground strokes, plus FLASHMAP and WGLC). The rest is not settled.
 No mast or turbine effect is clear, no all-year high-ground, range, coast or
-lough figure is settled, several all-year figures flip without one anomalous
-capped day (13 July 2025), and the all-year coast quietness in this network's
+lough figure is settled, several all-year figures flip without one exceptional
+day (13 July 2025), and the all-year coast quietness in this network's
 fine cells (0.82) is level at coarse cells in ATDnet itself (1.15) and in
 FLASHMAP (0.96) and WGLC (0.94), as below.
 
@@ -15,7 +15,7 @@ FLASHMAP (0.96) and WGLC (0.94), as below.
 named ranges, the coast and the west are all busy in December to February,
 settled in the second and third networks too, and the Midland plain is quiet
 then, settled likewise. The rest of the year mostly levels out or reverses,
-several all-year figures flip without one anomalous capped day (13 July
+several all-year figures flip without one exceptional day (13 July
 2025, quality.md), and no mast effect is clear. Per claim, with the second
 network beside each: structures of at least 150 m (3 sites after dedup:
 Fanad, Mullaghanish and the Poolbeg chimneys as one site) get 1.30 times
