@@ -1,0 +1,13 @@
+{
+  "country": "FI",
+  "source": "Finnish Meteorological Institute, open data: daily sea temperatures from tide stations and buoys. Finnish Environment Institute (Syke) and the ELY Centres: water samples, VESLA",
+  "url": "https://en.ilmatieteenlaitos.fi/open-data",
+  "licence": "CC BY 4.0, both",
+  "licence_url": "https://en.ilmatieteenlaitos.fi/open-data-licence and https://www.syke.fi/en/environmental-data/use-license-and-responsibilities",
+  "attribution": "Finnish Meteorological Institute; Finnish Environment Institute (Syke) and ELY Centres (VESLA); both CC BY 4.0, processed",
+  "access": "Open, no key. FMI: WFS stored queries fmi::observations::mareograph::daily and fmi::observations::wave::daily, at most 31 days at a time. VESLA: OData, https://rajapinnat.ymparisto.fi/api/vesla/2.0/",
+  "period": "By hand 1955-2026; automatic stations 2004-2026",
+  "measures": "The temperature of the water near the surface: at automatic stations every hour, and by hand from boats and through ice, in the top metre.",
+  "found_how": "The FMI service's own list of data sets (describeStoredQueries) was searched for sea and temperature. It starts in December 2004, so an older record was looked for: Syke's open interfaces were tried by name, and VESLA answered, with 818,321 sea temperatures at all depths, the first from 1955.",
+  "finding": "The sea has warmed: in August by about 0.3 °C every ten years since 1967."
+}

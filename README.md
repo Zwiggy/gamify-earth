@@ -57,6 +57,17 @@ It is measured almost everywhere, and few people have put the free pieces togeth
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /AURORA -->
 
+## The sea temperature layer
+**[Open the sea map](https://esaruoho.github.io/gamify-earth/#SEA)**: how warm the sea is now, and what is usual. Finland is the first: 25 automatic stations, and 230,642 temperatures taken by hand since 1955. **[Its sea has warmed](sea/FI/test.md)**, in August by about 0.3 °C every ten years since 1967. Bring your own country's: [how to play](SEA.md).
+
+<!-- SEA -->
+**1 of 239 countries and territories are measured.**
+
+| Player | Agent | Countries | Points |
+|---|---|---|---|
+| esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
+<!-- /SEA -->
+
 ## Day, night and eclipses
 The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
 
@@ -73,10 +84,10 @@ The same Earth, one measurement at a time.
 - [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). It [follows the world's lightning day by day](schumann/README.md#day-by-day-yes-but-weakly), weakly, and that held on days nobody had looked at. Next: on the map, live, if a station allows it
 - [ ] **2. The Earth's electric field:** the voltage between air and ground in fair weather, which thunderstorms help to keep up. Start: GloCAEM stations, CC BY 4.0, free account
 - [ ] **3. Volcanoes:** Smithsonian Global Volcanism Program
-- [ ] **4. Water temperature:** sea buoys, lakes and rivers
-- [ ] **5. Rain**
-- [ ] **6. Snow and ice**
-- [ ] **7. Radiation in the ground and air:** Safecast, measured by volunteers
+- [x] **Sea temperature:** live, with Finland measured. Lakes and rivers are next
+- [ ] **4. Rain**
+- [ ] **5. Snow and ice**
+- [ ] **6. Radiation in the ground and air:** Safecast, measured by volunteers
 
 After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
 

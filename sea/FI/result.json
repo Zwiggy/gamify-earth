@@ -1,0 +1,150 @@
+{
+ "samples": 240658,
+ "used_after_cleaning": 230642,
+ "first": 1955,
+ "last": 2026,
+ "August": {
+  "years": "1967-2026",
+  "n_years": 60,
+  "places": 1146,
+  "degrees_per_decade": 0.335,
+  "chance_percent": 1.75
+ },
+ "May": {
+  "years": "1973-2026",
+  "n_years": 54,
+  "places": 469,
+  "degrees_per_decade": 0.512,
+  "chance_percent": 0.05
+ },
+ "June": {
+  "years": "1964-2026",
+  "n_years": 61,
+  "places": 625,
+  "degrees_per_decade": 0.367,
+  "chance_percent": 0.08
+ },
+ "July": {
+  "years": "1967-2026",
+  "n_years": 58,
+  "places": 794,
+  "degrees_per_decade": 0.352,
+  "chance_percent": 2.47
+ },
+ "September": {
+  "years": "1974-2026",
+  "n_years": 53,
+  "places": 450,
+  "degrees_per_decade": 0.716,
+  "chance_percent": 0.02
+ },
+ "October": {
+  "years": "1972-2026",
+  "n_years": 55,
+  "places": 384,
+  "degrees_per_decade": 0.511,
+  "chance_percent": 0.01
+ },
+ "August without first ten years": [
+  0.486,
+  1.2
+ ],
+ "August without last ten years": [
+  0.44,
+  1.5
+ ],
+ "August, Gulf of Finland": {
+  "years": "1971-2026",
+  "n_years": 56,
+  "places": 391,
+  "degrees_per_decade": 0.365
+ },
+ "August, Archipelago Sea and Aland": {
+  "years": "1974-2026",
+  "n_years": 53,
+  "places": 307,
+  "degrees_per_decade": 0.427
+ },
+ "August, Bothnian Sea": {
+  "years": "1971-2026",
+  "n_years": 56,
+  "places": 208,
+  "degrees_per_decade": 0.455
+ },
+ "August, Bothnian Bay and the Quark": {
+  "years": "1973-2026",
+  "n_years": 54,
+  "places": 234,
+  "degrees_per_decade": 0.526
+ },
+ "made up, no warming: passes, percent": 7.5,
+ "made up, 0.3 per decade: found, percent": 69.0,
+ "hand minus station": {
+  "pairs": 25655,
+  "median": 0.3,
+  "half_within": 0.7,
+  "correlation": 0.962
+ },
+ "yearly August": {
+  "1967": -1.52,
+  "1968": -0.83,
+  "1969": 1.46,
+  "1970": -0.42,
+  "1971": -0.26,
+  "1972": 0.49,
+  "1973": -0.8,
+  "1974": -2.02,
+  "1975": 0.57,
+  "1976": -0.56,
+  "1977": -1.71,
+  "1978": -1.99,
+  "1979": 0.2,
+  "1980": 0.16,
+  "1981": -1.59,
+  "1982": -0.31,
+  "1983": -1.9,
+  "1984": -0.45,
+  "1985": -0.8,
+  "1986": -1.55,
+  "1987": -3.15,
+  "1988": -2.15,
+  "1989": -0.78,
+  "1990": 0.47,
+  "1991": 0.87,
+  "1992": -1.48,
+  "1993": -1.41,
+  "1994": -0.15,
+  "1995": -1.0,
+  "1996": 1.59,
+  "1997": 1.67,
+  "1998": -1.82,
+  "1999": -0.19,
+  "2000": -0.49,
+  "2001": 0.27,
+  "2002": 3.27,
+  "2003": 1.17,
+  "2004": 0.57,
+  "2005": 0.23,
+  "2006": 2.15,
+  "2007": 1.39,
+  "2008": -1.31,
+  "2009": 0.76,
+  "2010": 1.59,
+  "2011": 1.2,
+  "2012": 0.44,
+  "2013": 0.44,
+  "2014": 2.71,
+  "2015": 1.27,
+  "2016": -0.15,
+  "2017": -0.34,
+  "2018": 1.48,
+  "2019": -0.58,
+  "2020": 1.3,
+  "2021": -0.7,
+  "2022": 1.87,
+  "2023": 1.27,
+  "2024": 1.43,
+  "2025": 0.84,
+  "2026": -0.72
+ }
+}
