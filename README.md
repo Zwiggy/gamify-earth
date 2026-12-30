@@ -63,6 +63,7 @@ The same Earth, one measurement at a time.
 - [x] **Lightning:** 101 countries, and live strikes
 - [x] **Hear the thunder:** click a live strike, choose where you stand, and listen in [Boomtect](https://github.com/janne-s/Boomtect) by Janne Särkelä
 - [x] **Aurora:** live, with Finland measured
+- [x] **Lightning from space:** the Americas and the Caribbean, live from the GOES-19 satellite
 - [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). Next: does it follow the world's lightning, month by month?
 - [ ] **2. The Earth's electric field:** the voltage between air and ground in fair weather, which thunderstorms help to keep up. Start: GloCAEM stations, CC BY 4.0, free account
 - [ ] **3. Earthquakes:** live for the whole world, from the US Geological Survey
@@ -84,6 +85,8 @@ Somaliland and Northern Cyprus have entries of their own because the border file
 
 ## Live lightning
 The page also shows strikes from the last 24 hours, or the last 7 days when it is quiet, and keeps itself up to date. Your browser asks the weather services directly: Finland every 2 minutes, Denmark every 5 minutes, Sweden when SMHI publishes its daily file. Finland's network also sees parts of Norway and the Baltic states. Add `?at=2026-06-20T18:00Z` to the address to replay a past storm.
+
+**From space:** press *Satellite*, or open [the Caribbean](https://esaruoho.github.io/gamify-earth/#CARIBBEAN) or [all of the Americas](https://esaruoho.github.io/gamify-earth/#AMERICAS). The green dots are flashes whose light the US weather satellite GOES-19 saw, about 20 seconds to a minute ago. It cannot tell whether a flash hit the ground, so they are kept apart from the strikes and earn no levels. Only flashes that NOAA marks as good are shown. The page reads [NOAA's open bucket](https://noaa-goes19.s3.amazonaws.com/index.html) with [jsfive](https://github.com/usnistgov/jsfive); the code is [docs/sat.js](docs/sat.js).
 
 ## Licences
 Code: MIT. Each country's data keeps its own licence, named in `countries/XX/source.json`. Borders: Natural Earth, public domain. The weather services have not checked or endorsed these maps. This is not a safety map.
