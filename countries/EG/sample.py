@@ -1,38 +1,23 @@
-"""Egypt: make sample.csv from the WGLC file. Needs netCDF4, numpy and matplotlib.
-usage: python3 sample.py FILE        (the WGLC file that fetch.py keeps)
-The source is a monthly grid, not single strokes, so the sample is synthetic in the same way
-fetch.py output is: one row per counted stroke at the centre of its 5 arc-minute cell, timed
-at the start of its month, kind unknown. 1,000 rows are taken evenly through the whole
-2010-2025 run of counted strokes whose cell centre is inside the repo border outline for
-Egypt, so the sample is spread over the period and clipped to the country. It shows the
-shape of the data; it is not 1,000 real strokes."""
+"""Egypt: make sample.csv from the FLASHMAP file. Needs netCDF4, numpy and matplotlib.
+usage: python3 sample.py FILE        (the file fetch.py keeps)
+Draws 1,000 of the counted strokes of 2019-2025 at random, among cells whose centre is inside the country. Each row sits at the
+centre of its 0.25 degree cell, at the start of its UTC day, as in fetch.py's output."""
 import os, sys
 import numpy as np
 from matplotlib.path import Path
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
-sys.path.insert(0, os.path.join(HERE, '..', '..', 'tools'))
+sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, '..', '..', 'tools'))
 from common import BORDERS
 from fetch import read
-
-lat, lon, months, n, _ = read(sys.argv[1])
-X, Y = np.meshgrid(lon, lat)
-pts = np.c_[X.ravel(), Y.ravel()]
-inside = np.zeros(len(pts), bool)
+S, W, days, n = read(sys.argv[1])
+X, Y = np.meshgrid(W + .125, S + .125)
+inside = np.zeros(X.shape, bool)
 for r in BORDERS['EG']['rings']:
-    inside |= Path(r).contains_points(pts)
-inside = inside.reshape(X.shape)
-counts = np.where(inside[None], n, 0).round().astype(int)     # counted strokes per month and cell
-total = counts.sum()
-want = (np.arange(1000) + .5) * total / 1000                   # evenly spaced through the run
-rows, seen = [], 0
-for k, (y, m) in enumerate(months):
-    for i, j in zip(*counts[k].nonzero()):
-        c = counts[k, i, j]
-        while len(rows) < 1000 and seen <= want[len(rows)] < seen + c:
-            rows.append(f'{y}-{m:02}-01T00:00:00Z,{lat[i]:.4f},{lon[j]:.4f},unknown,,')
-        seen += c
+    inside |= Path(r).contains_points(np.c_[X.ravel(), Y.ravel()]).reshape(X.shape)
+c = np.where(inside, n, 0).round().astype(int).ravel()
+at = np.searchsorted(c.cumsum(), np.sort(np.random.default_rng(1).choice(c.sum(), 1000, replace=False)), side='right')
 with open(HERE + '/sample.csv', 'w') as o:
-    o.write('time_utc,lat,lon,kind,peak_current_ka,error_km\n' + '\n'.join(rows) + '\n')
-print('sample rows', len(rows), 'of', int(total), 'counted strokes inside the outline,',
-      rows[0][:10], 'to', rows[-1][:10])
+    o.write('time_utc,lat,lon,kind,peak_current_ka,error_km\n')
+    for k, i, j in zip(*np.unravel_index(at, n.shape)):
+        o.write(f'{days[k]}T00:00:00Z,{S[i] + .125:.3f},{W[j] + .125:.3f},ground,,\n')
+print('sample 1000 of', int(c.sum()))

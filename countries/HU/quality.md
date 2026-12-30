@@ -64,8 +64,7 @@ LINET strokes, masts and all.
   strokes from outside, because a cell is about 8 by 11 km and the outline is
   simplified. Hungary is landlocked and every sampled DEM point in every cell is
   above sea level, so `elevation.csv` land share is 1.000 throughout and says nothing
-  about Lake Balaton's water. Austria, Slovakia, Ukraine, Croatia and Serbia are
-  still dark, so whether the busy north-east and dark north-west continue across
+  about Lake Balaton's water. Slovakia and Ukraine are still dark, so whether the busy north-east and dark north-west continue across
   those borders is untested.
 - **The counts are not whole strokes.** Every stroke the network heard counts as more
   than one after the authors' scaling-up. `fetch.py` rounds each cell and month to a

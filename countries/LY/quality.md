@@ -1,22 +1,28 @@
 # Libya: what is missing, and what could mislead
 
-The map is the WGLC world grid (WWLLN), monthly cells of 5 arc-minutes, all
-months 2010-2025, shared onto 0.1 degree cells by `grid.py`: 13,948 cells
-with strokes, of 14,812 centre-inside cells, and 547,872 counted strokes in
-`grid.csv`. It is not a national stroke archive. The GAPS clue says
-EUMETSAT's MTG Lightning Imager covers Africa, its Data Store needs an
-account and the licence has to be checked, and a national ground network, if
-there is one, is better. Checked on 2026-12-30 in English and Arabic for the
-Libyan National Meteorological Centre (LNMC, lnmc.org.ly): it publishes
-forecasts and warnings, and a WMO project is still modernising its
-observation network, database and website. No open lightning stroke archive
-was found, and asking would need an email. FLASHMAP ground strokes (GLD360,
-daily, 0.25 degrees, 2019-2025) repeat the test in a second network
-(`second.py`). WGLC is kept as the map source rather than FLASHMAP, although
-FLASHMAP-primary maps are now accepted elsewhere, because Libya is sparse:
-2010-2025 against 2019-2025, and 5 arc-minute cells against 0.25 degrees,
-which the coast and the named ranges need. The price is the scale below,
-and it is steepest exactly where the country is emptiest.
+The map comes from FLASHMAP, a world grid of strokes to the ground from Vaisala's GLD360 network: every day of 2019-2025, in
+cells of 0.25 degrees (about 28 km). It holds 689,814 strokes in 2,367 cells, 0.061 per km² a year. It is not a national
+archive: no open Libyan lightning data was found (`source.json`). `check.py` gives the figures in this part.
+
+**Why this source.** The pull request drew the map from another world grid, WGLC, whose cells are finer. But WGLC hears only
+0.10 times as many strokes as FLASHMAP at 19-24 N and 0.25 times at 24-28 N, and few of the August and September storms there.
+Its dark south was mostly the network, not the weather. The test still uses both.
+
+- **Few strokes.** The middle cell has 180 strokes in seven years and 827 cells have fewer than 100. The ten busiest days hold
+  19.2 % of all strokes, and there was no stroke at all on 1,440 of 2,557 days. Maps from the odd and the even years agree
+  fairly well (rank correlation 0.70). Trust wide areas, not single squares.
+- **The end of 2025 may be short.** Checks of other African countries suggest this source lost strokes from about 21 October 2025.
+  Here WGLC has 1.20 times as many strokes in November and December 2025, against 0.47 to 1.41 times in the six years before,
+  so it cannot be told here. The two months hold 0.4 % of all strokes on the map.
+- **The years differ a lot:** 24,395 strokes in 2022 and 254,596 in 2024. No trend is claimed.
+- **Season.** August has 24.1 % of the strokes, September 22.0 % and June 14.6 %.
+- **Coarse.** Nothing smaller than about 28 km can be seen: no mast, no single hill.
+- **Ground strokes only,** at UTC days. `sample.csv` is 1,000 of them drawn at random, each at the centre of its cell.
+
+## The finer grid used in the test: WGLC
+
+This part is from the pull request and describes WGLC, not the map. "The grid" and "the map" below mean the grid that
+`wglc_grid.py` makes, and `fetch.py` for WGLC is now `wglc.py`.
 
 - **The numbers are too low, about two and a half times, and far worse in
   the south.** On the 2,367 quarter-degree cells whose centre is inside the
@@ -59,7 +65,7 @@ and it is steepest exactly where the country is emptiest.
   in test.md show the main northern ratios holding across the changes.
 - **The desert is sparse, and the holes are real holes in the count.** Of
   the 14,812 centre-inside cells, 864 (6 %) round to no counted strokes in
-  16 years and are left out of `grid.csv`, because the validator requires
+  16 years and are left out of `wglc-grid.csv`, because the validator requires
   strokes above 0; 814 of them are Sahara interior cells as test.md defines
   them (10 % of the interior cells), and the map's black south-east is
   mostly them. 42 % of the country's cells (6,212) hold under 10 counted
@@ -79,17 +85,13 @@ and it is steepest exactly where the country is emptiest.
   the outline is simplified. The busiest cell in the country (centre 32.75
   N, 21.05 E) is a Jebel Akhdar coast cell, so its strokes are shared with
   the sea in a way the grid cannot separate. If the border file changes,
-  `grid.py` will pick the cells up by itself.
+  `wglc_grid.py` will pick the cells up by itself.
 - **The counts are not whole strokes.** Every stroke the network heard
-  counts as more than one after the authors' scaling-up. `fetch.py` rounds
-  each cell and month to a whole number; `grid.py` shares source cells among
+  counts as more than one after the authors' scaling-up. `wglc.py` rounds
+  each cell and month to a whole number; `wglc_grid.py` shares source cells among
   the 0.1 degree cells they overlap and rounds at the end, which differs by
   99 counted strokes against the unrounded total (547,971 in test.py
-  against 547,872 in grid.csv). The sample is synthetic in the same way:
-  1,000 rows taken evenly through the 542,747 counted strokes whose source
-  cell centre is inside the outline, at cell centres, timed at the start of
-  their month, kind unknown. It shows the shape of the data; it is not
-  1,000 real strokes.
+  against 547,872 in wglc-grid.csv). 
 - **Position is a cell, not a strike.** Source cells are about 9 km and grid
   cells about 10 by 11 km. Nothing here can see a mast, a peak, a slope or
   a wadi, and nothing was tested about masts, towers or the ground itself.
@@ -102,9 +104,9 @@ and it is steepest exactly where the country is emptiest.
   strokes only.
 
 Reproducibility: the WGLC file holds all 192 months of 2010-2025 with no
-negative counts; `fetch.py` for 2025 alone writes 231,204 rows in the box,
-neighbours and sea included. `grid.py` rebuilds grid.csv from the same file,
-`sample.py` the sample, `test.py` every figure in test.md and `second.py`
+negative counts; `wglc.py` for 2025 alone writes 231,204 rows in the box,
+neighbours and sea included. `wglc_grid.py` rebuilds wglc-grid.csv from the same file,
+`test.py` every figure in test.md and `second.py`
 every figure from the second network. FLASHMAP's lat and lon are the
 south-west corners of its cells; `second.py` reads them that way.
 

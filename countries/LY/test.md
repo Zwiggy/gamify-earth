@@ -1,19 +1,23 @@
 # Libya: does lightning prefer the Mediterranean coast, the Sahara interior, or the high ground?
 
-**Answer:** the coast overwhelmingly, the two northern ranges with it, and the
-sea over the coast — but the Tibesti and the high ground as a whole are where
-this network cannot be trusted, and the second network reverses them. The 156
-coast cells get 33.92 times the Sahara interior (range 24.96-48.19, ahead in
-all 16 years) and 10.91 times all the rest of the land, yet only 0.80 times
-the sea beside them (the sea busier in 128 of 156 paired cells). Jebel Akhdar
-gets 21.49 times the interior and Jabal Nafusa 18.57, ahead in all 16 years,
-while the Libyan Tibesti gets 0.45 (ahead in 2 of 16), so the pooled ranges
-figure of 12.61 is a northern-ranges result. Cells of mean elevation at
-least 600 m pooled get 0.93 times the lower land, a plain null in this grid,
-with a summer lead (2.38) and a winter trail (0.28). FLASHMAP, which hears
-the south far better, keeps every northern direction, shrinks the coast lead
-to 8.63, and puts the Tibesti at 1.82 and the high ground at 1.85: the
-southern figures in this grid are a hearing problem, stated plainly below.
+**Answer:** the Mediterranean coast and the two northern ranges get far more than the Sahara, and the sea gets more than the coast. The far south is not settled.
+
+| | FLASHMAP, 2019-2025 | Range | WGLC, same cells and years | Range |
+|---|---|---|---|---|
+| Coast against the Sahara interior | 8.63 | 4.62-25.64 | 28.35 | 18.54-52.75 |
+| Coast land against the sea beside it | 0.56 | 0.50-0.61 | 0.56 | 0.53-0.60 |
+| Jebel Akhdar against the interior | 6.65 | 3.74-19.46 | 19.57 | 11.19-41.54 |
+| Jabal Nafusa against the interior | 6.48 | 4.40-14.30 | 20.52 | 12.42-34.94 |
+| Tibesti against the interior | 1.82 | 0.57-2.74 | 0.77 | 0.14-1.47 |
+| Ground of 600 m or more against lower | 1.85 | 1.24-2.25 | 1.05 | 0.74-1.36 |
+
+- **The coast and the northern ranges** lead clearly in both networks. How much is uncertain: WGLC hardly hears the interior, so
+  its ratios are too large.
+- **The Tibesti mountains are not settled.** The two networks point in opposite directions and both ranges include 1.
+- **High ground is not settled.** FLASHMAP finds more lightning there, WGLC finds none.
+
+The table is from `second.py`. The map is drawn from FLASHMAP. Everything below is the pull request's fuller test on WGLC's finer
+grid (`test.py`, 2010-2025); "this grid" there means WGLC.
 
 **Method:** three questions, all picked before any Libya figures were looked
 at. (1) The Mediterranean coast against the Sahara interior. A coast cell is a

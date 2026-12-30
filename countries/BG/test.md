@@ -78,8 +78,7 @@ Bulgaria's lightning falls, and near level in autumn (1.02); the winter figure (
 rests on almost no strokes and its range is wide. That is the inland summer shape of
 Serbia (high ground 1.30, summer 1.35) and of Greece's summer (1.74), stronger here
 than either, and unlike North Macedonia, where the high ground is level (1.02) — the
-same script family, a different country. Romania, across the Danube, is still dark, so
-the quiet northern plain cannot yet be compared with its continuation.
+same script family, a different country. Romania, across the Danube, has the same summer lead (1.62).
 
 The three ranges separately all lead, the Balkan Mountains most: 2.14 pooled, 2.41 as
 a mean of yearly ratios, ahead in 16 of 16 years, both period halves 1.91 and 2.41,

@@ -1,7 +1,6 @@
 # Hungary: does lightning prefer the Bükk and Mátra high ground, Lake Balaton, or the Danube and Tisza plains?
 
-**Answer:** the northern ranges, strongly; the plains a little; and Lake Balaton not
-at all. The 53 cells of mean elevation at least 300 m get 1.25 times the lower land
+**Answer:** the northern ranges, strongly; the plains, not settled; and Lake Balaton gets no more, perhaps less. The 53 cells of mean elevation at least 300 m get 1.25 times the lower land
 pooled (range 1.16-1.34), 1.26 as a mean of yearly ratios, ahead in 13 of 16 years,
 and the bands step down with height (at least 500 m cells 1.56 times the under-150 m
 land, then 1.42, 1.18, 1.07 and 1.01). The Bükk (9 cells at least 300 m in its box)
@@ -11,14 +10,12 @@ and elevation-matched fake ranges do worse (middle 1.32), so these two ranges ar
 busier than other Hungarian land of the same height — the busiest quarter-degree cell
 in both networks is in the Bükk. Lake Balaton's 30 shore-and-water cells get 0.93
 times the rest of the country pooled (0.76-1.13), 0.95 as a mean of yearly ratios,
-ahead in only 6 of 16 years, level in summer (1.00) and quiet in spring (0.63): no
-clear lake effect either way, and nothing like the quiet lakes of North Macedonia
-(0.59). The Danube and Tisza plains pooled get 1.21 times the other under-150 m land,
+ahead in only 6 of 16 years, level in summer (1.00) and quiet in spring (0.63). On the 2 coarser cells that hold the lake,
+2019-2025, both networks find less than elsewhere: 0.80 (0.65-0.96) and 0.67 (0.55-0.82). So the lake does not draw
+lightning, and it may get a little less. The Danube and Tisza plains pooled get 1.21 times the other under-150 m land,
 ahead in 14 of 16 years, but split they differ: the Danube plain 1.17, the Tisza
-plain 1.01, and 1.10 against each other. A second network repeats the
-high-ground, range and pooled-plains results on the same cells and years, and
-Balaton shows no lead in either network (0.80 against 0.67, on only 2
-quarter-degree cells); the Danube-against-Tisza split does not repeat, level in
+plain 1.01, and 1.10 against each other. A second network repeats the high-ground and range results on the same cells and years, but not clearly the
+pooled plains (1.10, range 0.98-1.25); the Danube-against-Tisza split does not repeat, level in
 both networks at the coarser cells (0.99 and 1.00).
 
 **Method:** the 1,108 cells of the grid are grouped by their mean elevation
@@ -108,10 +105,7 @@ North Macedonia, where the high ground is level (1.02) — the same script famil
 different country. At parity with the lower land the high cells would hold about
 41,086 counted strokes, at Romania's high-ground ratio of 1.45 times the lower land
 about 59,575 and at Bulgaria's 1.81 about 74,366, against the 51,466 counted, so a
-Bulgarian-sized lead is ruled out and a smaller one is measured. Slovakia, Austria,
-Ukraine, Croatia and Serbia across the borders are still dark, so the busy north-east
-and the dark north-west cannot yet be compared with their continuations; Romania,
-across the eastern border, is lit and its Western Carpathians are busy too.
+Bulgarian-sized lead is ruled out and a smaller one is measured. Whether the busy north-east and the dark north-west continue across the borders was not tested; Romania's Western Carpathians, across the eastern border, are busy too.
 
 The two named ranges are not one effect either. The Bükk gets 1.83 pooled, 1.63 as a
 mean of yearly ratios, ahead in 12 of 16 years, both period halves 1.53 and 2.07,
@@ -133,9 +127,7 @@ of the lake stands out. Season by season it is level in summer (1.00) and autumn
 (0.95, wide range), quiet in spring (0.63) and level in winter (0.91) on almost no
 strokes. At parity with the rest the Balaton cells would hold about 23,975 counted
 strokes and at North Macedonia's pooled-lakes ratio of 0.59 times the rest about
-14,145, against the 22,194 counted, so a Macedonian-style quiet lake is ruled out,
-not merely unseen; what is left is a small, unclear dip that the second network's
-two quarter-degree lake cells put lower (below). A lake that drew storms the way the
+14,145, against the 22,194 counted, so on this grid the lake is not as quiet as the Macedonian ones; the two coarser lake cells put it lower in both networks (below). A lake that drew storms the way the
 busy African lakes of countries/TZ do would not look like this either.
 
 The plains split the low land, and the Danube side carries it. Pooled, the Danube and

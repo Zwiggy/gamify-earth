@@ -1,8 +1,7 @@
 # Romania: does lightning prefer the Carpathians, the Danube plain and delta, or the Black Sea coast?
 
 **Answer:** the Southern and Western Carpathians, strongly; the Eastern Carpathians,
-barely; the plain a little in spring; and the delta and coast not at all, except the
-coast in autumn. The 539 cells of mean elevation at least 700 m get 1.45 times the lower
+barely; the plain in spring only; and the delta and coast not at all. The 539 cells of mean elevation at least 700 m get 1.45 times the lower
 land pooled (range 1.30-1.62), 1.39 as a mean of yearly ratios, ahead in 15 of 16 years,
 and every band from 200 m up beats the under-200 m land band by band (at least 1500 m
 cells 2.35 times, stepping down 1.70, 1.58, 1.41, 1.28). The three Carpathian groups
@@ -17,7 +16,8 @@ Eastern arc is high but quiet. The Danube plain gets 1.15 times the other low la
 1.46 in spring and 0.61 in autumn. The 34 Danube delta cells are the quietest ground in
 the country, 0.51 times the rest pooled, ahead in only 2 of 16 years. The 27 Black Sea
 coast cells are quiet over the year, 0.57 times the inland pooled (0.42-0.76), ahead in
-only 2 of 16 years, yet 2.01 times the inland from September to November; against the
+only 2 of 16 years. From September to November they get 2.01 times the inland, but a few stormy
+autumns carry that and the range includes 1 in both networks (0.54-5.37 here), so it is not settled; against the
 sea beside them, in 19 paired cells, the land gets 1.03 times the sea, inside the
 label-swap chance range. A second network repeats the high-ground,
 Carpathian-split, plain, delta and coast results on the same cells and years;
@@ -105,9 +105,7 @@ lightning falls, near level in spring (0.98) and autumn (1.25, wide range), and 
 level in winter (0.77), which rests on almost no strokes. That is the inland summer shape
 of Bulgaria (high ground 1.81, summer 2.05) and Serbia (1.30, summer 1.35), between the
 two, and unlike North Macedonia, where the high ground is level (1.02) — the same script
-family, a different country. Hungary and Ukraine, across the western and northern
-borders, are still dark, so the busy south-west and quiet north-east cannot yet be
-compared with their continuations.
+family, a different country. Whether the busy south-west and quiet north-east continue across the borders was not tested.
 
 The three Carpathian groups are not one effect. The Southern Carpathians get 2.30 pooled,
 2.21 as a mean of yearly ratios, ahead in 16 of 16 years, both period halves 2.52 and
@@ -146,15 +144,13 @@ and 0.48), north of 45.0 N 0.53 (7 cells, the delta coast) and south of it 0.60 
 cells), holding 14,753 counted strokes on 1.0 % of the area. At parity with the inland
 the coast cells would hold about 25,928 counted strokes, and at Greece's winter coast
 ratio of 2.19 times the inland about 56,783, against the 14,753 counted, so a year-round
-coastal lead of the Greek or Montenegrin kind is ruled out, not merely unseen. What the
-coast has instead is an autumn lead: 2.01 times the inland from September to November
+coastal lead of the Greek or Montenegrin kind is ruled out, not merely unseen. What the coast may have instead is an autumn lead, which is not settled: 2.01 times the inland from September to November
 (wide range 0.54-5.37, a few stormy autumns), against 0.48 in summer, 0.34 in spring and
 1.69 in winter on almost no strokes. Against the sea beside it the land is level: in 19
 paired coast cells (of 27) the land gets 1.03 times the sea cell two cells east pooled,
 1.05 as a mean pair ratio, ahead in 8 of 19 pairs, and 492 of 2,000 label swaps are as
 high; by season the paired ratio is 1.03 in summer, 1.00 in autumn, 1.51 in winter and
-1.15 in spring. So in autumn the storms live over sea and coast alike and fade inland, as
-in Bulgaria (coast 0.63 over the year, 1.97 in autumn, land/sea 1.20) and Croatia, while
+1.15 in spring. That would fit storms that live over sea and coast alike in autumn and fade inland, as in Bulgaria (coast 0.63 over the year, 1.97 in autumn, land/sea 1.20) and Croatia, while
 the rest of the year the coast is simply the quiet eastern edge of a mountain country —
 the Bulgarian Black Sea shape repeated one country north, quieter still.
 

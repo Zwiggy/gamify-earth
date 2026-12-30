@@ -54,8 +54,7 @@ and personal API credentials. FLASHMAP ground strokes (GLD360, daily, 0.25 degre
   Romanian, Serbian, North Macedonian, Greek and Turkish borders and the Black Sea
   coast hold some strokes from outside, because a cell is about 8 by 11 km and the
   outline is simplified; 24 cells have land share under 99 % in `elevation.csv` and
-  one under 50 %, the coast and border cells. Romania across the Danube is still
-  dark, so the quiet northern plain's continuation is untested.
+  one under 50 %, the coast and border cells. Whether the quiet northern plain continues into Romania was not tested.
 - **The counts are not whole strokes.** Every stroke the network heard counts as more
   than one after the authors' scaling-up. `fetch.py` rounds each cell and month to a
   whole number; `grid.py` shares source cells among the 0.1 degree cells they overlap

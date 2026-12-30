@@ -54,7 +54,7 @@ personal API credentials. FLASHMAP ground strokes (GLD360, daily, 0.25 degrees,
   Moldovan, Bulgarian and Serbian borders and the Black Sea coast hold some strokes from
   outside, because a cell is about 8 by 11 km and the outline is simplified; 59 cells
   have land share under 99 % in `elevation.csv` and seven under 50 %, the coast, delta
-  and border cells. Hungary, Ukraine and Moldova are still dark, so whether the quiet
+  and border cells. Ukraine and Moldova are still dark, so whether the quiet
   north-east and the busy south-west continue across those borders is untested.
 - **The counts are not whole strokes.** Every stroke the network heard counts as more
   than one after the authors' scaling-up. `fetch.py` rounds each cell and month to a

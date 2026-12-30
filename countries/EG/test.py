@@ -1,6 +1,6 @@
 """Egypt: does lightning prefer the Nile Delta and valley, the coasts, or the high ground?
 Needs netCDF4, numpy and matplotlib.
-usage: python3 test.py FILE        (the WGLC file that fetch.py keeps)
+usage: python3 test.py FILE        (the WGLC file that wglc.py keeps)
 The data is a count per month and cell of about 9 km, so masts cannot be tested; the minimum
 feature these cells can show is a delta, a valley strip tens of kilometres wide, a coast or a
 mountain range. Three questions, all picked before any Egypt figures were looked at:
@@ -45,8 +45,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'tools'))
 from common import BORDERS
-from fetch import read
-from grid import keep, regrid
+from wglc import read
+from wglc_grid import keep, regrid
 RNG = np.random.default_rng(1)
 
 lat, lon, months, n, _ = read(sys.argv[1])

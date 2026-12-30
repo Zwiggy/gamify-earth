@@ -1,19 +1,20 @@
-"""Egypt: WWLLN Global Lightning Climatology and time series (WGLC), Kaplan and Lau, on Zenodo. Open, no key, CC BY-SA 4.0.
-usage: python3 fetch.py 2025-01-01 2026-01-01 strokes.csv      (whole months, end not included; data covers 2010-2025)
+"""Egypt: FLASHMAP, a world grid of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia. Open, no key.
+usage: python3 fetch.py 2025-01-01 2026-01-01 strokes.csv      (UTC dates, end not included; data covers 2019-2025)
 needs: pip install netCDF4 numpy      (the file is NetCDF 4, which the standard library cannot read)
-The source is already a grid, for the whole world: for each month and each cell of 5 arc-minutes (1/12 degree, about 9 km),
-the strokes per km2 per day heard by the worldwide WWLLN radio network, scaled up by the authors for the strokes the network
-misses. This script turns that back into a number of strokes (density x days in the month x area of the cell), rounds it,
-and writes one row per stroke, placed at the centre of its cell, with the time set to the start of its month.
-Nothing finer is published. WWLLN does not separate cloud from ground, so every row is "unknown".
-The whole world is ONE file of 896 MB. It is fetched once and kept in the folder wglc beside the output (or in $WGLC),
-so it is never downloaded twice; a broken download is picked up where it stopped. For another country, change BOX.
-For the map run grid.py, which reads the same file and shares each source cell among the 0.1 degree cells it overlaps;
-tools/make_grid.py would put a whole 5 arc-minute cell into whichever 0.1 degree cell its centre falls in."""
-import calendar, math, os, sys, time, urllib.error, urllib.request
-U = 'https://zenodo.org/api/records/20277101/files/wglc_timeseries_05m_monthly.nc/content'
-NAME = 'wglc_timeseries_05m_monthly.nc'
-BOX = 24.0, 21.5, 37.5, 32.5  # west, south, east, north: Egypt, and a margin of neighbours and sea
+No open Egyptian record of located strokes was found (see source.json).
+So the country map comes from a world grid: for each day and each 0.25 degree cell (about 28 km), the number of strokes to
+ground located by Vaisala's GLD360 network. Record: https://zenodo.org/records/18925362 . Licence: CC BY 4.0 in the record
+and in the file; the README shows a CC BY-SA 4.0 badge.
+This script writes one row per counted stroke, placed at the centre of its cell, with the time set to the start of its
+UTC day. Nothing finer is published. Every row is "ground": the file holds ground strokes only. A year of the box around Egypt is
+up to a few hundred thousand rows.
+The whole world is ONE file of 2.2 GB. It is fetched once and kept in the folder flashmap beside the output (or in
+$FLASHMAP), so it is never downloaded twice; a broken download is picked up where it stopped. For another country, change BOX.
+For the map run grid.py, which reads the same file, not tools/make_grid.py."""
+import datetime as D, os, sys, time, urllib.error, urllib.request
+U = 'https://zenodo.org/api/records/18925362/files/FLASHMAP_Daily_CG_Strokes_2019_2025.nc/content'
+NAME = 'FLASHMAP_Daily_CG_Strokes_2019_2025.nc'
+BOX = 24.5, 21.75, 37.25, 32.0  # west, south, east, north, in whole quarter degrees, a little outside the border
 AGENT = 'gamify-earth-lightning/1.0 (+https://github.com/esaruoho/gamify-earth)'
 
 
@@ -38,40 +39,42 @@ def have(cache):
         except (urllib.error.URLError, OSError):
             if k == 5:
                 raise
-            time.sleep(30 * (k + 1))
+            time.sleep(60 * (k + 1))               # Zenodo answered 504 once while this was written; waiting helped
 
 
 def read(path, box=BOX):
-    """lat, lon (cell centres), months as (year, month), strokes per cell and month (month, lat, lon), area of a cell by lat in km2."""
+    """South edges and west edges of the cells, days as dates, ground strokes per (day, lat, lon).
+    The file's lat and lon are the south-west corners of its cells: read that way, its map fits other networks best (found
+    when other countries were done from this file)."""
     import netCDF4
     import numpy as np
     ds = netCDF4.Dataset(path)
-    lat, lon = np.array(ds['lat'][:]), np.array(ds['lon'][:])
-    i, j = np.where((lat > box[1]) & (lat < box[3]))[0], np.where((lon > box[0]) & (lon < box[2]))[0]
+    la, lo = np.array(ds['lat'][:], float), np.array(ds['lon'][:], float)
+    i, j = int(np.argmin(abs(la - box[1]))), int(np.argmin(abs(lo - box[0])))
+    ny, nx = int(round((box[3] - box[1]) * 4)), int(round((box[2] - box[0]) * 4))
     t = netCDF4.num2date(ds['time'][:], ds['time'].units)
-    months = [(d.year, d.month) for d in t]
-    dens = np.ma.filled(ds['density'][:, i[0]:i[-1] + 1, j[0]:j[-1] + 1], 0).astype(float)   # strokes per km2 per day
-    lat, lon = lat[i], lon[j]
-    h = 1 / 24                                                                                    # half a cell, in degrees
-    area = 6371.0088 ** 2 * math.radians(2 * h) * (np.sin(np.radians(lat + h)) - np.sin(np.radians(lat - h)))
-    days = np.array([calendar.monthrange(y, m)[1] for y, m in months])
-    return lat, lon, months, dens * days[:, None, None] * area[None, :, None], area
+    days = [D.date(d.year, d.month, d.day) for d in t]
+    n = np.zeros((len(days), ny, nx), np.float32)
+    for k in range(0, len(days), 285):             # the file is stored in blocks of 285 days
+        for v in ('CG_positive_stroke_count', 'CG_negative_stroke_count'):
+            n[k:k + 285] += np.nan_to_num(np.ma.filled(ds[v][k:k + 285, i:i + ny, j:j + nx], 0))
+    return la[i:i + ny], lo[j:j + nx], days, n
 
 
 def main(start, end, out):
-    cache = os.environ.get('WGLC') or os.path.join(os.path.dirname(os.path.abspath(out)), 'wglc')
-    lat, lon, months, n, _ = read(have(cache))
-    a, b = (int(start[:4]), int(start[5:7])), (int(end[:4]), int(end[5:7]))
+    cache = os.environ.get('FLASHMAP') or os.path.join(os.path.dirname(os.path.abspath(out)), 'flashmap')
+    S, W, days, n = read(have(cache))
+    a, b = D.date.fromisoformat(start[:10]), D.date.fromisoformat(end[:10])
     rows = 0
     with open(out, 'w') as o:
         o.write('time_utc,lat,lon,kind,peak_current_ka,error_km\n')
-        for k, (y, m) in enumerate(months):
-            if not a <= (y, m) < b:
+        for k, d in enumerate(days):
+            if not a <= d < b:
                 continue
             c = n[k].round().astype(int)
             for i, j in zip(*c.nonzero()):
-                o.write(f'{y}-{m:02}-01T00:00:00Z,{lat[i]:.4f},{lon[j]:.4f},unknown,,\n' * int(c[i, j]))
-                rows += c[i, j]
+                o.write(f'{d}T00:00:00Z,{S[i] + .125:.3f},{W[j] + .125:.3f},ground,,\n' * int(c[i, j]))
+                rows += int(c[i, j])
     print('strokes', rows)
 
 

@@ -1,20 +1,28 @@
 # Egypt: what is missing, and what could mislead
 
-The map is the WGLC world grid (WWLLN), monthly cells of 5 arc-minutes, all months
-2010-2025, shared onto 0.1 degree cells by `grid.py`: 7,775 cells with strokes, of
-9,060 centre-inside cells, and 336,340 counted strokes in `grid.csv`. It is not a
-national stroke archive. The GAPS clue says EUMETSAT's MTG Lightning Imager covers
-Africa, its Data Store needs an account and the licence has to be checked, and a
-national ground network, if there is one, is better. Checked on 2026-12-30 in English
-and Arabic for the Egyptian Meteorological Authority (EMA, ema.gov.eg): it publishes
-forecasts and warnings, and published studies describe its station data as purchased
-or relatively expensive to obtain. No open lightning stroke archive was found, and
-asking would need an email. FLASHMAP ground strokes (GLD360, daily, 0.25 degrees,
-2019-2025) repeat the test in a second network (`second.py`). WGLC is kept as the map
-source rather than FLASHMAP, although FLASHMAP-primary maps are now accepted
-elsewhere, because Egypt is sparse: 2010-2025 against 2019-2025, and 5 arc-minute
-cells against 0.25 degrees, which the Delta and the coasts need. The price is the
-scale below.
+The map comes from FLASHMAP, a world grid of strokes to the ground from Vaisala's GLD360 network: every day of 2019-2025, in
+cells of 0.25 degrees (about 28 km). It holds 486,884 strokes in 1,447 cells, 0.07 per km² a year. It is not a national
+archive: no open Egyptian lightning data was found (`source.json`). `check.py` gives the figures in this part.
+
+**Why this source.** The pull request drew the map from another world grid, WGLC, whose cells are finer. But WGLC hears only
+0.25 times as many strokes as FLASHMAP at 22-25 N and almost none of the August storms there, and it is empty in 149 of these
+cells where FLASHMAP is empty in 1. Its dark south was mostly the network, not the weather. The test still uses both.
+
+- **Few strokes.** The middle cell has 126 strokes in seven years and 645 cells have fewer than 100. The ten busiest days hold
+  28.5 % of all strokes, and there was no stroke at all on 1,860 of 2,557 days. Maps from the odd and the even years agree only
+  loosely (rank correlation 0.49). Trust wide areas, not single squares.
+- **The end of 2025 looks short.** Checks of other African countries suggest this source lost strokes from about 21 October 2025.
+  Here WGLC has 1.19 times as many strokes in November and December 2025, against 0.31 to 0.70 times in the six years before.
+  Those are Egypt's stormy months, so 2025 is probably too low. The two months hold 5.5 % of all strokes on the map; it keeps them.
+- **The years differ a lot:** 37,218 strokes in 2022 and 105,852 in 2019. No trend is claimed.
+- **Season.** November has 32.2 % of the strokes, October 20.9 % and August, when storms reach the far south, 18.8 %.
+- **Coarse.** Nothing smaller than about 28 km can be seen: no mast, no hill, not the flooded Nile valley.
+- **Ground strokes only,** at UTC days. `sample.csv` is 1,000 of them drawn at random, each at the centre of its cell.
+
+## The finer grid used in the test: WGLC
+
+This part is from the pull request and describes WGLC, not the map. "The grid" and "the map" below mean the grid that
+`wglc_grid.py` makes, and `fetch.py` for WGLC is now `wglc.py`.
 
 - **The numbers are too low, about twofold, and far worse in the south.** On the
   1,447 quarter-degree cells whose centre is inside the outline, this data has 0.45
@@ -51,7 +59,7 @@ scale below.
   holding across the changes.
 - **The desert is sparse, and the holes are real holes in the count.** Of the 9,060
   centre-inside cells, 1,285 (14 %) round to no counted strokes in 16 years and are
-  left out of `grid.csv`, because the validator requires strokes above 0; 1,259 of
+  left out of `wglc-grid.csv`, because the validator requires strokes above 0; 1,259 of
   them are Sahara desert cells as test.md defines them (16 % of the desert cells).
   Half the country's cells (4,633) hold under 10 counted strokes in 16 years, and
   the median cell holds 9.3. On quarter-degree cells in 2019-2025, WGLC has 149
@@ -67,31 +75,24 @@ scale below.
   outside, because a cell is about 10 by 11 km and the outline is simplified. The
   busiest cell in the country (centre 22.05 N, 36.75 E) is a south-eastern border
   and coast cell, so its strokes are shared with the Red Sea and Sudan in a way the
-  grid cannot separate. If the border file changes, `grid.py` will pick the cells
+  grid cannot separate. If the border file changes, `wglc_grid.py` will pick the cells
   up by itself.
 - **The counts are not whole strokes.** Every stroke the network heard counts as
-  more than one after the authors' scaling-up. `fetch.py` rounds each cell and
-  month to a whole number; `grid.py` shares source cells among the 0.1 degree cells
+  more than one after the authors' scaling-up. `wglc.py` rounds each cell and
+  month to a whole number; `wglc_grid.py` shares source cells among the 0.1 degree cells
   they overlap and rounds at the end, which differs by 121 counted strokes against
-  the unrounded total (336,461 in test.py against 336,340 in grid.csv). The sample
-  is synthetic in the same way: 1,000 rows taken evenly through the 332,198 counted
-  strokes whose source cell centre is inside the outline, at cell centres, timed at
-  the start of their month, kind unknown. It shows the shape of the data; it is not
-  1,000 real strokes.
+  the unrounded total (336,461 in test.py against 336,340 in wglc-grid.csv). 
 - **Position is a cell, not a strike.** Source cells are about 9 km and grid cells
   about 10 by 11 km. Nothing here can see a mast, a peak, a slope or the flooded
   Nile valley itself, which is far narrower than a cell, and nothing was tested
   about masts, towers or the ground itself. The minimum feature these cells can
   show is a delta, a coast, a mountain range or a valley strip tens of kilometres
   wide, and test.md reads its valley strip that way.
-- **Cloud and ground are not separated.** `count_label` says "strokes in clouds and
-  to the ground" and every sample row is kind unknown, because WWLLN does not
-  separate them. FLASHMAP, the second network, is ground strokes only.
+- **Cloud and ground are not separated.** WWLLN does not separate them. FLASHMAP, the second network, is ground strokes only.
 
 Reproducibility: the WGLC file holds all 192 months of 2010-2025 with no negative
-counts; `fetch.py` for 2025 alone writes 419,396 rows in the box, neighbours and sea
-included. `grid.py` rebuilds grid.csv from the same file, `sample.py` the sample,
-`test.py` every figure in test.md and `second.py` every figure from the second
+counts; `wglc.py` for 2025 alone writes 419,396 rows in the box, neighbours and sea
+included. `wglc_grid.py` rebuilds wglc-grid.csv from the same file, `test.py` every figure in test.md and `second.py` every figure from the second
 network. FLASHMAP's lat and lon are the south-west corners of its cells; `second.py`
 reads them that way.
 

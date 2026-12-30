@@ -1,6 +1,6 @@
 """Egypt: the second network on quarter-degree cells, season by season. Needs netCDF4, numpy, matplotlib.
 usage: python3 second.py wglc_timeseries_05m_monthly.nc FLASHMAP_Daily_CG_Strokes_2019_2025.nc
-  WGLC      https://zenodo.org/records/20277101 , CC BY-SA 4.0 (the file fetch.py keeps)
+  WGLC      https://zenodo.org/records/20277101 , CC BY-SA 4.0 (the file wglc.py keeps)
   FLASHMAP  https://zenodo.org/records/18925362 , CC BY 4.0: ground strokes per day on cells of 0.25 degree, 2019-2025
 FLASHMAP's lat and lon are the south-west CORNERS of its cells (they run from -90 to 89.75). Reading them as centres moves the map
 by half a cell. Three WGLC cells fit exactly in one of these, so both networks are compared on the same ground and the same years.
@@ -16,7 +16,7 @@ import netCDF4
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, '..', '..', 'tools'))
 from common import BORDERS
-from fetch import read
+from wglc import read
 CC = 'EG'
 SEASONS = (('All year', range(1, 13)), ('December to February', (12, 1, 2)), ('March to May', (3, 4, 5)),
            ('June to August', (6, 7, 8)), ('September to November', (9, 10, 11)))

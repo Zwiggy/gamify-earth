@@ -1,20 +1,24 @@
 # Egypt: does lightning prefer the Nile, the coasts, or the high ground?
 
-**Answer:** the Delta yes, the valley no, the sea over the coast, and the high
-Sinai. The Nile Delta and valley pooled get 1.75 times the Sahara desert, but that
-pooled figure hides the split: the Delta's 351 cells get 3.16 times the desert
-(range 2.50-4.11, ahead in all 16 years), while the valley strip's 398 cells get
-0.57 times it (0.32-0.80, ahead in 4 of 16 years) — the river south of Cairo is
-quieter than the desert around it, at this cell size. The coast land cells get 0.76
-times the sea beside them (Mediterranean 0.71, Red Sea 0.83; the sea is busier in
-168 of 222 paired land-sea cells), although coast land is far busier than inland
-land. Cells of mean elevation at least 1000 m, mostly in Sinai, get 2.75 times the
-lower land (1.75-4.00), but the bands below them trail the low land, because the
-low land holds the Delta and the coasts. The busiest ground is the two coasts and
-the south-eastern Red Sea corner; the south-western Sahara is the darkest. A second
-network repeats every direction at smaller sizes; the high-ground repeat is on
-a coarser at-least-600 m band (1.51 against 1.31), not the at-least-1000 m
-Sinai cells.
+**Answer:** the coasts and the sea beside them are the busy ground; the Delta shares in that, and the Nile valley does not stand out.
+
+| | FLASHMAP, 2019-2025 | Range | WGLC, same cells and years | Range |
+|---|---|---|---|---|
+| Coast land against the sea beside it | 0.62 | 0.56-0.68 | 0.58 | 0.49-0.66 |
+| Mediterranean coast against its sea | 0.51 | 0.46-0.56 | 0.50 | 0.46-0.55 |
+| Red Sea coast against its sea | 0.75 | 0.59-1.00 | 0.71 | 0.49-1.00 |
+| Nile Delta against the desert | 2.02 | 1.50-2.52 | 3.34 | 2.86-4.06 |
+| Nile valley against the desert | 0.56 | 0.34-0.80 | 0.69 | 0.35-1.08 |
+| Ground of 600 m or more against lower | 1.51 | 1.00-2.04 | 1.31 | 0.76-2.00 |
+
+- **The sea gets more than the shore,** in both networks.
+- **The Delta** gets two to three times the desert, but no more than other land at its latitude: that is the Mediterranean, not the river.
+- **The Nile valley** gets less than the desert as a whole, but strips of the same shape elsewhere are often as quiet (329 of 857).
+- **High ground is not settled.** Both ranges reach 1. Ground of 1,000 m or more, mostly in Sinai, gets 2.75 times the lower land
+  in WGLC's finer cells (1.75-4.00); FLASHMAP's cells are too coarse to repeat that.
+
+The table is from `second.py`. The map is drawn from FLASHMAP. Everything below is the pull request's fuller test on WGLC's finer
+grid (`test.py`, 2010-2025); "this grid" there means WGLC.
 
 **Method:** three questions, all picked before any Egypt figures were looked at.
 (1) The Nile Delta and valley against the Sahara desert. Delta cells are the land
