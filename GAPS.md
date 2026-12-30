@@ -1,6 +1,6 @@
 # Dark countries
 
-Built by `tools/build_board.py`; do not edit by hand. 95 of 239 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
+Built by `tools/build_board.py`; do not edit by hand. 96 of 239 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
 
 | Code | Country | Level now | Difficulty | Clue |
 |---|---|---|---|---|
@@ -84,7 +84,6 @@ Built by `tools/build_board.py`; do not edit by hand. 95 of 239 countries and te
 | VI | United States Virgin Islands | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see most of the Americas. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
 | UY | Uruguay | 0 Dark | Medium | NOAA's GOES lightning satellites (GLM) see South America. Free files, no key: https://noaa-goes19.s3.amazonaws.com/index.html#GLM-L2-LCFA/ . They record flashes seen from space, about 10 km wide, and do not separate cloud from ground. Look first for a national ground network. |
 | VA | Vatican | 0 Dark | Medium | Try the national weather service's open data page first. Fallback: EUMETSAT's MTG Lightning Imager satellite covers Europe. Its Data Store needs an account, and the licence has to be checked. |
-| EH | Western Sahara | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | SZ | eSwatini | 0 Dark | Medium | EUMETSAT's MTG Lightning Imager satellite covers Africa. Its Data Store needs an account, and the licence has to be checked. A national ground network, if there is one, is better. |
 | AF | Afghanistan | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Fallback: the WGLC world grid, CC BY-SA 4.0, https://zenodo.org/doi/10.5281/zenodo.4774528 . Besides 0.5 degrees it has a monthly file at 5 arc-minutes (9 km), 2010-2025; countries/VE has scripts for it: change the box and the country code. Read countries/VE/quality.md first: the scale is too low and the season is flattened. |
 | AS | American Samoa | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Fallback: the WGLC world grid, CC BY-SA 4.0, https://zenodo.org/doi/10.5281/zenodo.4774528 . Besides 0.5 degrees it has a monthly file at 5 arc-minutes (9 km), 2010-2025; countries/VE has scripts for it: change the box and the country code. Read countries/VE/quality.md first: the scale is too low and the season is flattened. |
