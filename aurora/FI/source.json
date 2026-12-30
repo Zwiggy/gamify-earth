@@ -1,0 +1,12 @@
+{
+  "country": "FI",
+  "source": "Finnish Meteorological Institute, open data: magnetometer observations",
+  "url": "https://en.ilmatieteenlaitos.fi/open-data",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://en.ilmatieteenlaitos.fi/open-data-licence",
+  "attribution": "Finnish Meteorological Institute, CC BY 4.0, processed",
+  "access": "Open, no key. WFS stored query fmi::observations::magnetometer::simple; every minute, and every 10 seconds.",
+  "period": "June 2020 to December 2026, every 10 minutes",
+  "measures": "The north part (X) of the Earth's magnetic field at ten stations, one-minute averages. It feels the electric currents that come with aurora, about 100 km up. It does not see light.",
+  "found_how": "The lightning data comes from the same service, so its own list of data sets (describeStoredQueries) was searched for 'magnet'. Months were then tried backwards: the service answers from June 2020 and is empty before that. The stations themselves are older, Kevo from 1982; their longer record is in the IMAGE network, whose conditions of use were not found on 30 December 2026. Station names from the IMAGE station list."
+}

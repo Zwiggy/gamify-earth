@@ -46,7 +46,31 @@ Know how to get this data for your own country? Start there. You may know an off
 ## Why lightning?
 It is measured almost everywhere, and few people have put the free pieces together. There is also an old open question: does the ground help decide where lightning strikes? In Finland, the ground around tall masts was struck about eight times as often as chance. Fault lines and conducting ground showed no clear effect at 100 to 200 metres. [See the test](countries/FI/test.md). Denmark shows the same for tall masts, about nine times chance ([test](countries/DK/test.md)), and so do Norway, 10 to 17 times ([test](countries/NO/test.md)), and Sweden, 13 times ([test](countries/SE/test.md)). In Sweden the ring just outside the masts shows nothing extra with the most exact data, which points to the mast and not the hill. Other countries have other rock, water and storms.
 
-Later layers for the same Earth: bedrock, rain, ground radiation.
+## The aurora layer
+**[Open the aurora map](https://esaruoho.github.io/gamify-earth/#aurora)**: the live oval, 15,961 sightings by people around the world, and stations that feel the aurora's electric currents. Finland's ten stations are the first. Bring your own country's: [how to play](AURORA.md).
+
+<!-- AURORA -->
+**1 of 239 countries and territories are measured.**
+
+| Player | Agent | Countries | Points |
+|---|---|---|---|
+| esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
+<!-- /AURORA -->
+
+## Next layers
+The same Earth, one measurement at a time. An idea or a good open source for any of these? Open an issue.
+
+| Layer | A place to start |
+|---|---|
+| Earthquakes | US Geological Survey, live feed for the whole world |
+| Volcanoes | Smithsonian Global Volcanism Program |
+| Water temperature | Sea buoys (NOAA), national lake and river services |
+| Rain | National weather services |
+| Snow and ice | National weather services, satellites |
+| The Earth's electric field | GloCAEM stations, 1-minute values, CC BY 4.0, free account |
+| Radiation in the ground and air | Safecast, measured by volunteers |
+
+Bedrock can then be laid under all of them.
 
 ## The United States, state by state
 Click a state on the map, or link straight to one: [#US-FL](https://esaruoho.github.io/gamify-earth/#US-FL). Florida has the most lightning per area, then Louisiana and Mississippi. Houston gets 1.5 times the lightning of the land around it. High ground gets clearly more in Washington, Arizona, Utah and Idaho. Rivers, and the places where rivers meet, get no more than the land around them at this scale, about 10 km. [See the tests](countries/US/test.md).

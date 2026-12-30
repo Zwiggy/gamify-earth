@@ -47,7 +47,7 @@ async function load(n, from) {
 const since = n => n.last ? Math.max(now() - span, n.last - (n.whole ? DAY : 20 * MIN)) : now() - span;
 let running = false;
 async function tick() {
-  if (running || !on || document.hidden) return;
+  if (running || !on || document.hidden || MODE !== 'l') return;
   const due = NETS.filter(n => Date.now() >= n.next && !(replay && n.last));
   if (!due.length) return;
   running = true;
@@ -60,6 +60,7 @@ const words = () => span === DAY ? '24 hours' : '7 days';
 const newest = n => list(n).reduce((m, p) => Math.max(m, p[0]), 0);
 const ago = t => { const m = Math.max(0, Math.round((now() - t) / MIN)); return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : m < 2880 ? Math.round(m / 60) + ' h ago' : Math.round(m / 1440) + ' days ago' };
 function show() {
+  if (MODE !== 'l') return;
   const last = Math.max(...NETS.map(newest)), ok = NETS.some(n => n.last);
   $('live').innerHTML = !on ? 'Live lightning is off' : !ok ? (NETS.every(n => n.fails) ? 'Live lightning: no answer, trying again' : 'Loading live lightning…')
     : `<i></i> ${replay ? 'Replay of ' + iso(new Date(at0)).slice(0, 16).replace('T', ' ') + ' UTC' : 'Live'}, last ${words()}<br>Newest strike: ${last ? ago(last) : 'none'}${replay ? '' : `<br>Updated ${new Date(updated).toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'})}`}`;
@@ -68,6 +69,7 @@ function show() {
   draw();
 }
 window.LIVE = {
+  show() { show(); tick() },
   draw() {
     if (!on) return;
     const t = now(), r = Math.max(1.6, Math.min(4, z / 9));
