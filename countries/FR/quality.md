@@ -1,5 +1,48 @@
 # France: what is missing, and what could mislead
 
+The map comes from FLASHMAP, a world grid of strokes to the ground from Vaisala's GLD360 network: every day of 2019-2025, in
+cells of 0.25 degrees (about 28 km). It holds 3,665,021 strokes in 6,428 cells, 0.96 per km² a year. It is not a national
+archive: France's own network, Météorage, sells its strokes (`source.json`). `check.py` gives the figures in this part, and
+`regions.py` the table.
+
+**Why this source.** The pull request drew the map from another world grid, WGLC, whose cells are finer and whose record is
+longer. But Météorage publishes the number of flashes to the ground per region for 2025, and that shows which world grid has the
+right shape. A flash is often several strokes, so a ratio above 1 is expected; what matters is that it is the same everywhere.
+
+| Region, 2025 | Météorage flashes | FLASHMAP strokes per flash | WGLC strokes per flash |
+|---|---|---|---|
+| Occitanie | 57,195 | 2.14 | 0.83 |
+| Auvergne-Rhône-Alpes | 48,281 | 2.14 | 0.66 |
+| Nouvelle-Aquitaine | 42,264 | 2.04 | 0.43 |
+| Provence-Alpes-Côte d'Azur | 28,557 | 2.24 | 0.99 |
+| Bourgogne-Franche-Comté | 23,079 | 2.03 | 0.41 |
+| Grand Est | 20,318 | 2.41 | 0.54 |
+| Normandie | 11,221 | 2.54 | 0.45 |
+| Corse | 8,584 | 2.50 | 1.36 |
+| Centre-Val de Loire | 8,194 | 2.25 | 0.52 |
+| Hauts-de-France | 6,594 | 2.00 | 0.31 |
+| Île-de-France, Bretagne and Pays de la Loire | 13,215 | 2.48 | 0.61 |
+| **All of metropolitan France** | 267,502 | 2.19 | 0.66 |
+
+FLASHMAP stays between 2.0 and 2.5. WGLC runs from 0.31 in the north to 1.36 on Corsica, so its map made the Mediterranean side and
+Corsica too bright and the north and west too dark. This is one year; the other years have not been checked region by region.
+
+- **Metropolitan France and Corsica only.** The overseas departments in the border outline have no cells here.
+- **Coarse.** Nothing smaller than about 28 km can be seen: no mast, no single hill.
+- **Plenty of strokes.** The middle 0.25 degree cell has 3,113 strokes in seven years and the emptiest 290. The ten busiest days
+  hold 12.5 % of all strokes. Maps from the odd and the even years agree fairly well (rank correlation 0.71).
+- **The years differ:** 308,778 strokes in 2020 and 671,818 in 2023. No trend is claimed.
+- **Season.** June has 28.0 % of the strokes, August 20.4 %, July 18.1 % and September 16.6 %.
+- **Ground strokes only,** at UTC days. `sample.csv` is 1,000 of them drawn at random, each at the centre of its cell.
+- **The German grid disagrees in the east.** On 119 quarter-degree cells east of 5 E and north of 46 N it ranks the places unlike
+  both world grids (rank correlation -0.25 with FLASHMAP, -0.04 with WGLC). It was not used for the map.
+
+## The finer grid used in the test: WGLC
+
+This part is from the pull request and describes WGLC, not the map. "The grid" and "the map" below mean the grid that
+`wglc_grid.py` makes, and `fetch.py` and `grid.py` for WGLC are now `wglc.py` and `wglc_grid.py`. Where it argues for WGLC as the
+map's source, the table above has overtaken it.
+
 The map is the WGLC world grid (WWLLN), monthly cells of 5 arc-minutes, all months
 2010-2025, shared onto 0.1 degree cells by `grid.py`: 6,424 cells, 2,041,894 counted
 strokes, every centre-inside cell holding strokes (the quietest holds 8, the

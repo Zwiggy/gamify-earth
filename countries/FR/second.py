@@ -1,6 +1,6 @@
 """France: the second network on quarter-degree cells, season by season, and the DWD grid in the east and north. Needs netCDF4, numpy, matplotlib.
 usage: python3 second.py wglc_timeseries_05m_monthly.nc FLASHMAP_Daily_CG_Strokes_2019_2025.nc [dwd-folder]
-  WGLC      https://zenodo.org/records/20277101 , CC BY-SA 4.0 (the file fetch.py keeps)
+  WGLC      https://zenodo.org/records/20277101 , CC BY-SA 4.0 (the file wglc.py keeps)
   FLASHMAP  https://zenodo.org/records/18925362 , CC BY 4.0: ground strokes per day on cells of 0.25 degree, 2019-2025
   DWD       https://opendata.dwd.de/climate_environment/CDC/grids_europe/monthly/lightning/ , CC BY 4.0:
             monthly counts on cells of 0.05 degree covering 5-15 E, 46-56 N (countries/DE), so for
@@ -25,8 +25,8 @@ import netCDF4
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, '..', '..', 'tools'))
 from common import BORDERS
-from fetch import read
-from grid import metro_rings
+from wglc import read
+from wglc_grid import metro_rings
 CC = 'FR'
 HIGH = 1000
 E = 1e-6

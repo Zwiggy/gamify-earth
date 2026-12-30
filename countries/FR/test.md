@@ -1,18 +1,36 @@
 # France: does lightning prefer the Massif Central, Pyrenees and Alps, the Atlantic or Mediterranean coast, Corsica, or the big lakes?
 
-**In short:** settled first: the high ground and named ranges are busy
-(2.32 and 1.80, repeated settled in FLASHMAP at 1.53 and 1.44), the Atlantic
-coast is quiet settled (0.30; FLASHMAP 0.43), the Mediterranean coast busy
-settled (2.56; FLASHMAP 2.38), and Corsica busy settled (4.35; FLASHMAP 2.72).
-The rest is not settled. The pooled all-year coast lead in this network (WGLC,
-1.22) is level in FLASHMAP (1.06, spanning 1), which counts about three times
-as many ground strokes here, and the pooled lakes are likewise not settled;
-the German DWD grid, which counts 3,461,504 strokes in the east and north
-alone — more than this network counts in the whole country — puts its small
-high-ground subset (only 3 coarse cells) the other way (0.56), so the size of
-the high-ground lead, and that subset, rest on this network, as below.
+**Answer:** the mountains, the Mediterranean coast and Corsica get the most. The Atlantic side and the north get the least.
 
-**Answer, in full:** in this network, the south, the high ground and Corsica, in summer inland and in
+| | FLASHMAP, 2019-2025 | Range | WGLC, same cells and years | Range |
+|---|---|---|---|---|
+| Ground of 1,000 m or more against lower | 1.53 | 1.32-1.90 | 2.00 | 1.63-2.55 |
+| The five named ranges together against the rest | 1.44 | 1.24-1.76 | 1.63 | 1.36-1.99 |
+| French Alps against land under 300 m | 1.83 | 1.41-2.59 | 2.67 | 1.99-3.86 |
+| Massif Central against land under 300 m | 1.72 | 1.44-2.16 | 1.78 | 1.43-2.25 |
+| Jura against land under 300 m | 1.48 | 1.24-1.79 | 1.88 | 1.61-2.21 |
+| Pyrenees against land under 300 m | 1.46 | 1.24-1.70 | 1.98 | 1.51-2.56 |
+| Vosges against land under 300 m | 1.39 | 0.92-2.02 | 1.93 | 1.13-3.05 |
+| Corsica against the mainland | 2.72 | 2.26-3.28 | 4.38 | 3.30-5.92 |
+| Mediterranean coast against inland | 2.38 | 1.64-3.47 | 3.02 | 2.03-4.25 |
+| Atlantic, Channel and North Sea coast against inland | 0.43 | 0.36-0.53 | 0.38 | 0.32-0.43 |
+| All coasts together against inland | 1.06 | 0.87-1.30 | 1.35 | 1.03-1.77 |
+| North of 46.5 N against the south | 0.46 | 0.36-0.58 | 0.39 | 0.26-0.55 |
+| The big lakes together against the rest | 1.22 | 0.98-1.54 | 1.45 | 1.19-1.76 |
+
+- **High ground** gets about 1.5 times the lightning of lower land. The Alps, the Massif Central, the Jura and the Pyrenees each
+  lead; the Vosges are not settled (the range includes 1).
+- **Corsica and the Mediterranean coast** lead clearly, and the Atlantic side trails clearly, in both networks. WGLC makes Corsica's
+  lead too large: against France's own network it hears Corsica far better than the mainland.
+- **Not settled:** all coasts taken together, and the lakes.
+- **The German grid disagrees** about the few high cells it covers in the east (0.56, 3 cells).
+
+The table is from `second.py`. The map is drawn from FLASHMAP, because it matches Météorage's regional totals for 2025 evenly (2.0 to
+2.5 strokes per flash in every region) and WGLC does not (0.31 to 1.36); see `regions.py` and `quality.md`. Everything below is the
+pull request's fuller test on WGLC's finer grid (`test.py`, 2010-2025); "this network" and "this grid" there mean WGLC, and its
+sizes for the south, Corsica and the mountains are likely too large.
+
+**The WGLC test, in full:** in this network, the south, the high ground and Corsica, in summer inland and in
 autumn and winter on the Mediterranean coast; the Atlantic coast and the
 northern plain are quiet, and the pooled coast and pooled lake figures are
 not settled because the second network does not settle them. Metropolitan

@@ -1,5 +1,5 @@
 """France: does lightning prefer the Massif Central, Pyrenees and Alps, the Atlantic or Mediterranean coast, Corsica, or the big lakes? Needs netCDF4, numpy and matplotlib.
-usage: python3 test.py FILE        (the WGLC file that fetch.py keeps)
+usage: python3 test.py FILE        (the WGLC file that wglc.py keeps)
 The data is a count per month and cell of about 9 km, so masts cannot be tested; the minimum
 feature these cells can show is a mountain range, a coastline, a large island, a large lake
 or a plain. Metropolitan France and Corsica only: the repo border outline as drawn also
@@ -71,8 +71,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'tools'))
 from common import BORDERS
-from fetch import read
-from grid import keep, metro_rings, regrid
+from wglc import read
+from wglc_grid import keep, metro_rings, regrid
 RNG = np.random.default_rng(1)
 E = 1e-6
 
