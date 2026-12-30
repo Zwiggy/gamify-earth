@@ -48,13 +48,13 @@ def job(name, want):
 la, lo = [v.ravel() for v in np.meshgrid(np.arange(-52, 53, 2.), np.arange(-130, -20, 2.))]
 X = ThreadPoolExecutor(4)
 for d in SOLAR:
-    t0 = U(D.datetime.fromisoformat(d)); m = [t for t in np.arange(t0 + 6 * 3600, t0 + 30 * 3600, 120.) if (look(t, la, lo)[2] >= .5).any()]; m += [m[-1] + 120 * i for i in range(1, 31)]
-    print(d, 'half shadow in view', dt(m[0]).strftime('%H:%M'), 'to', dt(m[-31]).strftime('%H:%M'), len(m), flush=True)
+    t0 = U(D.datetime.fromisoformat(d)); m = [t for t in np.arange(t0 + 6 * 3600, t0 + 30 * 3600, 240.) if (look(t, la, lo)[2] >= .5).any()]; m += [m[-1] + 240 * i for i in range(1, 16)]
+    print(d, 'half shadow in view', dt(m[0]).strftime('%H:%M'), 'to', dt(m[-16]).strftime('%H:%M'), len(m), flush=True)
     for k in sorted(range(-5, 6), key=abs): job(f'solar-{d}-{k:+d}', [t + k * 86400 for t in m])
 for d in LUNAR:
     y, mo, da = map(int, d.split('-')); e = A.SearchLunarEclipse(A.Time.Make(y, mo, da, 0, 0, 0).AddDays(-2)); c, w = U(e.peak.Utc()), e.sd_partial * 60; print(d, e.kind, dt(c), round(w / 60), 'min each side', flush=True)
-    for k in sorted(range(-5, 6), key=abs): job(f'lunar-{d}-{k:+d}', [t + k * 86400 for t in np.arange(c - w, c + w, 360.)])
+    for k in sorted(range(-5, 6), key=abs): job(f'lunar-{d}-{k:+d}', [t + k * 86400 for t in np.arange(c - w, c + w, 720.)])
 g = np.random.default_rng(2024)
-for i in range(0, 366, 3):
+for i in range(0, 366, 6):
     t = U(D.datetime(2024, 1, 1)) + i * 86400; job(f'year-{dt(t):%Y-%m-%d}', [t + h * 3600 + int(g.integers(0, 180)) * 20 for h in range(24)])
 print('done', got[0], 'files', round(got[1] / 1e6), 'MB')
