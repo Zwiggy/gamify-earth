@@ -64,7 +64,7 @@ The same Earth, one measurement at a time.
 - [x] **Hear the thunder:** click a live strike, choose where you stand, and listen in [Boomtect](https://github.com/janne-s/Boomtect) by Janne Särkelä
 - [x] **Aurora:** live, with Finland measured
 - [x] **Lightning from space:** the Americas and the Caribbean, live from the GOES-19 satellite
-- [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). Next: does it follow the world's lightning, month by month?
+- [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). The first test says it [probably follows the world's lightning](schumann/README.md#the-first-test-does-the-hum-follow-the-worlds-lightning), but it leans on one year. Next: the same day by day
 - [ ] **2. The Earth's electric field:** the voltage between air and ground in fair weather, which thunderstorms help to keep up. Start: GloCAEM stations, CC BY 4.0, free account
 - [ ] **3. Earthquakes:** live for the whole world, from the US Geological Survey
 - [ ] **4. Volcanoes:** Smithsonian Global Volcanism Program

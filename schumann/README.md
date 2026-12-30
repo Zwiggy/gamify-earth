@@ -25,5 +25,38 @@ Source: Price 2016, *ELF Electromagnetic Waves from Lightning: The Schumann Reso
 
 The Spanish files are 26 GB for 2013 and 2017, but single hours can be picked out of them.
 
-## The first test
-Does the hum follow the world's lightning? WGLC counts lightning month by month over the whole Earth from 2010, so it covers all four Spanish years. If the hum is the voice of that lightning, months with more of it should hum louder. Heckman, Williams and Boldi asked the same in 1998. A fair test needs the seasons taken out, because both change with them.
+## The first test: does the hum follow the world's lightning?
+**Probably, but this is not proof yet.** The test passed by the rules set beforehand. It then turned out to lean heavily on one year.
+
+![Hum and lightning, month by month](months.png)
+
+The rules were [written down and published](plan.md) before any result was seen. The hum is from Spain, 183 days from March 2013 to January 2017. The lightning is the whole world's, from WGLC. January and February 2017 were left out, as the rules say, because they had too few whole days.
+
+| Planned test, seasons and trend taken out, 46 months | Rank correlation | How often chance does as well |
+|---|---|---|
+| **Test 1: the hum and the lightning of the whole world** | **+0.46** | **0 of 45 slides** |
+| Test 2: both coils and the lightning they should hear | +0.51 | 0 of 45 |
+| Test 2: north-south coil alone | +0.49 | 0 of 45 |
+| Test 2: east-west coil alone | +0.36 | 4 of 45, so not a yes |
+
+**Then we tried to break it.** These checks were chosen afterwards ([break-it.py](break-it.py)).
+
+| Check | Rank correlation | How often chance does as well |
+|---|---|---|
+| Made-up series with the same slow swings | | 1 % |
+| Without 2013, 2014 or 2015 | +0.37 to +0.56 | 0 % |
+| **Without 2016** | **-0.09** | **73 %** |
+| **Each year's own average taken out** | **+0.14** | **18 %** |
+| The second note, 14 Hz | +0.20 | 18 % |
+| Half of the days at a time | +0.20 and +0.35 | 20 % and 2 % |
+
+So most of the match is slow: both were high in 2015 and fell in 2016. Something else that changes that slowly could do the same, such as the Sun, which moves the ceiling the hum rings under, or a lightning network that slowly changes. Four days a month is also a rough sample.
+
+**Next:** the same question day by day, where slow changes cannot help.
+
+### Run it again
+`lists.py` and `sample.py` pick the 2.4 GB sample out of the four zips on Zenodo, `hum.py` measures it into [hum.csv](hum.csv), `lightning.py` makes [lightning.csv](lightning.csv) from [WGLC](https://zenodo.org/records/20277101), and `test.py` tests. `test.py ... y1` and `n1` check the test itself with made-up hums.
+
+Heckman, Williams and Boldi asked how to read the world's lightning from the hum in 1998.
+
+Licences: `hum.csv` comes from the Sierra Nevada data, CC BY 4.0. `lightning.csv` and `months.png` use WGLC by Kaplan and Lau, so they are CC BY-SA 4.0.
