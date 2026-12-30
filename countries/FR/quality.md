@@ -27,7 +27,7 @@ right shape. A flash is often several strokes, so a ratio above 1 is expected; w
 FLASHMAP stays between 2.0 and 2.5. WGLC runs from 0.31 in the north to 1.36 on Corsica, so its map made the Mediterranean side and
 Corsica too bright and the north and west too dark. This is one year; the other years have not been checked region by region.
 
-- **Metropolitan France and Corsica only.** The overseas departments in the border outline have no cells here.
+- **The overseas departments are in the map** (added 30 December 2026, see below). Every figure and test elsewhere on this page is for metropolitan France and Corsica.
 - **Coarse.** Nothing smaller than about 28 km can be seen: no mast, no single hill.
 - **Plenty of strokes.** The middle 0.25 degree cell has 3,113 strokes in seven years and the emptiest 290. The ten busiest days
   hold 12.5 % of all strokes. Maps from the odd and the even years agree fairly well (rank correlation 0.71).
@@ -36,6 +36,24 @@ Corsica too bright and the north and west too dark. This is one year; the other 
 - **Ground strokes only,** at UTC days. `sample.csv` is 1,000 of them drawn at random, each at the centre of its cell.
 - **The German grid disagrees in the east.** On 119 quarter-degree cells east of 5 E and north of 46 N it ranks the places unlike
   both world grids (rank correlation -0.25 with FLASHMAP, -0.04 with WGLC). It was not used for the map.
+
+## Overseas departments
+FLASHMAP against WGLC, 2019-2025, from `overseas.py`. "Together" is the rank correlation of the 84 months: 1 means the same months are busy in both.
+
+| | Strokes per km² a year, FLASHMAP | WGLC | Together | Busiest three months |
+|---|---|---|---|---|
+| Guadeloupe | 1.86 | 0.99 | 0.92 | August to October, 77 % |
+| Martinique | 1.43 | 0.82 | 0.90 | August to October, 79 % |
+| French Guiana | 1.46 | 0.35 | 0.88 | August to October, 47 % |
+| Réunion | 0.92 | 0.10 | 0.78 | February to April, 68 % |
+| Mayotte | 2.13 | 0.40 | 0.91 | February to April, 62 % |
+
+- **Both networks see the same seasons,** but WGLC finds only a tenth of FLASHMAP's strokes on Réunion. Few stations are near, so neither count is a true total.
+- **Do not compare them with the mainland:** how many strokes a network catches differs from place to place.
+- **The islands are blocks.** Mayotte is 3 cells of this grid, Martinique 10, Guadeloupe 14 and Réunion 23, all from cells about 28 km wide. No difference inside an island can be read from them.
+- No local network or station was used to check these figures.
+
+![Overseas departments](overseas.png)
 
 ## The finer grid used in the test: WGLC
 
@@ -144,17 +162,14 @@ strokes, masts and all.
   0.77) hold in both halves. Where a pooled figure and the mean of yearly
   ratios differ, both are shown, because the busy years carry the pooled
   figure; here none of them flips.
-- **The border is simplified, taken as drawn, and the overseas rings are out.**
+- **The border is simplified, taken as drawn, and the overseas rings are not in the tests.**
   The repo outline for France is 10 rings of 61, 534, 8, 15, 15, 22, 13, 13, 9
   and 127 points, spanning 61.79 W to 55.84 E and 21.37 S to 51.10 N as drawn:
   Corsica, the mainland and Île d'Oléron, then the overseas departments —
   Mayotte, Réunion, Martinique, Guadeloupe in three rings and French Guiana.
-  This grid, map and test cover the three metropolitan rings only (61, 534 and
+  The test and `map.png` cover the three metropolitan rings only (61, 534 and
   8 points, spanning 4.76 W to 9.56 E and 41.38 to 51.10 N); the overseas rings
-  have no cells here, and that regional-coverage limit is stated in source.json,
-  test.md and the pull request body rather than hidden, so nobody reads this as
-  a whole-Republic map. A future version could add the overseas departments as
-  their own boxes, as Spain's grid holds the Canaries. Cells are kept whose
+  were added to the grid later, as their own boxes, and are only compared between the two networks (above). Cells are kept whose
   centre is inside a metropolitan ring; no cell was added by hand, and none of
   the 6,424 centre-inside cells is empty, so no missing-cell border fault is
   hiding here. Edge cells along the Spanish, Italian, Swiss, German, Luxembourg

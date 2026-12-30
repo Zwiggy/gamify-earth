@@ -10,7 +10,7 @@
  "licence_note": "The Zenodo record and the file itself say CC BY 4.0; the README in the record shows a CC BY-SA 4.0 badge. The test also reads WGLC (Kaplan and Lau, CC BY-SA 4.0, https://zenodo.org/records/20277101); nothing from it is in the map.",
  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
  "source": "FLASHMAP, a global gridded data set of lightning strokes to ground, by Vrije Universiteit Amsterdam and University of East Anglia, built from Vaisala's GLD360 network",
- "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. Metropolitan France and Corsica only: the overseas departments in the border outline have no cells in this grid (quality.md).",
+ "strokes_are": "already a grid, not single strokes: the number of strokes to ground per day in each 0.25 degree cell (about 28 km), located from the ground by a worldwide network. Each count was shared among the 0.1 degree cells of this grid it overlaps (grid.py), so the map shows nothing finer than 0.25 degrees. The overseas departments are in the grid too; test.md covers metropolitan France and Corsica only (quality.md).",
  "url": "https://zenodo.org/records/18925362",
  "years_in_grid": 7
 }

@@ -4,8 +4,7 @@ The data is a count per month and cell of about 9 km, so masts cannot be tested;
 feature these cells can show is a mountain range, a coastline, a large island, a large lake
 or a plain. Metropolitan France and Corsica only: the repo border outline as drawn also
 holds overseas departments (French Guiana, Guadeloupe, Martinique, Mayotte, Reunion) far
-outside the box, and those rings have no cells in this grid or test, stated plainly in
-quality.md rather than hidden.
+outside the box; they are in grid.csv but not in this test (quality.md, overseas.py).
 Questions, all picked before any figures were looked at, boxes and thresholds fixed in
 advance from the map of the ranges, coasts, island, lakes and plains: the high ground
 against the low land, with France's own bands (at least 1,500 m, then 1,000-1,500,

@@ -15,7 +15,7 @@ U = 'https://zenodo.org/api/records/20277101/files/wglc_timeseries_05m_monthly.n
 NAME = 'wglc_timeseries_05m_monthly.nc'
 BOX = -5.5, 41.0, 10.2, 51.6  # west, south, east, north: metropolitan France and Corsica and a margin of neighbours and sea.
 # The repo outline for France also holds overseas departments far outside this box (see quality.md);
-# they are not in this grid, and that is stated plainly rather than hidden.
+# overseas.py reads them with their own boxes.
 AGENT = 'gamify-earth-lightning/1.0 (+https://github.com/esaruoho/gamify-earth)'
 
 

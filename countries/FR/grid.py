@@ -11,7 +11,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'tools'))
 from common import BORDERS
-from fetch import read
+from fetch import BOX, read
+# west, south, east, north, in whole quarter degrees
+OVERSEAS = {'Guadeloupe': (-62.0, 15.75, -60.75, 16.75), 'Martinique': (-61.5, 14.25, -60.5, 15.0), 'French Guiana': (-55.0, 2.0, -51.25, 6.0),
+            'Reunion': (55.0, -21.5, 56.0, -20.75), 'Mayotte': (44.75, -13.25, 45.5, -12.5)}
 
 
 def share(edges, n_to, first):
@@ -36,16 +39,17 @@ if __name__ == '__main__':
     if len(sys.argv) != 4:
         sys.exit(__doc__)
     y1, y2 = int(sys.argv[2]), int(sys.argv[3])
-    S, W, days, n = read(sys.argv[1])
-    use = [k for k, d in enumerate(days) if y1 <= d.year <= y2]
-    g, gs, gw = regrid(S, W, n[use].sum(0).astype(float))
-    X, Y = np.meshgrid(gw + .05, gs + .05)
-    inside = np.zeros(X.size, bool)
-    for r in BORDERS["FR"]['rings']:
-        inside |= Path(r).contains_points(np.c_[X.ravel(), Y.ravel()], radius=1e-9) | Path(r).contains_points(np.c_[X.ravel(), Y.ravel()], radius=-1e-9)   # centres exactly on the line count as inside
-    g = np.where(inside.reshape(X.shape), g, 0).round().astype(int)
+    rows = []
+    for name, box in {'mainland and Corsica': BOX, **OVERSEAS}.items():
+        S, W, days, n = read(sys.argv[1], box)
+        use = [k for k, d in enumerate(days) if y1 <= d.year <= y2]
+        g, gs, gw = regrid(S, W, n[use].sum(0).astype(float))
+        X, Y = np.meshgrid(gw + .05, gs + .05)
+        inside = np.zeros(X.size, bool)
+        for r in BORDERS["FR"]['rings']:
+            inside |= Path(r).contains_points(np.c_[X.ravel(), Y.ravel()], radius=1e-9) | Path(r).contains_points(np.c_[X.ravel(), Y.ravel()], radius=-1e-9)   # centres exactly on the line count as inside
+        g = np.where(inside.reshape(X.shape), g, 0).round().astype(int)
+        rows += [f'{gs[i]:.1f},{gw[j]:.1f},{g[i, j]}\n' for i, j in zip(*g.nonzero())]
+        print('FR', name, '| cells', int((g > 0).sum()), 'strokes', int(g.sum()), 'days', len(use), '| cells inside the country', int(inside.sum()))
     with open(HERE + '/grid.csv', 'w') as o:
-        o.write('lat_south,lon_west,strokes\n')
-        for i, j in zip(*g.nonzero()):
-            o.write(f'{gs[i]:.1f},{gw[j]:.1f},{g[i, j]}\n')
-    print('FR cells', int((g > 0).sum()), 'strokes', int(g.sum()), 'days', len(use), '| cells inside the country', int(inside.sum()))
+        o.write('lat_south,lon_west,strokes\n' + ''.join(rows))

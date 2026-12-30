@@ -35,7 +35,7 @@ autumn and winter on the Mediterranean coast; the Atlantic coast and the
 northern plain are quiet, and the pooled coast and pooled lake figures are
 not settled because the second network does not settle them. Metropolitan
 France and Corsica only: the border outline as drawn also holds overseas
-departments, which have no cells here (quality.md). Per claim, with the
+departments, which are in the map but not in this test (quality.md). Per claim, with the
 second network beside each: the pooled high ground (at least 1,000 m, 460
 cells) is busy all year, 2.32 against the lower land pooled (range
 2.01-2.78), ahead in all 16 years, and FLASHMAP repeats that lead settled
