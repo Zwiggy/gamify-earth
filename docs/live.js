@@ -64,9 +64,10 @@ function show() {
   if (MODE !== 'l') return;
   const last = Math.max(...NETS.map(newest)), ok = NETS.some(n => n.last);
   $('live').innerHTML = !on ? 'Live lightning is off' : !ok ? (NETS.every(n => n.fails) ? 'Live lightning: no answer, trying again' : 'Loading live lightning…')
-    : `<i></i> ${replay ? 'Replay of ' + iso(new Date(at0)).slice(0, 16).replace('T', ' ') + ' UTC' : 'Live'}, last ${words()}<br>Newest strike: ${last ? ago(last) + ' <button id="hear">Hear the thunder</button>' : 'none'}${replay ? '' : `<br>Updated ${new Date(updated).toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'})}`}`;
+    : `<i></i> ${replay ? 'Replay of ' + iso(new Date(at0)).slice(0, 16).replace('T', ' ') + ' UTC' : 'Live dots'}, last ${words()}<br>Newest strike: ${last ? ago(last) + ' <button id="hear">Hear the thunder</button>' : 'none'}${replay ? '' : `<br>Updated ${new Date(updated).toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'})}`}`;
   const hb = $('hear'); if (hb) hb.onclick = LIVE.hear;
   $('nets').innerHTML = `<tr><th>Network<th>Strikes to the ground, last ${words()}<th>Newest<th>New data</tr>` + NETS.map(n => { const t = newest(n); return `<tr><td>${esc(n.name)}<td>${n.last ? n.s.size.toLocaleString('en') : n.fails ? 'No answer, trying again' : 'Loading…'}${n.last && n.fails ? ' (no answer just now)' : ''}<td>${t ? ago(t) : ''}<td>${n.often}</tr>` }).join('');
+  if (window.SKY) { const s = SKY.split(NETS.flatMap(list)), n = s.day + s.night + s.eclipse; $('dn').innerHTML = n ? `Of the live strikes of the last ${words()}, <b>${s.day.toLocaleString('en')}</b> fell by day and <b>${s.night.toLocaleString('en')}</b> at night${s.eclipse ? `, and <b>${s.eclipse.toLocaleString('en')}</b> during an eclipse of the Sun` : ''}.` : '' }
   const c = sel ? LIVE.card(sel) : ''; if (sel && c !== shown) card(sel); shown = c;
   draw();
 }
@@ -87,7 +88,7 @@ function boom() {
 function strike(p, go) {
   hit = p; sel = sub = null; if (!ear || go) stand(3);
   const a = away(), n = NETS.find(n => n.s.has(p.join()));
-  $('card').innerHTML = `<h2>Hear the thunder</h2><p>A strike to the ground, ${esc(new Date(p[0]).toLocaleString([], {day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit'}))}, your time.${p[4] ? `<br>Peak current ${Math.abs(p[4])} kA${p[3] > 1 ? `, ${p[3]} strokes in the flash` : ''}.` : ''}${p[5] ? `<br>The place may be off by ${p[5]} km.` : ''}</p>
+  $('card').innerHTML = `<h2>Hear the thunder</h2><p>A strike to the ground, ${esc(new Date(p[0]).toLocaleString([], {day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit'}))}, your time.${p[4] ? `<br>Peak current ${Math.abs(p[4])} kA${p[3] > 1 ? `, ${p[3]} strokes in the flash` : ''}.` : ''}${p[5] ? `<br>The place may be off by ${p[5]} km.` : ''}</p>${window.SKY ? `<p>${SKY.words(p[0], p[1], p[2])}</p>` : ''}
 <p>You stand <b>${a.d < 10 ? a.d.toFixed(1) : Math.round(a.d)} km ${a.w}</b> of it. The thunder reaches you after ${Math.round(a.d * 1000 / 340)} seconds.${a.d > 15 ? ' This far away, thunder is often not heard at all.' : ''}</p><p>Click the map to stand somewhere else.</p>
 <p>${[1, 3, 10].map(d => `<button data-km="${d}">${d} km</button>`).join(' ')}</p><p><a class="b" id="boom" style="background:#e8a04c;border-color:#e8a04c;color:#0d1117;font-weight:600" target="_blank" rel="noopener" href="${esc(boom())}">Listen in Boomtect</a></p>
 <p class="d">Boomtect, by <a href="https://github.com/janne-s/Boomtect" target="_blank" rel="noopener">Janne Särkelä</a>, works out the sound. Press Play there. For hills and echoes, open Terrain there and choose Load terrain. The place, the time${p[3] ? ', the number of strokes' : ''} and your distance are real. The shape of the lightning is the program's guess, so this is a likely thunder, not a recording.</p>${n ? `<p class="d">Strike: ${esc(n.who)}</p>` : ''}`;

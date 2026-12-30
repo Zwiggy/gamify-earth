@@ -57,6 +57,9 @@ It is measured almost everywhere, and few people have put the free pieces togeth
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /AURORA -->
 
+## Day, night and eclipses
+The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). A study of seven solar and six lunar eclipses is under way: [the plan](sky/plan.md).
+
 ## Next steps
 The same Earth, one measurement at a time.
 

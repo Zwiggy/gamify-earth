@@ -57,17 +57,17 @@ function panel() {
   if (MODE !== 'l') return;
   const c = view === 'ca';
   $('card').innerHTML = `<h2>${c ? 'The Caribbean from space' : 'Lightning from space'}</h2>` + (!files.size ? `<p>${fails ? 'No answer from the satellite data. Trying again by itself.' : 'Loading the last 10 minutes…'}</p>` :
-   `<p>In the last ${span()} minutes the satellite saw:</p><p><b>${n(inBox(-90, 8, -58, 27))}</b> in and around the Caribbean Sea<br><b>${n(near(16.25, -61.55, 300))}</b> within 300 km of Guadeloupe<br><b>${n(F.length)}</b> in its whole view, the Americas and the Atlantic</p><p>${replay ? 'This is a replay of a past moment.' : `The newest flash is ${late()} old. New ones arrive every 20 seconds.`}</p>`) +
+   `<p>In the last ${span()} minutes the satellite saw:</p><p><b>${n(inBox(-90, 8, -58, 27))}</b> in and around the Caribbean Sea<br><b>${n(near(16.25, -61.55, 300))}</b> within 300 km of Guadeloupe<br><b>${n(F.length)}</b> in its whole view, the Americas and the Atlantic</p>${window.SKY ? (s => `<p><b>${n(s.day)}</b> by day, <b>${n(s.night)}</b> at night${s.eclipse ? `, <b>${n(s.eclipse)}</b> during an eclipse of the Sun` : ''}. It misses more flashes by day, when clouds are bright.</p>`)(SKY.split(F)) : ''}<p>${replay ? 'This is a replay of a past moment.' : `The newest flash is ${late()} old. New ones arrive every 20 seconds.`}</p>`) +
    `<p>${c ? '<button id="sam">The Americas</button>' : '<button id="sca">The Caribbean</button>'} <button id="soff">Turn off</button></p>
 <p class="d">GOES-19, a US weather satellite 36,000 km up, sees the light of each flash. It cannot tell whether the flash hit the ground, and its place can be off by several km. Zoom in and click a green dot for its length and size. Not for safety: flashes can be missed.</p><p class="d">About 7 MB to start, then up to 0.7 MB a minute while this page is open.</p><p class="d">Data: NOAA GOES-19 GLM</p>`;
   if ($('sca')) $('sca').onclick = () => go('ca'); if ($('sam')) $('sam').onclick = () => go('am'); $('soff').onclick = () => { set(false); card(sel) };
 }
-function go(v) { view = v; if (window.LIVE) LIVE.clear(); hit = null; sel = sub = null; try { history.replaceState(null, '', v === 'ca' ? '#CARIBBEAN' : '#AMERICAS') } catch (_) {} fit(v === 'ca' ? [-90, 8, -58, 27] : [-125, -50, -30, 50], 1); set(true); panel() }
+function go(v) { if (window.SKY) SKY.close(); view = v; if (window.LIVE) LIVE.clear(); hit = null; sel = sub = null; try { history.replaceState(null, '', v === 'ca' ? '#CARIBBEAN' : '#AMERICAS') } catch (_) {} fit(v === 'ca' ? [-90, 8, -58, 27] : [-125, -50, -30, 50], 1); set(true); panel() }
 function set(v) { on = v; hit = null; if (!on) { files.clear(); F = []; from = 0; if (/^#(CARIBBEAN|AMERICAS)$/i.test(location.hash)) try { history.replaceState(null, '', location.pathname + location.search) } catch (_) {} } status(); draw(); tick() }
 function flash(f) {
   hit = f; sel = sub = null;
   $('card').innerHTML = `<h2>A flash seen from space</h2><p>${esc(new Date(f[0]).toLocaleString([], {day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit'}))}, your time.</p>
-<p>It lasted <b>${f[3] < .01 ? 'under 0.01' : f[3].toFixed(2)} seconds</b> and lit up about <b>${n(Math.round(f[4]))} km²</b> of cloud.</p><p>Light energy that reached the camera: ${n(+f[5].toPrecision(2))} femtojoules.</p>
+<p>It lasted <b>${f[3] < .01 ? 'under 0.01' : f[3].toFixed(2)} seconds</b> and lit up about <b>${n(Math.round(f[4]))} km²</b> of cloud.</p>${window.SKY ? `<p>${SKY.words(f[0], f[1], f[2])}</p>` : ''}<p>Light energy that reached the camera: ${n(+f[5].toPrecision(2))} femtojoules.</p>
 <p class="d">Whether it hit the ground is not known: the satellite sees light, not strikes. Place: ${Math.abs(f[1]).toFixed(2)}° ${f[1] < 0 ? 'S' : 'N'}, ${Math.abs(f[2]).toFixed(2)}° ${f[2] < 0 ? 'W' : 'E'}, give or take several km.</p><p><button id="sback">Back</button></p><p class="d">Data: NOAA GOES-19 GLM</p>`;
   $('sback').onclick = () => { hit = null; panel(); draw() }; draw();
 }

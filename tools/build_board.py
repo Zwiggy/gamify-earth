@@ -10,6 +10,22 @@ def clue(cc):
     return {**r, **C['countries'].get(cc, {})}
 
 
+# Brightness 0 to 89 of each square as one letter; a space is an empty square. Neither \" nor \\ is used, so JSON stays short.
+LETTERS = [chr(c) for c in range(35, 127) if c != 92][:90]
+
+
+def pack(cells):
+    """Rows of the map from west to east: [south edge, west edge, letters, ...], edges in tenths of a degree."""
+    g, last = [], None
+    for y, x, v in sorted(cells):
+        if last and last[0] == y and x - last[1] <= 8:
+            g[-1] += ' ' * (x - last[1] - 1) + LETTERS[v]
+        else:
+            g += [y, x, LETTERS[v]]
+        last = y, x
+    return g
+
+
 out, started = {}, set(country_folders())
 for cc, b in BORDERS.items():
     k, n = clue(cc), level(cc)
@@ -27,7 +43,7 @@ for cc, b in BORDERS.items():
         R = [(int(round(float(r['lon_west']) / CELL)), int(round(float(r['lat_south']) / CELL)), int(r['strokes'])) for r in csv.DictReader(open(folder(cc) + '/grid.csv'))]
         den = [math.log(v / math.cos(math.radians(y * CELL + .05))) for x, y, v in R]
         o = sorted(den); lo, hi = o[len(o) // 50], o[int(len(o) * .995)]
-        e['g'] = [v for (x, y, _), t in zip(R, den) for v in (x, y, round(99 * min(1, max(0, (t - lo) / ((hi - lo) or 1)))))]
+        e['g'] = pack([(y, x, round(89 * min(1, max(0, (t - lo) / ((hi - lo) or 1))))) for (x, y, _), t in zip(R, den)])
         e['t'] = sum(v for *_, v in R)
     if os.path.exists(folder(cc) + '/fine.json') and os.path.exists(f'{ROOT}/docs/fine/{cc}.png'):
         f = load(folder(cc) + '/fine.json')                                # the sharp map (tools/make_fine.py)
