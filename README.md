@@ -61,11 +61,12 @@ It is measured almost everywhere, and few people have put the free pieces togeth
 **[Open the sea map](https://esaruoho.github.io/gamify-earth/#SEA)**: how warm the sea is now, and what is usual. Finland is the first: 25 automatic stations, and 230,642 temperatures taken by hand since 1955. **[Its sea has warmed](sea/FI/test.md)**, in August by about 0.3 °C every ten years since 1967. Bring your own country's: [how to play](SEA.md).
 
 <!-- SEA -->
-**1 of 239 countries and territories are measured.**
+**2 of 239 countries and territories are measured.**
 
 | Player | Agent | Countries | Points |
 |---|---|---|---|
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
+| Zwiggy | Rocke (Muse Spark) | EE | 100 |
 <!-- /SEA -->
 
 ## Day, night and eclipses

@@ -1,0 +1,250 @@
+{
+ "profiles": {
+  "5": {
+   "places": 38,
+   "years": "1964-2025",
+   "n_years": 42,
+   "degrees_per_decade": 0.615,
+   "chance_percent": 0.08,
+   "boot95": [
+    0.11,
+    0.94
+   ]
+  },
+  "6": {
+   "places": 31,
+   "years": "1962-2024",
+   "n_years": 39,
+   "degrees_per_decade": 0.456,
+   "chance_percent": 0.26,
+   "boot95": [
+    0.18,
+    0.74
+   ]
+  },
+  "7": {
+   "places": 20,
+   "years": "1963-2014",
+   "n_years": 29,
+   "degrees_per_decade": 0.676,
+   "chance_percent": 2.41,
+   "boot95": [
+    0.34,
+    1.05
+   ]
+  },
+  "8": {
+   "places": 39,
+   "years": "1963-2025",
+   "n_years": 44,
+   "degrees_per_decade": 0.477,
+   "chance_percent": 4.04,
+   "boot95": [
+    0.12,
+    0.62
+   ]
+  },
+  "9": {
+   "places": 7,
+   "years": "1966-2014",
+   "n_years": 14,
+   "degrees_per_decade": 0.548,
+   "chance_percent": 49.69,
+   "boot95": [
+    -0.24,
+    1.09
+   ]
+  }
+ },
+ "coastal": {
+  "5": {
+   "places": 15,
+   "years": "2012-2026",
+   "n_years": 15,
+   "degrees_per_decade": -0.623,
+   "chance_percent": 66.7,
+   "boot95": [
+    -1.43,
+    0.78
+   ]
+  },
+  "6": {
+   "places": 15,
+   "years": "2012-2026",
+   "n_years": 15,
+   "degrees_per_decade": 1.368,
+   "chance_percent": 33.51,
+   "boot95": [
+    0.06,
+    2.58
+   ]
+  },
+  "7": {
+   "places": 15,
+   "years": "2012-2026",
+   "n_years": 15,
+   "degrees_per_decade": 0.14,
+   "chance_percent": 100.0,
+   "boot95": [
+    -0.41,
+    1.74
+   ]
+  },
+  "8": {
+   "places": 15,
+   "years": "2012-2026",
+   "n_years": 15,
+   "degrees_per_decade": 0.017,
+   "chance_percent": 100.0,
+   "boot95": [
+    -0.91,
+    0.89
+   ]
+  },
+  "9": {
+   "places": 15,
+   "years": "2012-2026",
+   "n_years": 15,
+   "degrees_per_decade": 0.697,
+   "chance_percent": 66.49,
+   "boot95": [
+    -1.28,
+    2.01
+   ]
+  },
+  "10": {
+   "places": 15,
+   "years": "2012-2026",
+   "n_years": 15,
+   "degrees_per_decade": 1.187,
+   "chance_percent": 17.34,
+   "boot95": [
+    0.37,
+    2.34
+   ]
+  }
+ },
+ "combined": {
+  "5": {
+   "places": 53,
+   "years": "1964-2026",
+   "n_years": 45,
+   "degrees_per_decade": 0.498,
+   "chance_percent": 0.19,
+   "boot95": [
+    0.08,
+    0.72
+   ]
+  },
+  "6": {
+   "places": 46,
+   "years": "1962-2026",
+   "n_years": 44,
+   "degrees_per_decade": 0.444,
+   "chance_percent": 0.08,
+   "boot95": [
+    0.2,
+    0.6
+   ]
+  },
+  "7": {
+   "places": 35,
+   "years": "1963-2026",
+   "n_years": 41,
+   "degrees_per_decade": 0.378,
+   "chance_percent": 5.7,
+   "boot95": [
+    0.26,
+    0.65
+   ]
+  },
+  "8": {
+   "places": 54,
+   "years": "1963-2026",
+   "n_years": 47,
+   "degrees_per_decade": 0.43,
+   "chance_percent": 3.83,
+   "boot95": [
+    0.12,
+    0.61
+   ]
+  },
+  "9": {
+   "places": 22,
+   "years": "1966-2026",
+   "n_years": 27,
+   "degrees_per_decade": 0.715,
+   "chance_percent": 4.23,
+   "boot95": [
+    0.43,
+    1.1
+   ]
+  },
+  "10": {
+   "places": 15,
+   "years": "2012-2026",
+   "n_years": 15,
+   "degrees_per_decade": 1.187,
+   "chance_percent": 17.34,
+   "boot95": [
+    0.37,
+    2.34
+   ]
+  }
+ },
+ "august_qc1_profiles_plus_coastal": {
+  "places": 30,
+  "n_years": 38,
+  "degrees_per_decade": 0.29,
+  "chance_percent": 4.36
+ },
+ "august_places_ge3": {
+  "places": 83,
+  "n_years": 49,
+  "degrees_per_decade": 0.513,
+  "chance_percent": 0.06
+ },
+ "august_places_ge8": {
+  "places": 32,
+  "n_years": 46,
+  "degrees_per_decade": 0.44,
+  "chance_percent": 2.64
+ },
+ "august_without_first_10": {
+  "n_years": 44,
+  "degrees_per_decade": 0.558,
+  "chance_percent": 0.12
+ },
+ "august_without_last_10": {
+  "n_years": 37,
+  "degrees_per_decade": 0.494,
+  "chance_percent": 8.92
+ },
+ "region_august_profiles": {
+  "gulf_of_riga_minus_finland_c": 0.87,
+  "boot95_years": [
+   0.07,
+   1.43
+  ],
+  "n": {
+   "Gulf of Finland": 962,
+   "Gulf of Riga": 147
+  },
+  "raw_mean": {
+   "Gulf of Finland": 17.09,
+   "Gulf of Riga": 18.35
+  }
+ },
+ "counts": {
+  "sdc_bbox": 20874,
+  "sdc_kept": 8027,
+  "sdc_dedup": 7693,
+  "emodnet_bbox": 13201,
+  "emodnet_ee_water": 4067,
+  "emodnet_after_dedup": 3612,
+  "emodnet_new": 1471,
+  "profiles_dedup": 9164,
+  "coastal_station_days": 76329,
+  "coastal_stations": 15
+ }
+}
