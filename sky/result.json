@@ -1,0 +1,405 @@
+{
+ "solar 2019-07-02": {
+  "times_compared": 66,
+  "times_wanted": 66,
+  "eclipse_day": 6,
+  "other_days": [
+   0,
+   344,
+   11,
+   0,
+   2,
+   0,
+   8,
+   2,
+   2
+  ],
+  "ratio_to_median": 3.0,
+  "hour_after": 16,
+  "hour_after_other_days": [
+   0,
+   1362,
+   40,
+   0,
+   16,
+   2,
+   9,
+   12,
+   6
+  ]
+ },
+ "solar 2020-12-14": {
+  "times_compared": 74,
+  "times_wanted": 74,
+  "eclipse_day": 18,
+  "other_days": [
+   33,
+   179,
+   53,
+   712,
+   370,
+   5,
+   276,
+   17,
+   165,
+   181
+  ],
+  "ratio_to_median": 0.1,
+  "hour_after": 38,
+  "hour_after_other_days": [
+   63,
+   368,
+   48,
+   1696,
+   776,
+   13,
+   504,
+   123,
+   778,
+   359
+  ]
+ },
+ "solar 2021-06-10": {
+  "times_compared": 34,
+  "times_wanted": 34,
+  "eclipse_day": 92,
+  "other_days": [
+   16,
+   127,
+   38,
+   69,
+   79,
+   11,
+   6,
+   12,
+   45,
+   18
+  ],
+  "ratio_to_median": 3.29,
+  "hour_after": 254,
+  "hour_after_other_days": [
+   35,
+   313,
+   66,
+   244,
+   124,
+   40,
+   44,
+   69,
+   64,
+   75
+  ]
+ },
+ "solar 2023-10-14": {
+  "times_compared": 81,
+  "times_wanted": 82,
+  "eclipse_day": 16101,
+  "other_days": [
+   7192,
+   11976,
+   8722,
+   11143,
+   10808,
+   10724,
+   7651,
+   8990,
+   9767,
+   8265
+  ],
+  "ratio_to_median": 1.72,
+  "hour_after": 13038,
+  "hour_after_other_days": [
+   8397,
+   12009,
+   9245,
+   11229,
+   14633,
+   11864,
+   8267,
+   9607,
+   8757,
+   8561
+  ]
+ },
+ "solar 2024-04-08": {
+  "times_compared": 72,
+  "times_wanted": 73,
+  "eclipse_day": 750,
+  "other_days": [
+   346,
+   4,
+   1,
+   80,
+   113,
+   716,
+   1343,
+   200,
+   29,
+   26
+  ],
+  "ratio_to_median": 7.77,
+  "hour_after": 747,
+  "hour_after_other_days": [
+   591,
+   1,
+   3,
+   282,
+   127,
+   604,
+   1227,
+   403,
+   48,
+   34
+  ]
+ },
+ "solar 2024-10-02": {
+  "times_compared": 78,
+  "times_wanted": 78,
+  "eclipse_day": 0,
+  "other_days": [
+   0,
+   6,
+   24,
+   0,
+   0,
+   0,
+   0,
+   1,
+   5
+  ],
+  "ratio_to_median": 0.0,
+  "hour_after": 0,
+  "hour_after_other_days": [
+   0,
+   114,
+   92,
+   8,
+   0,
+   0,
+   4,
+   1,
+   10
+  ]
+ },
+ "solar 2026-08-12": {
+  "times_compared": 38,
+  "times_wanted": 38,
+  "eclipse_day": 0,
+  "other_days": [
+   44,
+   8,
+   12,
+   0,
+   22,
+   12,
+   0,
+   8,
+   0,
+   0
+  ],
+  "ratio_to_median": 0.0,
+  "hour_after": 7,
+  "hour_after_other_days": [
+   101,
+   10,
+   7,
+   1,
+   40,
+   23,
+   2,
+   47,
+   0,
+   0
+  ]
+ },
+ "solar together": {
+  "eclipses": 6,
+  "mean_rank": 0.644,
+  "chance_percent": 26.42
+ },
+ "hour after together": {
+  "eclipses": 7,
+  "mean_rank": 0.591,
+  "chance_percent": 45.32
+ },
+ "lunar 2019-01-21": {
+  "times_compared": 17,
+  "times_wanted": 17,
+  "eclipse_day": 926,
+  "other_days": [
+   1653,
+   2060,
+   2886,
+   1409,
+   709,
+   501,
+   1970,
+   3769,
+   5832,
+   2700
+  ],
+  "ratio_to_median": 0.46
+ },
+ "lunar 2021-05-26": {
+  "times_compared": 16,
+  "times_wanted": 16,
+  "eclipse_day": 701,
+  "other_days": [
+   1110,
+   673,
+   876,
+   503,
+   933,
+   664,
+   920,
+   884,
+   714,
+   557
+  ],
+  "ratio_to_median": 0.88
+ },
+ "lunar 2022-05-16": {
+  "times_compared": 18,
+  "times_wanted": 18,
+  "eclipse_day": 3810,
+  "other_days": [
+   4812,
+   3205,
+   4041,
+   3858,
+   2324,
+   2887,
+   4153,
+   3876,
+   3044,
+   2817
+  ],
+  "ratio_to_median": 1.08
+ },
+ "lunar 2022-11-08": {
+  "times_compared": 19,
+  "times_wanted": 19,
+  "eclipse_day": 963,
+  "other_days": [
+   536,
+   1335,
+   665,
+   375,
+   488,
+   650,
+   819,
+   685,
+   513,
+   348
+  ],
+  "ratio_to_median": 1.62
+ },
+ "lunar 2025-03-14": {
+  "times_compared": 19,
+  "times_wanted": 19,
+  "eclipse_day": 2247,
+  "other_days": [
+   1483,
+   921,
+   1485,
+   1391,
+   2100,
+   4514,
+   3768,
+   2747,
+   3539,
+   1442
+  ],
+  "ratio_to_median": 1.25
+ },
+ "lunar 2026-03-03": {
+  "times_compared": 18,
+  "times_wanted": 18,
+  "eclipse_day": 409,
+  "other_days": [
+   217,
+   274,
+   358,
+   378,
+   338,
+   478,
+   399,
+   983,
+   1489,
+   779
+  ],
+  "ratio_to_median": 1.05
+ },
+ "lunar together": {
+  "eclipses": 6,
+  "mean_rank": 0.533,
+  "chance_percent": 84.98
+ },
+ "day and night 2024": {
+  "files": 1454,
+  "flashes": 316199,
+  "by_day_percent": 55.2,
+  "land_by_day_percent": 57.2,
+  "sea_by_day_percent": 47.9,
+  "median_area_km2_day_night": [
+   227,
+   366
+  ],
+  "peak_hour_land_sea": [
+   16,
+   5
+  ],
+  "land_per_hour_and_million_km2_by_solar_hour": [
+   786.0,
+   728.0,
+   728.0,
+   680.0,
+   524.0,
+   568.0,
+   412.0,
+   259.0,
+   277.0,
+   182.0,
+   266.0,
+   456.0,
+   833.0,
+   1462.0,
+   1925.0,
+   2402.0,
+   2426.0,
+   2227.0,
+   1850.0,
+   1450.0,
+   1225.0,
+   1044.0,
+   906.0,
+   878.0
+  ],
+  "sea_per_hour_and_million_km2_by_solar_hour": [
+   202.0,
+   245.0,
+   238.0,
+   237.0,
+   225.0,
+   254.0,
+   215.0,
+   200.0,
+   182.0,
+   146.0,
+   147.0,
+   141.0,
+   158.0,
+   180.0,
+   190.0,
+   207.0,
+   210.0,
+   234.0,
+   210.0,
+   207.0,
+   192.0,
+   214.0,
+   185.0,
+   199.0
+  ]
+ }
+}

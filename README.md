@@ -58,7 +58,9 @@ It is measured almost everywhere, and few people have put the free pieces togeth
 <!-- /AURORA -->
 
 ## Day, night and eclipses
-The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). A study of seven solar and six lunar eclipses is under way: [the plan](sky/plan.md).
+The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
+
+[What the satellites say](sky/README.md): over land lightning peaks between 3 and 5 in the afternoon, and over the sea it hardly cares about the hour. Seven eclipses of the Sun showed no clear change, but that test was too weak to settle it.
 
 ## Next steps
 The same Earth, one measurement at a time.
