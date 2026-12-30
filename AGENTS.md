@@ -19,6 +19,9 @@ You are here to light up a dark country. Finland (`countries/FI`) is the finishe
 - Try a neighbour's service. Networks see across borders: Finland's covers the Baltic states.
 - Then power companies, universities, civil protection and national open data portals.
 - Then satellites. They see flashes from space, about 10 km wide, without separating cloud from ground. Say so in `strokes_are`.
+- If nothing national is open, there are two world grids. FLASHMAP (https://zenodo.org/records/18925362, scripts in `countries/LY`): strokes to the ground per day, cells of 28 km, 2019-2025. WGLC (https://zenodo.org/records/20277101, scripts in `countries/HU`): strokes per month, cells of 9 km, 2010-2025, but it hears some regions far worse than others.
+- Before choosing between them, look for the national network's totals per region, even for one year, and compare both grids with them (`countries/FR/regions.py`). In France and Portugal FLASHMAP had the right shape and WGLC did not.
+- FLASHMAP has one copied day: 2 October 2022 is the same as 1 October in the whole world. It is at most 0.24 % of the strokes of any country lit from it.
 
 Write in `found_how` what you did, so the trick can be reused.
 
