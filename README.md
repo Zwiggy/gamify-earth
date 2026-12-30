@@ -57,20 +57,22 @@ It is measured almost everywhere, and few people have put the free pieces togeth
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /AURORA -->
 
-## Next layers
-The same Earth, one measurement at a time. An idea or a good open source for any of these? Open an issue.
+## Next steps
+The same Earth, one measurement at a time.
 
-| Layer | A place to start |
-|---|---|
-| Earthquakes | US Geological Survey, live feed for the whole world |
-| Volcanoes | Smithsonian Global Volcanism Program |
-| Water temperature | Sea buoys (NOAA), national lake and river services |
-| Rain | National weather services |
-| Snow and ice | National weather services, satellites |
-| The Earth's electric field | GloCAEM stations, 1-minute values, CC BY 4.0, free account |
-| Radiation in the ground and air | Safecast, measured by volunteers |
+- [x] **Lightning:** 101 countries, and live strikes
+- [x] **Hear the thunder:** click a live strike, choose where you stand, and listen in [Boomtect](https://github.com/janne-s/Boomtect) by Janne Särkelä
+- [x] **Aurora:** live, with Finland measured
+- [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). Next: does it follow the world's lightning, month by month?
+- [ ] **2. The Earth's electric field:** the voltage between air and ground in fair weather, which thunderstorms help to keep up. Start: GloCAEM stations, CC BY 4.0, free account
+- [ ] **3. Earthquakes:** live for the whole world, from the US Geological Survey
+- [ ] **4. Volcanoes:** Smithsonian Global Volcanism Program
+- [ ] **5. Water temperature:** sea buoys, lakes and rivers
+- [ ] **6. Rain**
+- [ ] **7. Snow and ice**
+- [ ] **8. Radiation in the ground and air:** Safecast, measured by volunteers
 
-Bedrock can then be laid under all of them.
+After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
 
 ## The United States, state by state
 Click a state on the map, or link straight to one: [#US-FL](https://esaruoho.github.io/gamify-earth/#US-FL). Florida has the most lightning per area, then Louisiana and Mississippi. Houston gets 1.5 times the lightning of the land around it. High ground gets clearly more in Washington, Arizona, Utah and Idaho. Rivers, and the places where rivers meet, get no more than the land around them at this scale, about 10 km. [See the tests](countries/US/test.md).
