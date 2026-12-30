@@ -1,7 +1,14 @@
 # Switzerland: does lightning prefer the Alps, the Jura, the big lakes, or the Plateau?
 
-**Answer:** the middle heights and the southern lowland; not the highest Alps, and
-not the western lakes. The bands peak in the middle: cells of mean elevation
+**In short:** the southern lowland (Ticino) gets the most, about 2.7 times the Plateau,
+and the named high Alps get less than the rest of the country in all three networks
+compared here. The rest is not settled. High ground as a whole is level in two
+networks (0.96 and 1.02) but gets less than half as much as the lower land in the third,
+the German one (0.46), which counts by far the most strokes. The lakes are quiet in this
+network and busy in the German one, and the Plateau's low figure turns round there too.
+
+**Answer, in full:** in this network, the middle heights and the southern lowland; not
+the highest Alps, and not the western lakes. The bands peak in the middle: cells of mean elevation
 1,000-1,500 m get 1.28 times the under-700 m land, then 700-1,000 m 1.17,
 1,500-2,000 m 1.21 and at least 2,000 m 0.99, so the pooled high ground (at least
 1,500 m, 179 cells) is level with the lower land pooled, 0.96 (range 0.86-1.07),
