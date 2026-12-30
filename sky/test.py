@@ -17,9 +17,12 @@ def eclipse(kind, d):
     """Flashes of the 11 days, in the places and at the clock times of the eclipse; second row: the hour after."""
     files = {k: load(f'{kind}-{d}-{k:+d}') for k in days}; c = np.zeros((2, 11)); got = []; common = None
     step = 240 if kind == 'solar' else 720; first = files[0][1][0]; slot = lambda s, k: np.round((s - k * 86400 - first) / step).astype(int)   # which of the planned moments; files start a few seconds apart from day to day
-    for k in days:                                                               # only times that every day has
+    full = max(len(v[1]) for v in files.values()); use = [k for k in days if k == 0 or len(files[k][1]) >= .9 * full]   # a day with a gap is left out
+    for k in use:                                                                # only times that every day has
         q = set(slot(files[k][1], k).tolist()); common = q if common is None else common & q; got.append(len(files[k][1]))
+    c[:, [i for i, k in enumerate(days) if k not in use]] = np.nan
     for i, k in enumerate(days):
+        if k not in use: continue
         f, st, w = files[k]; f = f[np.isin(slot(f[:, 0], k), list(common))]; t = f[:, 0] - k * 86400
         for u in np.unique(t):
             q = f[t == u]; la, lo = q[:, 2], q[:, 3]
@@ -32,19 +35,19 @@ def eclipse(kind, d):
 
 def together(rows):
     """Mean rank of the eclipse day (0 to 1), and how often chance is at least as far from the middle: each day is as likely as any other."""
-    rows = [r for r in rows if r.sum() - r[5] >= 100]; n = len(rows)
+    rows = [np.r_[r[5], np.delete(r, 5)] for r in rows]; rows = [r[~np.isnan(r)] for r in rows]; rows = [r for r in rows if r[1:].sum() >= 100]; n = len(rows)
     if not n: return None
-    rk = np.array([[((r < v).sum() + ((r == v).sum() - 1) / 2) / 10 for v in r] for r in rows]); me = rk[:, 5].mean()
-    sim = rk[np.arange(n), g.integers(0, 11, (200000, n))].mean(1)
+    rk = [np.array([((r < v).sum() + ((r == v).sum() - 1) / 2) / (len(r) - 1) for v in r]) for r in rows]; me = np.mean([v[0] for v in rk])
+    sim = np.mean([v[g.integers(0, len(v), 200000)] for v in rk], axis=0)
     return {'eclipses': n, 'mean_rank': round(float(me), 3), 'chance_percent': round(100 * float((abs(sim - .5) >= abs(me - .5) - 1e-9).mean()), 2)}
 
 
 for kind, L in (('solar', SOLAR), ('lunar', LUNAR)):
     rows = []
     for d in L:
-        c, n, least, want = eclipse(kind, d); rows.append(c); o = np.delete(c[0], 5)
+        c, n, least, want = eclipse(kind, d); rows.append(c); o = np.delete(c[0], 5); o = o[~np.isnan(o)]
         r = R[f'{kind} {d}'] = {'times_compared': n, 'times_wanted': want, 'eclipse_day': int(c[0, 5]), 'other_days': o.astype(int).tolist(), 'ratio_to_median': round(float(c[0, 5] / max(np.median(o), 1)), 2)}
-        if kind == 'solar': r['hour_after'] = int(c[1, 5]); r['hour_after_other_days'] = np.delete(c[1], 5).astype(int).tolist()
+        if kind == 'solar': r['hour_after'] = int(c[1, 5]); r['hour_after_other_days'] = [int(v) for v in np.delete(c[1], 5) if v == v]
         print(kind, d, r, flush=True)
     R[f'{kind} together'] = together([c[0] for c in rows]); print('TOGETHER', kind, R[f'{kind} together'])
     if kind == 'solar': R['hour after together'] = together([c[1] for c in rows]); print('TOGETHER hour after', R['hour after together'])

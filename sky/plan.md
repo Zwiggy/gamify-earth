@@ -14,5 +14,6 @@
 **3. Lunar eclipses.** 21 January 2019, 26 May 2021, 16 May 2022, 8 November 2022, 14 March 2025, 3 March 2026. One file every 12 minutes while the Earth's full shadow touches the Moon; flashes where the Moon is up. Same comparison. Moonlight has no known way to change lightning, so this is also a check of the method: it should show nothing.
 
 **Changed the same evening, before any result:** half as many files as first planned (every sixth day instead of third, every 4 minutes instead of 2, every 12 instead of 6), to keep the download near 3 GB.
+- A comparison day that lacks more than a tenth of its files is left out, instead of dropping those times from every day. Added when the satellite turned out to have a gap on 28 June 2019. No eclipse-day count had been looked at.
 
 **Weak point:** one day's weather differs hugely from the next. Seven eclipses can only show a very large effect.
