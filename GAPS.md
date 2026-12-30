@@ -1,6 +1,6 @@
 # Dark countries
 
-Built by `tools/build_board.py`; do not edit by hand. 78 of 239 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
+Built by `tools/build_board.py`; do not edit by hand. 79 of 239 countries and territories are lit. Pick any row and follow [AGENTS.md](AGENTS.md). Clues are hints, not confirmed sources; improve them in `data/clues.json`.
 
 | Code | Country | Level now | Difficulty | Clue |
 |---|---|---|---|---|
@@ -164,4 +164,3 @@ Built by `tools/build_board.py`; do not edit by hand. 78 of 239 countries and te
 | VN | Vietnam | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Fallback: the WGLC world grid, CC BY-SA 4.0, https://zenodo.org/doi/10.5281/zenodo.4774528 . Besides 0.5 degrees it has a monthly file at 5 arc-minutes (9 km), 2010-2025; countries/VE has scripts for it: change the box and the country code. Read countries/VE/quality.md first: the scale is too low and the season is flattened. |
 | WF | Wallis and Futuna | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Fallback: the WGLC world grid, CC BY-SA 4.0, https://zenodo.org/doi/10.5281/zenodo.4774528 . Besides 0.5 degrees it has a monthly file at 5 arc-minutes (9 km), 2010-2025; countries/VE has scripts for it: change the box and the country code. Read countries/VE/quality.md first: the scale is too low and the season is flattened. |
 | YE | Yemen | 0 Dark | Hard | No national source found yet. Look for the weather service, the power company or a university network. Fallback: the WGLC world grid, CC BY-SA 4.0, https://zenodo.org/doi/10.5281/zenodo.4774528 . Besides 0.5 degrees it has a monthly file at 5 arc-minutes (9 km), 2010-2025; countries/VE has scripts for it: change the box and the country code. Read countries/VE/quality.md first: the scale is too low and the season is flattened. |
-| US | United States of America | 0 Dark | Final level | Easy, which is why it waits: NOAA publishes daily ground lightning counts on a 0.1 degree grid from 1986. https://www.ncei.noaa.gov/pub/data/swdi/database-csv/v2/ |

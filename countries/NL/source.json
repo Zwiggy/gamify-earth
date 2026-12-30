@@ -7,9 +7,10 @@
  "terms_url": "https://www.dmi.dk/friedata/dokumentation/terms-of-use",
  "attribution": "Danish Meteorological Institute (DMI), CC BY 4.0, processed",
  "access": "Open; no account or API key",
- "data_from": "DMI archive from 2002; Netherlands coverage verified for the sampled period only",
- "strokes_are": "One triangulated DMI observation (not expanded by stroke multiplicity), type 0/1 ground and 2 cloud; signed peak current in kA if supplied, uncertainty not supplied per event. Ground only in grid. The regional network is centred on Denmark, not a comprehensive Dutch network. European Netherlands only; Caribbean Netherlands outside coverage.",
- "years_in_grid": 2,
- "grid_period": "May–September 2024 and 2025 (European Netherlands; regional coverage)",
- "found_how": "KNMI's Netherlands and western Europe datasets are Vaisala-owned and explicitly closed (https://dataplatform.knmi.nl/dataset/lightning-detection-nl23-1-0); no attempt to gain access. The neighbouring DMI public observation API accepts a geographic bounding box, date range and pagination. Authentication removed in December 2025 (https://www.dmi.dk/friedata/dokumentation/authentication). DMI's observation product is triangulated and distributed under CC BY 4.0; raw third-party sensor readings are not distributed. See https://www.dmi.dk/friedata/dokumentation/lightning-data and quality.md."
+ "data_from": "DMI archive from 2002; it sees the Netherlands evenly only in 2022, 2024 and 2025 (quality.md)",
+ "strokes_are": "Flashes, one triangulated DMI observation each (not expanded by stroke multiplicity), type 0/1 ground and 2 cloud; signed peak current in kA if supplied, uncertainty not supplied per event. Ground only in grid. The regional network is centred on Denmark, not a comprehensive Dutch network. European Netherlands only; Caribbean Netherlands outside coverage.",
+ "years_in_grid": 3,
+ "grid_period": "All months, 2022, 2024 and 2025 (European Netherlands; the years when the Danish network sees it evenly)",
+ "found_how": "KNMI's Netherlands and western Europe datasets are Vaisala-owned and explicitly closed (https://dataplatform.knmi.nl/dataset/lightning-detection-nl23-1-0); no attempt to gain access. The neighbouring DMI public observation API accepts a geographic bounding box, date range and pagination. Authentication removed in December 2025 (https://www.dmi.dk/friedata/dokumentation/authentication). DMI's observation product is triangulated and distributed under CC BY 4.0; raw third-party sensor readings are not distributed. See https://www.dmi.dk/friedata/dokumentation/lightning-data and quality.md.",
+ "count_label": "flashes to the ground"
 }

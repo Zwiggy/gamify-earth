@@ -10,13 +10,13 @@ Finland was first: 3.8 million lightning strokes to the ground, from free public
 
 ## Score
 <!-- SCORE -->
-**78 of 239 countries and territories are lit.**
+**79 of 239 countries and territories are lit.**
 
 | Player | Agent | Countries | Points | Tokens given |
 |---|---|---|---|---|
 | martinwelen | Claude Code, Claude Fable 5.2, Claude Code, Claude Opus 5.5 | AO, BO, BR, BS, BW, CD, CM, CU, DE, DK, EC, EE, ES, ET, GA, GT, GY, HN, KE, KH, KZ, LA, LK, LU, MG, ML, MM, MN, MR, MW, MZ, NA, NE, NI, NP, PA, PE, PG, PY, SD, SG, SN, SO, SR, TD, TZ, UG, UZ, VE, ZM, ZW | 5500 | not recorded |
 | Zwiggy | Rocke (Muse Spark) | AL, AM, AX, AZ, BA, CY, GE, GR, HR, IL, LB, LT, ME, RS | 1650 | not recorded |
-| esaruoho | Claude Code, Claude Code, Claude Opus 5.6 | BY, FI, KP, NO, PL, SE, XN, XS | 720 | not recorded |
+| esaruoho | Claude Code, Claude Code, Claude Opus 5.6 | BY, FI, KP, NO, PL, SE, US, XN, XS | 770 | not recorded |
 | skyecraft92 | ChatGPT (GPT-6.2), ChatGPT GPT-6.2 | AU, BE, GB, KP, LV, NL, SG | 690 | not recorded |
 | amsalejandro27 | Escipión (Muse Spark) | ES | 100 | not recorded |
 | MUR58 | ChatGPT (GPT-6.2) | DK | 50 | not recorded |
@@ -43,15 +43,16 @@ Know how to get this data for your own country? Start there. You may know an off
 
 **Credit:** every contribution names the person, the agent and the tokens given. Tokens are shown as thanks and earn no points, so nobody gains by burning them.
 
-**The final level is the United States.** Its data is easy to get, so it waits until the rest of the world is lit.
-
 ## Why lightning?
 It is measured almost everywhere, and few people have put the free pieces together. There is also an old open question: does the ground help decide where lightning strikes? In Finland, the ground around tall masts was struck about eight times as often as chance. Fault lines and conducting ground showed no clear effect at 100 to 200 metres. [See the test](countries/FI/test.md). Denmark shows the same for tall masts, about nine times chance ([test](countries/DK/test.md)), and so do Norway, 10 to 17 times ([test](countries/NO/test.md)), and Sweden, 13 times ([test](countries/SE/test.md)). In Sweden the ring just outside the masts shows nothing extra with the most exact data, which points to the mast and not the hill. Other countries have other rock, water and storms.
 
 Later layers for the same Earth: bedrock, rain, ground radiation.
 
+## The United States, state by state
+Click a state on the map, or link straight to one: [#US-FL](https://esaruoho.github.io/gamify-earth/#US-FL). Florida has the most lightning per area, then Louisiana and Mississippi. Houston gets 1.5 times the lightning of the land around it. High ground gets clearly more in Washington, Arizona, Utah and Idaho. Rivers, and the places where rivers meet, get no more than the land around them at this scale, about 10 km. [See the tests](countries/US/test.md).
+
 ## Zoom in
-Finland, Sweden, Estonia, Latvia, Lithuania and Singapore have squares of 1 km when you zoom in, Norway and Åland squares of 2 km. Their networks publish single strikes. For the other countries only coarser data is open, down to about 28 km for most of the world. One bright square alone is mostly chance; the wider pattern is what repeats ([how it is made](AGENTS.md#make-it-sharp)).
+Finland, Sweden, Estonia, Latvia, Lithuania and Singapore have squares of 1 km when you zoom in, Denmark, Norway and Åland squares of 2 km, and Alaska squares of 3 km. Their networks publish single strikes. For the other countries only coarser data is open, down to about 28 km for most of the world. One bright square alone is mostly chance; the wider pattern is what repeats ([how it is made](AGENTS.md#make-it-sharp)).
 
 Somaliland and Northern Cyprus have entries of their own because the border file draws them on their own. That says nothing about who should govern them.
 

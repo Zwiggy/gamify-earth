@@ -74,3 +74,48 @@ The control: the same circles round every land cell of the country and every cor
 - **The coast could not be tested.** The coast strip fits nowhere inland, and no place in the country is more than 150 km from the sea.
 
 FLASHMAP: CC BY 4.0, https://zenodo.org/records/18925362 . WGLC: Kaplan and Lau, CC BY-SA 4.0, https://doi.org/10.5281/zenodo.20277101 .
+
+## Added 2026-12-30: the masts again, with 14 structures and 20 years
+All 14 places with something of 150 m or more in OpenStreetMap, against flashes placed by three or more sensors. Each day's flashes are moved together 3 to 8 km, 1,000 times. The test is local, so it does not matter that the network sees some regions better. `test_tall.py` does it.
+
+**2022-2026, when positions near Denmark are good (94,297 flashes in the region):**
+
+| Structures | Within | Flashes | By chance | Times chance | Range | Shifted counts as high |
+|---|---|---|---|---|---|---|
+| all 14 | 0.3 km | 3 | 3.5 | 0.86 | 0.00-2.01 | 673 of 1000 |
+| all 14 | 0.5 km | 16 | 9.6 | 1.66 | 0.83-2.80 | 35 of 1000 |
+| all 14 | 1 km | 38 | 39.1 | 0.97 | 0.59-1.43 | 578 of 1000 |
+| all 14 | 2 km | 158 | 156.1 | 1.01 | 0.67-1.41 | 444 of 1000 |
+| all 14 | 3 km | 335 | 351.2 | 0.95 | 0.61-1.34 | 752 of 1000 |
+| 300 m and more | 0.3 km | 0 | 0.5 | 0.00 | 0.00-0.00 | 1000 of 1000 |
+| 300 m and more | 0.5 km | 5 | 1.5 | 3.43 | 0.69-6.85 | 23 of 1000 |
+| 300 m and more | 1 km | 8 | 6.0 | 1.32 | 0.50-2.32 | 269 of 1000 |
+| 300 m and more | 2 km | 28 | 23.8 | 1.18 | 0.63-1.85 | 258 of 1000 |
+| 300 m and more | 3 km | 50 | 53.7 | 0.93 | 0.47-1.49 | 673 of 1000 |
+| 150 to 213 m | 0.3 km | 3 | 3.0 | 1.01 | 0.00-2.37 | 569 of 1000 |
+| 150 to 213 m | 0.5 km | 11 | 8.2 | 1.34 | 0.49-2.32 | 201 of 1000 |
+| 150 to 213 m | 1 km | 30 | 33.1 | 0.91 | 0.51-1.33 | 733 of 1000 |
+| 150 to 213 m | 2 km | 130 | 132.4 | 0.98 | 0.63-1.41 | 565 of 1000 |
+| 150 to 213 m | 3 km | 285 | 297.5 | 0.96 | 0.60-1.42 | 720 of 1000 |
+
+**2007-2026 (295,614 flashes):**
+
+| Structures | Within | Flashes | By chance | Times chance | Range | Shifted counts as high |
+|---|---|---|---|---|---|---|
+| all 14 | 0.3 km | 5 | 11.1 | 0.45 | 0.09-0.90 | 986 of 1000 |
+| all 14 | 0.5 km | 31 | 31.2 | 0.99 | 0.61-1.38 | 543 of 1000 |
+| all 14 | 1 km | 115 | 124.9 | 0.92 | 0.71-1.15 | 823 of 1000 |
+| all 14 | 2 km | 506 | 497.5 | 1.02 | 0.81-1.23 | 364 of 1000 |
+| all 14 | 3 km | 1138 | 1118.5 | 1.02 | 0.83-1.27 | 305 of 1000 |
+| 300 m and more | 0.3 km | 0 | 2.3 | 0.00 | 0.00-0.00 | 1000 of 1000 |
+| 300 m and more | 0.5 km | 7 | 6.4 | 1.10 | 0.31-2.04 | 439 of 1000 |
+| 300 m and more | 1 km | 25 | 25.6 | 0.98 | 0.59-1.45 | 571 of 1000 |
+| 300 m and more | 2 km | 107 | 100.6 | 1.06 | 0.72-1.47 | 268 of 1000 |
+| 300 m and more | 3 km | 227 | 226.4 | 1.00 | 0.72-1.31 | 474 of 1000 |
+| 150 to 213 m | 0.3 km | 5 | 8.9 | 0.56 | 0.11-1.13 | 942 of 1000 |
+| 150 to 213 m | 0.5 km | 24 | 24.9 | 0.97 | 0.56-1.41 | 596 of 1000 |
+| 150 to 213 m | 1 km | 90 | 99.3 | 0.91 | 0.67-1.17 | 845 of 1000 |
+| 150 to 213 m | 2 km | 399 | 396.9 | 1.01 | 0.81-1.22 | 476 of 1000 |
+| 150 to 213 m | 3 km | 911 | 892.2 | 1.02 | 0.83-1.24 | 295 of 1000 |
+
+**Reading: still not shown.** In 2022-2026 there are more flashes than chance within 500 m (16 against 9.6; for the two tallest masts 5 against 1.5), but not within 300 m or 1 km, and with 15 rows a few low values are expected by luck. In Finland and Denmark tall masts give 8 to 9 times chance within 300 m. That the Netherlands does not is most likely because the sensors are far away and the positions rough. **So this data cannot say what lightning prefers there.**

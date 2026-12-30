@@ -14,3 +14,10 @@ Checked 2026-12-28. The area is 54-58 N, 7-16 E; the map uses the cells inside D
 - **Season.** The map covers all months. 96 % of ground flashes fall in May to September; winter thunder comes mainly from the west coast and the sea.
 - **Not checked:** how many real ground flashes are missed. DMI says the network detects about 90 %. On the 46 busy days DMI had a record for 88 % of SMHI's ground strokes.
 - **Not possible with this data:** the exact point struck. A few hundred metres is the best to expect, and only from 2023.
+
+## Added 2026-12-30: the sharp map, 2007-2026
+- **Is Denmark seen evenly?** Yes, mostly. Against the German weather service's grid (2007-2025, south of 56 N) the west and the east differ by a tenth to a third in most years, and the maps correlate 0.6 to 0.97. Against FLASHMAP (2019-2025, the whole country) the correlation is 0.61 to 0.97. The odd year is 2020, when the north has twice the south's share.
+- **But the level jumps.** The network counts 0.05 to 0.38 of the German one's strokes, depending on the year. So the map is a mix weighted towards 2007-2015, and years cannot be compared.
+- **Squares of 2 km.** 179,675 flashes are counted. 66,108 (27 %) are left out because only two sensors placed them. DMI states no error, so this rule is ours, from the comparison with Sweden above. The script makes up for places where more are left out.
+- **One bright square is chance.** Odd and even years correlate 0.01 for single squares, and 0.52 for the wider pattern.
+Rebuild: `python3 sharp.py 7,54,16,58 dk.csv 2007 ... 2026`, then `tools/make_fine.py DK 2` with `--why`.

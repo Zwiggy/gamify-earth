@@ -1,0 +1,16 @@
+{
+ "country": "US",
+ "source": "Three open sources: the National Lightning Detection Network as reclassified by Cummins, Cecil and Murphy (lower 48 states), the Alaska Lightning Detection Network of the Bureau of Land Management (Alaska), and the world grid FLASHMAP (Hawaii)",
+ "url": "https://zenodo.org/records/25096706",
+ "licence": "Lower 48: CC BY 4.0. Hawaii: CC BY 4.0. Alaska: public domain (US government); cite the Bureau of Land Management",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Cummins, Cecil and Murphy, from Vaisala NLDN (CC BY 4.0); Bureau of Land Management, Alaska Fire Service; FLASHMAP (CC BY 4.0); processed",
+ "access": "open, no key",
+ "data_from": "lower 48: 2003; Alaska: 1986, with stated position errors from 2012; Hawaii: 2019",
+ "strokes_are": "flashes to the ground, brought to one unit of 23 years. Lower 48: already a grid, flashes per 0.1 degree cell and month, no single strikes. Alaska: single strokes, joined into flashes. Hawaii: strokes per 0.25 degree cell from a world network, turned into flashes with a fixed factor. See grid.py",
+ "count_label": "flashes to the ground",
+ "coverage_note": "Lower 48 states: 2003-2025, as counted. Alaska (2013-2026) and Hawaii (2019-2025) come from other networks and are scaled to the same 23 years, so compare them with the other states only roughly.",
+ "years_in_grid": 23,
+ "grid_period": "All months, 2003-2025 (Alaska and Hawaii: other years, scaled)",
+ "found_how": "The clue in GAPS.md, NOAA's daily counts, has missing weeks and changes of method (countries/BS/quality.md). Searching Zenodo for the network's name found the same network put on one method for 23 years by people who know it from the inside. It has no Alaska or Hawaii. The fire service in Alaska publishes every stroke of its own network. State by state no other open strike data was found: the single strikes of the national network are sold, and NOAA gives them only to US government users. One exception is Kennedy Space Center in Florida, which publishes its own strikes behind a check that you are human, so a person has to fetch them."
+}

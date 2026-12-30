@@ -14,8 +14,6 @@ out, started = {}, set(country_folders())
 for cc, b in BORDERS.items():
     k, n = clue(cc), level(cc)
     e = dict(n=b['name'], c=b['continent'], l=n, d=k['difficulty'], k=k['clue'], r=b['rings'])
-    if k.get('last'):
-        e['last'] = 1
     if cc in started and n == 0:
         e['tried'] = 1
     if n:
@@ -34,7 +32,9 @@ for cc, b in BORDERS.items():
     if os.path.exists(folder(cc) + '/fine.json') and os.path.exists(f'{ROOT}/docs/fine/{cc}.png'):
         f = load(folder(cc) + '/fine.json')                                # the sharp map (tools/make_fine.py)
         v = hashlib.md5(open(f'{ROOT}/docs/fine/{cc}.png', 'rb').read()).hexdigest()[:8]
-        e['f'] = dict(b=f['box'], km=f['square_km'], p=f['period'], out=f['strikes_left_out'], n=f['strikes_counted'], v=v, c=[v for xy in f['cells_left_coarse'] for v in xy])
+        e['f'] = dict(b=f['box'], km=f['square_km'], p=f['period'], out=f['strikes_left_out'], n=f['strikes_counted'], v=v, **({'w': f['where']} if f.get('where') else {}), c=[v for xy in f['cells_left_coarse'] for v in xy])
+    if n >= 3 and os.path.exists(folder(cc) + '/states.json'):
+        e['st'] = load(folder(cc) + '/states.json')                        # figures and outlines of its states (countries/US/grid.py)
     out[cc] = e
 
 people = {}
@@ -54,7 +54,7 @@ json_ = lambda v: json.dumps(v, ensure_ascii=False, separators=(',', ':')).repla
 open(ROOT + '/docs/board.js', 'w', encoding='utf-8').write(f'const REPO={json_(REPO)},LEVELS={json_(LEVELS)},EARTH={json_(out)},PEOPLE={json_(P)};\n')
 
 lit = [cc for cc in out if out[cc]['l'] >= 3]
-gaps = sorted((cc for cc in out if out[cc]['l'] < 3), key=lambda cc: (bool(out[cc].get('last')), out[cc]['d'], out[cc]['n']))
+gaps = sorted((cc for cc in out if out[cc]['l'] < 3), key=lambda cc: (out[cc]['d'], out[cc]['n']))
 D = {1: 'Easy', 2: 'Medium', 3: 'Hard'}
 with open(ROOT + '/GAPS.md', 'w', encoding='utf-8') as o:
     o.write(f'# Dark countries\n\nBuilt by `tools/build_board.py`; do not edit by hand. {len(lit)} of {len(out)} countries and territories are lit. '
@@ -62,7 +62,7 @@ with open(ROOT + '/GAPS.md', 'w', encoding='utf-8') as o:
             '| Code | Country | Level now | Difficulty | Clue |\n|---|---|---|---|---|\n')
     for cc in gaps:
         e = out[cc]
-        o.write(f"| {cc} | {e['n']} | {e['l']} {LEVELS[e['l']]} | {'Final level' if e.get('last') else D[e['d']]} | {e['k']} |\n")
+        o.write(f"| {cc} | {e['n']} | {e['l']} {LEVELS[e['l']]} | {D[e['d']]} | {e['k']} |\n")
 tok = lambda p: ' + '.join(x for x in (f"{p['tokens']:,}" if p['tokens'] else '', 'not recorded' if p['unrecorded'] else '') if x) or '0'
 score = f'**{len(lit)} of {len(out)} countries and territories are lit.**\n\n| Player | Agent | Countries | Points | Tokens given |\n|---|---|---|---|---|\n' + ''.join(
     f"| {p['human']} | {', '.join(p['agents'])} | {', '.join(p['countries'])} | {p['points']} | {tok(p)} |\n" for p in P)

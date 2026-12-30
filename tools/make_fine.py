@@ -1,7 +1,8 @@
 """Make the sharp map of a country that has single strikes: docs/fine/CC.png and countries/CC/fine.json. Needs numpy, matplotlib.
 usage: python3 tools/make_fine.py CC KM "Period, as people read it" YEARS MONTHS strokes.csv [more.csv ...]
 The files are .csv or .csv.gz with the columns in AGENTS.md. MONTHS is 1-12 for all, or 5-9 for May to September: use the same as grid.csv.
-KM is the size of the squares, 1 or 2. Only strikes marked ground whose stated position error is at most KM are counted: a worse one
+--box W,S,E,N keeps to a part of the country, and --where Alaska names that part on the site. --why "text" is for error_km values that are our own estimate: it says where they come from.
+KM is the size of the squares, 1 to 3. Only strikes marked ground whose stated position error is at most KM are counted: a worse one
 would light the wrong square. fine.json says how many were left out. How many are left out changes from place to place (in southern
 Lithuania there is a round patch 30 km wide where hardly any position is good to 1 km), and on the raw count such places look dark
 although lightning is as common there. So each square is divided by the share kept within about 10 km of it. Where under a third is kept,
@@ -55,12 +56,14 @@ def blur(a, s):
     return a
 
 
-def main(cc, km, period, years, months, files):
+def main(cc, km, period, years, months, files, box=None, why=None, where=None):
     a = strikes(files, *map(int, months.split('-')))
+    if box:
+        a = a[(a[:, 1] >= box[0]) & (a[:, 1] < box[2]) & (a[:, 0] >= box[1]) & (a[:, 0] < box[3])]
     a = a[inside(cc, a[:, 0], a[:, 1])]
     stated = np.isfinite(a[:, 2]).any()
     use = a[a[:, 2] <= km] if stated else a
-    R = np.vstack([np.array(r) for r in BORDERS[cc]['rings']])
+    R = np.array([box[:2], box[2:]]) if box else np.vstack([np.array(r) for r in BORDERS[cc]['rings']])
     # squares line up with whole tenths of a degree north-south, so the site can lay them over the 0.1 degree map
     n = max(1, round(.1 * 111.19 / km))                                    # rows in 0.1 degree
     y0, y1 = math.floor(R[:, 1].min() * 10) / 10, math.ceil(R[:, 1].max() * 10) / 10
@@ -97,9 +100,9 @@ def main(cc, km, period, years, months, files):
     os.makedirs(ROOT + '/docs/fine', exist_ok=True)
     matplotlib.image.imsave(f'{ROOT}/docs/fine/{cc}.png', img[::-1])       # north on top
     e = a[:, 2][np.isfinite(a[:, 2])]
-    d = dict(country=cc, square_km=km, period=period, years=years, strikes_counted=len(use), strikes_left_out=len(a) - len(use),
-             left_out_because=f'stated position error over {km:g} km' if stated else 'nothing left out: the network states no position error',
-             middle_error_km=round(float(np.median(e)), 2) if stated else None,
+    d = dict(country=cc, **({'where': where} if where else {}), square_km=km, period=period, years=years, strikes_counted=len(use), strikes_left_out=len(a) - len(use),
+             left_out_because=why if why else f'stated position error over {km:g} km' if stated else 'nothing left out: the network states no position error',
+             middle_error_km=round(float(np.median(e)), 2) if stated and not why else None,
              strikes_per_square=round(float(len(use) / land.sum()), 1), empty_squares_percent=round(100 * float((H[land] == 0).mean()), 1),
              cells_left_coarse=coarse,
              box=[round(x0, 1), round(y0, 1), round(x1, 1), round(y1, 1)], pixels=[nx, ny])
@@ -111,4 +114,10 @@ def main(cc, km, period, years, months, files):
 if __name__ == '__main__':
     if len(sys.argv) < 7:
         sys.exit(__doc__)
-    main(sys.argv[1], float(sys.argv[2]), sys.argv[3], float(sys.argv[4]), sys.argv[5], sys.argv[6:])
+    v, opt = sys.argv, {}
+    for k in ('box', 'why', 'where'):
+        if '--' + k in v:
+            i = v.index('--' + k); opt[k] = v[i + 1]; del v[i:i + 2]
+    if 'box' in opt:
+        opt['box'] = [float(q) for q in opt['box'].split(',')]
+    main(sys.argv[1], float(sys.argv[2]), sys.argv[3], float(sys.argv[4]), sys.argv[5], sys.argv[6:], **opt)

@@ -44,3 +44,24 @@ Source access and checks performed 2026-12-28. Data: Danish Meteorological Insti
 - **Two seasons are few.** Over seven years the two world networks agree with each other (correlation 0.87 over the cells), but single years look quite different from the whole (0.17 to 0.67). A bright cell on this map may be one storm. More seasons from the same service would help.
 
 Figures from `tools/world_check.py` with the files in `world/`.
+
+## Added 2026-12-30: which years can be trusted, and three of them now
+The Danish service has records back to 2002, so all of them were fetched and compared, year by year, with two networks that see the Netherlands evenly: the German weather service's grid (2007-2025, east of 5 E) and FLASHMAP (2019-2025).
+
+| Year | Danish flashes per FLASHMAP stroke | South | North | Correlation of the two maps |
+|---|---|---|---|---|
+| 2019 | 0.05 | 0.04 | 0.07 | 0.29 |
+| 2020 | 0.40 | 0.32 | 0.49 | 0.58 |
+| 2021 | 0.43 | 0.31 | 0.52 | 0.45 |
+| **2022** | 0.56 | 0.49 | 0.67 | 0.73 |
+| 2023 | 0.86 | 0.62 | 1.08 | 0.54 |
+| **2024** | 0.19 | 0.18 | 0.20 | 0.84 |
+| **2025** | 0.17 | 0.14 | 0.22 | 0.72 |
+
+- **Adding every year would draw the sensors, not the lightning.** Before 2020 the network saw the north two to five times better than the south in most years. All of 2007-2026 added up has no likeness to FLASHMAP (correlation -0.08).
+- **So the map now uses 2022, 2024 and 2025, all months:** 13,307 flashes instead of 6,394. It fits FLASHMAP as well as the old map did (0.63 against 0.64 on quarter-degree cells) and fits the years outside it better: 0.41 against 0.22 with WWLLN in 2010-2018. (The 0.94 above is for half-degree squares and the same ten months.)
+- **2026 is left out:** no even network covers it yet, and against the long-term pattern the south again looks weak (0.56 of its share).
+- **No sharp map.** Three years are too few, and how exact the positions are over the Netherlands is not known.
+- **What would fix it:** the Dutch weather service's own network. Its data belongs to a company and is closed.
+
+Rebuild: `python3 ../DK/sharp.py 3,50.6,7.5,53.9 nl.csv 2022 2024 2025`, then `python3 tools/make_grid.py NL nl.csv`. The sections above describe the first map, May to September 2024 and 2025, by skyecraft92; its sample and scripts are kept.

@@ -12,7 +12,7 @@ button.go{background:#e8a04c;border-color:#e8a04c;color:#0d1117;font-weight:600}
 #card{position:absolute;right:18px;top:18px;width:350px;max-height:calc(100% - 36px);overflow:auto;background:#121922f2;border:1px solid #3a4552;border-radius:8px;padding:16px}#card h2{margin:0;font-size:21px}#card p{margin:8px 0;overflow-wrap:anywhere}
 .lv{display:flex;gap:4px;margin:10px 0}.lv i{flex:1;height:7px;border-radius:3px;background:#2a3541}.lv i.on{background:#e8a04c}
 main{max-width:1100px;margin:auto;padding:26px 24px 60px}h2{font-size:20px}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:8px 10px;border-bottom:1px solid #26303b;vertical-align:top}th{color:#9aa7b4;font-weight:500}
-#gaps tr[data-c]{cursor:pointer}#gaps tr[data-c]:hover{background:#18202a}#q{font:inherit;width:100%;max-width:360px;background:#121922;color:inherit;border:1px solid #3a4552;border-radius:6px;padding:9px 12px;margin:0 0 10px}
+#gaps tr[data-c],#states tr[data-s]{cursor:pointer}#gaps tr[data-c]:hover,#states tr[data-s]:hover{background:#18202a}#states td:nth-child(3){min-width:130px}#states i{display:inline-block;height:9px;border-radius:2px;background:#e8a04c;margin-right:8px}#q{font:inherit;width:100%;max-width:360px;background:#121922;color:inherit;border:1px solid #3a4552;border-radius:6px;padding:9px 12px;margin:0 0 10px}
 small,.d{color:#9aa7b4}a{color:#7fc4ff}.wrap{overflow-x:auto}
 @media(max-width:760px){#map{height:auto;min-height:0;overflow:visible}canvas{height:58vh}#card{position:static;width:auto;max-height:none;margin:0 16px 16px}#head{left:16px;top:12px}#zoom{left:16px;top:calc(58vh - 54px);bottom:auto}}
 </style></head><body>
@@ -24,6 +24,8 @@ small,.d{color:#9aa7b4}a{color:#7fc4ff}.wrap{overflow-x:auto}
 <h2>Live lightning</h2><p>The blue and white dots are strikes from the last hours or days: white in the last hour, pale blue in the last six, blue before that. A ring marks the last 15 minutes. The orange map below them is the average of many years. The page fetches new strikes by itself.</p><div class="wrap"><table id="nets"></table></div>
 <h2>Players</h2><div class="wrap"><table id="people"></table></div>
 <p class="d">10 points per level, times the difficulty. Tokens are shown as thanks and earn no points.</p>
+<h2>The United States, state by state</h2><p>Flashes to the ground per km² a year, on average. Pick a state to see it on the map.</p><div class="wrap"><table id="states"></table></div>
+<p class="d">The lower 48 states come from one network, 2003-2025. Alaska has its own, 2013-2026. Hawaii is an estimate from a world network, 2019-2025. A place in the list says where lightning is common, not where it is dangerous.</p>
 <h2>Dark countries</h2><input id="q" placeholder="Find a country" aria-label="Find a country"><div class="wrap"><table id="gaps"></table></div>
 <p><small>Each country has its own colour scale, because networks count differently: do not compare one country's brightness with another's. <span id="att"></span> Borders: Natural Earth. The weather services have not checked or endorsed this map. This is not a safety map, and strikes can appear late or not at all: never use it to decide whether it is safe outside. For the live dots, your browser contacts the Finnish, Danish and Swedish weather services directly.</small></p>
 </main>
@@ -34,49 +36,61 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 /* Miller projection, in degrees */
 const M=a=>1.25*Math.log(Math.tan(Math.PI/4+.4*Math.max(-85,Math.min(85,a))*Math.PI/180))*180/Math.PI,Mi=y=>(Math.atan(Math.exp(y*Math.PI/180/1.25))-Math.PI/4)/.4*180/Math.PI;
 let W,H,z=1,ox=0,oy=0,sel=null,hov=null;const X=o=>o*z+ox,Y=a=>oy-M(a)*z;
-/* Sharp maps (1 or 2 km squares): the picture is fetched when you zoom in, and laid down in strips of 0.1 degree */
+/* Sharp maps (squares of 1 to 3 km): the picture is fetched when you zoom in, and laid down in strips of 0.1 degree */
 const SHARP=45;function sharp(k){const e=E[k],f=e.f;if(!f||z<SHARP)return false;const[b0,b1,b2,b3]=f.b;if(X(b2)<0||X(b0)>W||Y(b1)<0||Y(b3)>H)return false;
  if(!f.i){f.i=new Image();f.i.onload=()=>{f.ok=1;draw()};f.i.src='fine/'+k+'.png?'+f.v}if(!f.ok)return false;
  const n=Math.round((b3-b1)*10),h=f.i.height/n,l=X(b0),w=(b2-b0)*z;x.imageSmoothingEnabled=w<f.i.width;
  for(let i=0;i<n;i++){const t=Y(b3-i/10),u=Y(b3-(i+1)/10);if(u<0||t>H)continue;x.drawImage(f.i,0,i*h,f.i.width,h,l,t,w,u-t+.3)}return true}
-K.forEach(k=>{const e=E[k];e.b=e.r.map(r=>{let b=[999,999,-999,-999];r.forEach(p=>{b=[Math.min(b[0],p[0]),Math.min(b[1],p[1]),Math.max(b[2],p[0]),Math.max(b[3],p[1])]});return b});
- const i=e.r.reduce((m,r,i)=>r.length>e.r[m].length?i:m,0);e.m=e.b[i]});
+const box=e=>{e.b=e.r.map(r=>{let b=[999,999,-999,-999];r.forEach(p=>{b=[Math.min(b[0],p[0]),Math.min(b[1],p[1]),Math.max(b[2],p[0]),Math.max(b[3],p[1])]});return b});
+ const i=e.r.reduce((m,r,i)=>r.length>e.r[m].length?i:m,0);e.w=e.b[i]};K.forEach(k=>box(E[k]));
+/* States: outlines and figures inside a country's entry, address #US-FL */
+const ST=E.US&&E.US.st||{};let sub=null;Object.values(ST).forEach(box);
 function size(){const d=devicePixelRatio||1,r=cv.getBoundingClientRect();const cx=W?(W/2-ox)/z:0,cy=W?(oy-H/2)/z:0,first=!W;W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);if(first)start();else{ox=W/2-cx*z;oy=H/2+cy*z;draw()}}
 function fit(b,p){const h=M(b[3])-M(b[1]),w=b[2]-b[0],pad=W>760?360:0;z=Math.min(60,Math.min((W-pad)/w,H/h)*p);ox=(W-pad)/2-(b[0]+b[2])/2*z;oy=H/2+(M(b[1])+M(b[3]))/2*z;draw()}
 const start=()=>fit([-14,50,46,72],1),world=()=>{z=Math.max(W/360,H/300);z=Math.min(W/360,z);ox=W/2;oy=H/2+M(12)*z;draw()};
 function path(e){x.beginPath();e.r.forEach((r,i)=>{const b=e.b[i];if(X(b[2])<0||X(b[0])>W||Y(b[1])<0||Y(b[3])>H)return;r.forEach((p,j)=>j?x.lineTo(X(p[0]),Y(p[1])):x.moveTo(X(p[0]),Y(p[1])));x.closePath()})}
 function draw(){x.clearRect(0,0,W,H);
  K.forEach(k=>{const e=E[k];path(e);x.fillStyle=k===sel?'#26323f':k===hov?'#1f2934':e.l?'#2b2118':'#141b24';x.fill('evenodd');x.strokeStyle='#2f3b47';x.lineWidth=.7;x.stroke()});
- K.forEach(k=>{const g=E[k].g;if(!g)return;const sh=sharp(k),cs=sh&&(E[k].f.s=E[k].f.s||new Set(E[k].f.c.reduce((a,v,i,c)=>i%2?a:[...a,v+','+c[i+1]],[])));if(!sh||cs.size)for(let i=0;i<g.length;i+=3){if(sh&&!cs.has(g[i]+','+g[i+1]))continue;const o=g[i]/10,a=g[i+1]/10,u=X(o),v=Y(a+.1);if(u>W||v>H||u<-9-z||v<-9-z)continue;x.fillStyle=pal[g[i+2]];x.fillRect(u,v,.1*z+.6,Y(a)-v+.6)}path(E[k]);x.strokeStyle='#f3e3cc';x.lineWidth=1.2;x.stroke()});
- if(sel){path(E[sel]);x.strokeStyle='#7fd6ff';x.lineWidth=2;x.stroke()}if(window.LIVE)LIVE.draw()}
-function at(u,v){const o=(u-ox)/z,a=Mi((oy-v)/z);let best=null;for(const k of K){const e=E[k];let q=false;e.r.forEach((r,i)=>{const b=e.b[i];if(o<b[0]||o>b[2]||a<b[1]||a>b[3])return;for(let j=0,l=r.length-1;j<r.length;l=j++){const p=r[j],s=r[l];if((p[1]>a)!==(s[1]>a)&&o<(s[0]-p[0])*(a-p[1])/(s[1]-p[1])+p[0])q=!q}});if(q)best=k}return best}
+ K.forEach(k=>{const g=E[k].g;if(!g)return;const sh=sharp(k),fb=sh&&E[k].f.b,cs=sh&&(E[k].f.s=E[k].f.s||new Set(E[k].f.c.reduce((a,v,i,c)=>i%2?a:[...a,v+','+c[i+1]],[])));if(!sh||cs.size||E[k].f.w)for(let i=0;i<g.length;i+=3){const o=g[i]/10,a=g[i+1]/10;if(sh&&!cs.has(g[i]+','+g[i+1])&&o>=fb[0]&&o<fb[2]&&a>=fb[1]&&a<fb[3])continue;const u=X(o),v=Y(a+.1);if(u>W||v>H||u<-9-z||v<-9-z)continue;x.fillStyle=pal[g[i+2]];x.fillRect(u,v,.1*z+.6,Y(a)-v+.6)}if(E[k].st&&z>4){x.strokeStyle='rgba(243,227,204,.45)';x.lineWidth=.8;Object.values(E[k].st).forEach(s=>{path(s);x.stroke()})}path(E[k]);x.strokeStyle='#f3e3cc';x.lineWidth=1.2;x.stroke()});
+ if(sel){path(sub?ST[sub]:E[sel]);x.strokeStyle='#7fd6ff';x.lineWidth=2;x.stroke()}if(window.LIVE)LIVE.draw()}
+function at(u,v,T=E){const o=(u-ox)/z,a=Mi((oy-v)/z);let best=null;for(const k in T){const e=T[k];let q=false;e.r.forEach((r,i)=>{const b=e.b[i];if(o<b[0]||o>b[2]||a<b[1]||a>b[3])return;for(let j=0,l=r.length-1;j<r.length;l=j++){const p=r[j],s=r[l];if((p[1]>a)!==(s[1]>a)&&o<(s[0]-p[0])*(a-p[1])/(s[1]-p[1])+p[0])q=!q}});if(q)best=k}return best}
 const prompt_=k=>k?`Read AGENTS.md in ${REPO}. Light up ${E[k].n} (${k}): it is at level ${E[k].l}. Find its open lightning data and take it as many levels up as you can. Ask me before you create an account, accept terms, or open a pull request.`:`Read AGENTS.md in ${REPO}. Pick a dark country from GAPS.md, find its open lightning data, and take it as many levels up as you can. Ask me before you create an account, accept terms, or open a pull request.`;
 function card(k){const e=k&&E[k];let h;
  if(!e)h=`<h2>The Earth starts dark</h2><p>Each country lights up when someone brings its lightning data. Finland was first.</p><p>Pick a dark country and send your agent.</p>`;
- else{h=`<h2>${esc(e.n)}</h2><div class="lv">${[1,2,3,4,5].map(i=>`<i class="${i<=e.l?'on':''}"></i>`).join('')}</div><p>Level ${e.l} of 5: ${LEVELS[e.l]}${e.l?'':'. '+(e.last?'The final level.':DIFF[e.d]+(e.tried?', and someone has already tried.':'.'))}</p>`;
+ else{h=`<h2>${esc(e.n)}</h2><div class="lv">${[1,2,3,4,5].map(i=>`<i class="${i<=e.l?'on':''}"></i>`).join('')}</div><p>Level ${e.l} of 5: ${LEVELS[e.l]}${e.l?'':'. '+DIFF[e.d]+(e.tried?', and someone has already tried.':'.')}</p>`;
   if(e.t)h+=`<p>${e.t.toLocaleString('en')} ${esc(e.s.count_label || 'strokes to the ground')}.<br>${esc(e.s.p)}.</p>`;
-  if(e.f)h+=`<p>Zoom in for squares of ${e.f.km} km. They show ${e.f.n.toLocaleString('en')} strikes, ${esc(e.f.p)}${e.f.out?`, and leave out ${Math.round(100*e.f.out/(e.f.out+e.f.n))} % whose place is not known that well`:''}.${e.f.c.length?' Where too few are known that well, the big squares stay.':''} One bright square alone is mostly chance: look at the wider pattern.</p>`;
+  if(e.f)h+=`<p>Zoom in${e.f.w?' on '+esc(e.f.w):''} for squares of ${e.f.km} km. They show ${e.f.n.toLocaleString('en')} strikes, ${esc(e.f.p)}${e.f.out?`, and leave out ${Math.round(100*e.f.out/(e.f.out+e.f.n))} % whose place is not known that well`:''}.${e.f.c.length?' Where too few are known that well, the big squares stay.':''} One bright square alone is mostly chance: look at the wider pattern.</p>`;
+  if(e.st)h+=`<p>Click a state, or pick one from <a href="#states" id="tost">the list</a>.</p>`;
   if(window.LIVE)h+=LIVE.card(k);
   if(e.l&&e.s.cn)h+=`<p class="d">${esc(e.s.cn)}</p>`;
-  h+=e.l?`<p class="d">Data: ${esc(e.s.a)}</p>`:`<p>${link(e.k)}</p>`;
-  if(e.last)h+=`<p>It waits until the rest of the Earth is lit.</p>`}
- if(!e||(e.l<5&&!e.last))h+=`<p><button class="go" id="cp">Copy the task for your agent</button></p>`;
+  h+=e.l?`<p class="d">Data: ${esc(e.s.a)}</p>`:`<p>${link(e.k)}</p>`}
+ if(!e||e.l<5)h+=`<p><button class="go" id="cp">Copy the task for your agent</button></p>`;
  if(!e)h+=`<p><a class="b" href="${REPO}">How to play, on GitHub</a></p>`;
  if(e&&e.l)h+=`<p><a class="b" href="${REPO}/tree/main/countries/${k}">Files and method</a></p>`;
- $('card').innerHTML=h;const b=$('cp');if(b)b.onclick=async()=>{try{await navigator.clipboard.writeText(prompt_(k));b.textContent='Copied'}catch(_){const t=document.createElement('p');t.textContent=prompt_(k);b.replaceWith(t)}}}
-function pick(k,go){sel=k;card(k);try{history.replaceState(null,'',k?'#'+k:location.pathname+location.search)}catch(_){}if(k&&go){const m=E[k].m,p=Math.max(1.5,(m[2]-m[0])*.5);fit([m[0]-p,Math.max(-84,m[1]-p),m[2]+p,Math.min(84,m[3]+p)],1);scrollTo({top:0,behavior:'smooth'})}else draw()}
+ $('card').innerHTML=h;const ts=$('tost');if(ts)ts.onclick=v=>{v.preventDefault();$('states').scrollIntoView({behavior:'smooth'})};const b=$('cp');if(b)b.onclick=async()=>{try{await navigator.clipboard.writeText(prompt_(k));b.textContent='Copied'}catch(_){const t=document.createElement('p');t.textContent=prompt_(k);b.replaceWith(t)}}}
+const MON=['January','February','March','April','May','June','July','August','September','October','November','December'],nth=n=>n+(n%100>3&&n%100<21?'th':['th','st','nd','rd'][n%10]||'th'),clock=h=>(h%12||12)+(h<12?' am':' pm');
+function state(c,go){const s=ST[c];sel='US';sub=c;const m=s.m.indexOf(Math.max(...s.m)),ak=c==='AK',hi=c==='HI';
+ $('card').innerHTML=`<h2>${esc(s.n)}</h2><p>${s.k?`${nth(s.k)} of the 50 states for lightning per area. `:''}<b>${s.d<1?s.d.toFixed(2):s.d.toFixed(1)}</b> flashes to the ground per km² a year.</p>
+<p>${hi?'About '+(Math.round(s.t/100)*100).toLocaleString('en')+' flashes in 7 years, worked out from a world network that sees strokes in squares of 28 km. Trust the average, not the detail.':s.t.toLocaleString('en')+' flashes counted, '+(ak?'2013-2026':'2003-2025')+'.'}</p>
+<p>Busiest month: ${MON[m]}, ${Math.round(s.m[m])} % of the year's flashes.${s.h!==undefined?`<br>Busiest hour: ${clock(s.h)} to ${clock((s.h+1)%24)} by the sun.`:''}${s.q?`<br>Busiest area: ${esc(s.q[3])}, ${s.q[0].toFixed(s.q[0]<1?2:1)} per km² a year.`:''}<br>Most in ${s.hi}, fewest in ${s.lo}.</p>
+${ak?'<p class="d">Alaska has a network of its own, so its brightness is not exactly comparable. Zoom in for squares of 3 km.</p>':''}<p class="d">Data: ${esc(ak?'Bureau of Land Management, Alaska Fire Service':hi?'FLASHMAP (Vaisala GLD360 strokes), CC BY 4.0':'Cummins, Cecil and Murphy, from Vaisala NLDN, CC BY 4.0')}, processed</p>
+<p><button id="allus">All of the United States</button></p>`;$('allus').onclick=()=>pick('US',1);
+ try{history.replaceState(null,'','#US-'+c)}catch(_){}if(go){const m=s.w,p=Math.max(.4,(m[2]-m[0])*.12);fit([m[0]-p,m[1]-p,m[2]+p,m[3]+p],1);scrollTo({top:0,behavior:'smooth'})}else draw()}
+function pick(k,go){sub=null;sel=k;card(k);try{history.replaceState(null,'',k?'#'+k:location.pathname+location.search)}catch(_){}if(k&&go){const m=E[k].w,p=Math.max(1.5,(m[2]-m[0])*.5);fit([m[0]-p,Math.max(-84,m[1]-p),m[2]+p,Math.min(84,m[3]+p)],1);scrollTo({top:0,behavior:'smooth'})}else draw()}
 function zoom(f,u=W/2,v=H/2){const n=Math.max(W/420,Math.min(700,z*f));ox=u-(u-ox)*n/z;oy=v-(v-oy)*n/z;z=n;draw()}
 const P=new Map;let moved=0,pd=0;cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);if(!P.size)moved=0;P.set(e.pointerId,[e.offsetX,e.offsetY]);pd=0};
-cv.onpointermove=e=>{const p=P.get(e.pointerId);if(!p){const k=at(e.offsetX,e.offsetY);if(k!==hov){hov=k;cv.title=k?E[k].n:'';draw()}return}
+cv.onpointermove=e=>{const p=P.get(e.pointerId);if(!p){const k=at(e.offsetX,e.offsetY),s=k==='US'&&z>5?at(e.offsetX,e.offsetY,ST):null;cv.title=s?ST[s].n:k?E[k].n:'';if(k!==hov){hov=k;draw()}return}
  if(P.size===1){const dx=e.offsetX-p[0],dy=e.offsetY-p[1];moved+=Math.abs(dx)+Math.abs(dy);ox+=dx;oy+=dy;P.set(e.pointerId,[e.offsetX,e.offsetY]);draw()}
  else{P.set(e.pointerId,[e.offsetX,e.offsetY]);const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pd)zoom(d/pd,(a[0]+b[0])/2,(a[1]+b[1])/2);pd=d;moved=99}};
-cv.onpointerup=e=>{P.delete(e.pointerId);if(moved<6)pick(at(e.offsetX,e.offsetY))};cv.onpointercancel=e=>P.delete(e.pointerId);
+cv.onpointerup=e=>{P.delete(e.pointerId);if(moved<6){const k=at(e.offsetX,e.offsetY),s=k==='US'&&z>5&&at(e.offsetX,e.offsetY,ST);s?state(s):pick(k)}};cv.onpointercancel=e=>P.delete(e.pointerId);
 cv.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0016),e.offsetX,e.offsetY)},{passive:false});
-$('in').onclick=()=>zoom(1.6);$('out').onclick=()=>zoom(1/1.6);$('world').onclick=()=>{sel=null;card();world()};
+$('in').onclick=()=>zoom(1.6);$('out').onclick=()=>zoom(1/1.6);$('world').onclick=()=>{sel=sub=null;card();world()};
 const lit=K.filter(k=>E[k].l>=3);$('n').textContent=`${lit.length} of ${K.length} countries and territories lit`;$('att').textContent='Lightning: '+lit.map(k=>E[k].s.a).join('; ')+'.';
 $('people').innerHTML='<tr><th>Player<th>Agent<th>Countries<th>Points<th>Tokens given</tr>'+PEOPLE.map(p=>`<tr><td>${esc(p.human)}<td>${esc(p.agents.join(', '))}<td>${p.countries.map(c=>esc(E[c].n)).join(', ')}<td>${p.points}<td>${p.tokens?p.tokens.toLocaleString('en'):''}${p.tokens&&p.unrecorded?' + ':''}${p.unrecorded?'not recorded':''}</tr>`).join('');
-const G=K.filter(k=>E[k].l<3).sort((a,b)=>(E[a].last||0)-(E[b].last||0)||E[a].d-E[b].d||E[a].n.localeCompare(E[b].n));
-function list(){const q=$('q').value.toLowerCase();$('gaps').innerHTML='<tr><th>Country<th>Difficulty<th>Clue</tr>'+G.filter(k=>E[k].n.toLowerCase().includes(q)||k.toLowerCase()===q).map(k=>`<tr data-c="${k}"><td><button data-c="${k}">${esc(E[k].n)}</button><td>${E[k].last?'Final level':DIFF[E[k].d]}<td>${link(E[k].k)}</tr>`).join('')}
+const G=K.filter(k=>E[k].l<3).sort((a,b)=>E[a].d-E[b].d||E[a].n.localeCompare(E[b].n));
+function list(){const q=$('q').value.toLowerCase();$('gaps').innerHTML='<tr><th>Country<th>Difficulty<th>Clue</tr>'+G.filter(k=>E[k].n.toLowerCase().includes(q)||k.toLowerCase()===q).map(k=>`<tr data-c="${k}"><td><button data-c="${k}">${esc(E[k].n)}</button><td>${DIFF[E[k].d]}<td>${link(E[k].k)}</tr>`).join('')}
+const SK=Object.keys(ST).sort((a,b)=>ST[b].d-ST[a].d);$('states').innerHTML='<tr><th><th>State<th>Flashes per km² a year<th>Busiest month<th>Busiest area</tr>'+SK.map(c=>{const s=ST[c];return`<tr data-s="${c}"><td>${s.k||''}<td><button data-s="${c}">${esc(s.n)}</button><td><i style="width:${Math.max(1,Math.round(s.d/ST[SK[0]].d*90))}px"></i>${s.d<1?s.d.toFixed(2):s.d.toFixed(1)}<td>${MON[s.m.indexOf(Math.max(...s.m))]}<td>${s.q?esc(s.q[3]):''}</tr>`}).join('');
+$('states').onclick=e=>{const t=e.target.closest('[data-s]');if(t)state(t.dataset.s,1)};
 $('q').oninput=list;$('gaps').onclick=e=>{const t=e.target.closest('[data-c]');if(t&&!e.target.closest('a'))pick(t.dataset.c,1)};list();card();size();addEventListener('resize',size);
-const hash=()=>{const k=location.hash.slice(1).toUpperCase();if(E[k])pick(k,1);else if(k==='EARTH')world()};addEventListener('hashchange',hash);hash();
+const hash=()=>{const k=location.hash.slice(1).toUpperCase();if(E[k])pick(k,1);else if(k.startsWith('US-')&&ST[k.slice(3)])state(k.slice(3),1);else if(k==='EARTH')world()};addEventListener('hashchange',hash);hash();
 </script><script src="live.js"></script></body></html>
