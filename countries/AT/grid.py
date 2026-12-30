@@ -22,7 +22,9 @@ N = np.zeros((len(la), len(lo)))
 np.add.at(N, (np.searchsorted(la, d.latitude), np.searchsorted(lo, d.longitude)), 1)
 y0, x0 = np.floor(la[0] * 10 - 1.25) / 10, np.floor(lo[0] * 10 - 1.25) / 10
 ny, nx = int((la[-1] - y0) * 10) + 3, int((lo[-1] - x0) * 10) + 3
-g = share(la - .125, ny, y0) @ N @ share(lo - .125, nx, x0).T
+A, B = share(la - .125, ny, y0), share(lo - .125, nx, x0).T
+g, known = A @ N @ B, A @ (N > 0) @ B * 6.25                                # known: the share of a cell that lies in squares the source has
+g = np.where(known > 0, g / np.maximum(known, .01), 0)                    # at the border some squares are missing: fill up to a whole cell
 X, Y = np.meshgrid(x0 + np.arange(nx) / 10 + .05, y0 + np.arange(ny) / 10 + .05)
 m = np.zeros(X.size, bool)
 for r in BORDERS['AT']['rings']:
