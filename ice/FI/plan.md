@@ -20,3 +20,9 @@ When this was written, only counts, the meaning of the codes, the list of places
 **The trap:** a winter when a lake never froze over has no dates at all. The mildest winters are therefore missing from the freezing dates, which would hide some of a change towards mild winters. They are counted.
 
 **Checks:** without the first ten years and without the last ten; made-up years with and without a change.
+
+**Added after looking for faults, still before any trend:**
+- An ice-out date goes out if it is 25 days or more earlier or later than expected from at least 4 places within 200 km that year (18 dates, such as 5 March 1990 at Hyrynjärvi, two months before its neighbours).
+- A freezing date goes out if it is 45 days or more *earlier* than the same comparison says (5 dates). Later ones stay: in a mild winter a big lake really can wait until February.
+- One reading of ice thickness that differs by 25 cm or more, in the same direction, from the readings before and after, all within 20 days of each other, goes out.
+- A thickness of 0 at the end of March goes out: zeros were only written down from the 2000s on (34 of them). This hides a little of any thinning.

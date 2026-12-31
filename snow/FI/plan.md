@@ -20,3 +20,8 @@
 **The trap:** people measured with a stick until the 2000s, and many stations now have an automatic sensor instead. So the main test is also run up to 2005 alone, and the snow walks, still made by people, are the second opinion.
 
 **Checks:** without the first ten years and without the last ten; made-up years with and without a change.
+
+**Added after looking for faults, still before the main trend:**
+- **Some stations measured every fifth day and wrote "no snow" for the days between.** A "no snow" day between two real depths of 10 cm or more, at most 6 days apart, goes out.
+- Where a station gives a day twice with different depths, both go out. So does a one-day spike of 30 cm up or down.
+- A whole station winter goes out if the middle of March shows no snow while at least 5 stations within 100 km all have some and the middle one has 20 cm or more; or if it, or the deepest day of the winter, is over twice the largest of those stations plus 10 cm (such as Kuusamo Kurkijärvi in 1967: 230 cm, with at most 89 cm around it).
