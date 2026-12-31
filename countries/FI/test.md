@@ -13,6 +13,8 @@ Strokes to the ground on land, May to September, 1998-2025, stated error 0.2 km 
 
 **Reading:** the method sees tall masts at once. Any effect of the ground is at most some per cent at this scale.
 
+**Springs and groundwater areas** were tested later in the same way: [no effect either](../../groundwater/FI/lightning/test.md).
+
 **Still open:** anything only a few metres wide, such as a narrow underground stream. These positions are not exact enough to test it. That needs struck trees or poles whose exact spot is known.
 
 **Pictures:** `ground.png` shows lightning beside the 1:200,000 fault lines; the test used the survey's finest set. `close-up.png` shows the Tiirismaa mast, with 24 strokes within 300 m in five summers.

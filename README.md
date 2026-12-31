@@ -151,7 +151,7 @@ The same Earth, one measurement at a time.
 - [x] **Groundwater:** how high the water stands in the wells, with Finland measured
 - [x] **Snow and ice:** the whole world from space, and live stations, with Finland measured
 - [ ] **3. Radiation in the ground and air:** Safecast, measured by volunteers
-- [ ] **4. Springs and cracks in the rock:** the Finnish Environment Institute maps 48,101 known spring areas and 3,882 groundwater areas, and the Geological Survey of Finland maps faults and long lines in the bedrock (CC BY 4.0). Next: a test of whether lightning strikes more often near them
+- [ ] **4. Lightning and water veins:** in 1933 the Finnish engineer P. O. Sulin wrote that lightning strikes again and again where underground water veins cross. A first, rough test found [no more lightning near 48,101 springs](groundwater/FI/lightning/test.md), but a vein is metres wide and our strikes are placed to within 200 metres. Next: exact strike points, such as struck trees and poles, or a network that places strikes to within tens of metres
 
 After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
 

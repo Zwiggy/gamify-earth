@@ -1,0 +1,167 @@
+{
+ "strokes_on_land": 720474,
+ "storm_days": 1958,
+ "towers": 19026,
+ "masts_150_m": 59,
+ "tests": {
+  "check: within 300 m of a mast of 150 m or more": {
+   "strokes": 206,
+   "land_share_percent": 0.0,
+   "times_chance": 10.041,
+   "range95": [
+    8.046,
+    12.308
+   ],
+   "range99": [
+    7.643,
+    12.91
+   ],
+   "positive": 2.734,
+   "negative": 10.916
+  },
+  "MAIN: within 200 m of a spring": {
+   "strokes": 11911,
+   "land_share_percent": 1.89,
+   "times_chance": 0.979,
+   "range95": [
+    0.924,
+    1.035
+   ],
+   "range99": [
+    0.909,
+    1.049
+   ],
+   "positive": 1.077,
+   "negative": 0.968
+  },
+  "within 200 m of a spring, away from all towers": {
+   "strokes": 11671,
+   "land_share_percent": 1.89,
+   "times_chance": 0.98,
+   "range95": [
+    0.926,
+    1.035
+   ],
+   "range99": [
+    0.909,
+    1.05
+   ],
+   "positive": 1.078,
+   "negative": 0.969
+  },
+  "within 500 m of a spring": {
+   "strokes": 62988,
+   "land_share_percent": 9.97,
+   "times_chance": 0.97,
+   "range95": [
+    0.921,
+    1.015
+   ],
+   "range99": [
+    0.91,
+    1.026
+   ],
+   "positive": 1.041,
+   "negative": 0.961
+  },
+  "within 200 m of a group of springs": {
+   "strokes": 250,
+   "land_share_percent": 0.04,
+   "times_chance": 0.942,
+   "range95": [
+    0.804,
+    1.078
+   ],
+   "range99": [
+    0.773,
+    1.14
+   ],
+   "positive": 1.092,
+   "negative": 0.924
+  },
+  "inside a groundwater area": {
+   "strokes": 25745,
+   "land_share_percent": 3.72,
+   "times_chance": 0.987,
+   "range95": [
+    0.942,
+    1.034
+   ],
+   "range99": [
+    0.928,
+    1.045
+   ],
+   "positive": 0.957,
+   "negative": 0.991
+  },
+  "inside a groundwater area, away from all towers": {
+   "strokes": 24261,
+   "land_share_percent": 3.59,
+   "times_chance": 0.983,
+   "range95": [
+    0.938,
+    1.028
+   ],
+   "range99": [
+    0.923,
+    1.039
+   ],
+   "positive": 0.961,
+   "negative": 0.986
+  },
+  "within 500 m of a long line in the bedrock": {
+   "strokes": 158850,
+   "land_share_percent": 22.56,
+   "times_chance": 1.006,
+   "range95": [
+    0.991,
+    1.022
+   ],
+   "range99": [
+    0.987,
+    1.027
+   ],
+   "positive": 0.984,
+   "negative": 1.009
+  },
+  "within 500 m of a crossing of two": {
+   "strokes": 8000,
+   "land_share_percent": 1.15,
+   "times_chance": 1.037,
+   "range95": [
+    0.988,
+    1.092
+   ],
+   "range99": [
+    0.971,
+    1.109
+   ],
+   "positive": 1.042,
+   "negative": 1.037
+  }
+ },
+ "made_up_springs": [
+  0.975,
+  0.983,
+  0.984,
+  0.986,
+  0.986,
+  0.988,
+  0.989,
+  0.992,
+  0.992,
+  0.995,
+  0.995,
+  0.996,
+  0.998,
+  0.999,
+  1.0,
+  1.001,
+  1.002,
+  1.002,
+  1.006,
+  1.01
+ ],
+ "springs_with_two_more_within_300_m": 1364,
+ "line_crossings": 6458
+}
