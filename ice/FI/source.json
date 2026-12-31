@@ -1,0 +1,13 @@
+{
+  "country": "FI",
+  "source": "Finnish Environment Institute (Syke), hydrology service: days of freezing and ice-out, and ice thickness, on lakes and rivers. Live sea ice: Finnish Meteorological Institute",
+  "url": "https://www.syke.fi/en/environmental-data",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://www.syke.fi/en/environmental-data/use-license-and-responsibilities",
+  "attribution": "Finnish Environment Institute (Syke), hydrology service, CC BY 4.0, processed. Live sea ice: Finnish Meteorological Institute, CC BY 4.0",
+  "access": "Open, no key. OData: https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.1/odata/ (tables JaatJaanlahto and Jaanpaksuus, codes in Lippu). Sea ice: WFS stored query fmi::observations::seaice::manual::timevaluepair",
+  "period": "Dates 1753-2026; thickness 1910-2026",
+  "measures": "The day everything in sight froze for the winter, the day the ice was gone from sight, and the thickness of the ice in a drilled hole, about every ten days.",
+  "found_how": "The service that gives lake temperatures lists its tables. Two of them, JaatJaanlahto and Jaanpaksuus, are ice dates and ice thickness.",
+  "finding": "The ice leaves about 15 days earlier than in the 1880s, and the lakes freeze about 18 days later."
+}

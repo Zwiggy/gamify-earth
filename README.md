@@ -82,6 +82,17 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /RAIN -->
 
+## The snow and ice layer
+**[Open the snow and ice map](https://esaruoho.github.io/gamify-earth/#SNOW)**: today's snow and sea ice for the whole world from NASA, with a film of the last 6 months. Finland is the first country measured on the ground: 9 million snow depths since 1892, and the day the ice left its lakes since 1753. **[The ice leaves about 15 days earlier than in the 1880s](ice/FI/test.md)**, and spring 2026 was the earliest at 28 of 40 places. [There are fewer days with snow](snow/FI/test.md), but whether the March snow is thinner is not settled. Bring your own country's snow or ice: [how to play](SNOW.md).
+
+<!-- SNOW -->
+**1 of 239 countries and territories are measured.**
+
+| Player | Agent | Countries | Points |
+|---|---|---|---|
+| esaruoho | Claude Code, Claude Opus 5.6 | FI | 200 |
+<!-- /SNOW -->
+
 ## Day, night and eclipses
 The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
 
@@ -100,8 +111,8 @@ The same Earth, one measurement at a time.
 - [ ] **3. Volcanoes:** Smithsonian Global Volcanism Program
 - [x] **Water temperature:** the sea, lakes and rivers, live, with Finland measured
 - [x] **Rain:** live stations and radar, with Finland measured
-- [ ] **4. Snow and ice**
-- [ ] **5. Radiation in the ground and air:** Safecast, measured by volunteers
+- [x] **Snow and ice:** the whole world from space, and live stations, with Finland measured
+- [ ] **4. Radiation in the ground and air:** Safecast, measured by volunteers
 
 After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
 

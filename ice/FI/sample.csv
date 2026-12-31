@@ -1,0 +1,501 @@
+id,name,lat,lon,water,day,kind,value
+241,Simpelejärvi,61.6003,29.4853,Simpelejärvi (N60 68.80),2017-12-21,frozen,
+243,"Pielinen, Nurmes",63.5414,29.1347,Pielinen,1920-12-10,frozen,
+247,"Pyhäselkä, Joensuu",62.5983,29.7706,,1952-04-27,out,
+252,"Ruokovesi, Pirttilahti",63.1042,27.3356,Kallavesi (N60 81.70),1955-05-28,out,
+253,"Kallavesi, Kuopio",62.8989,27.735,Kallavesi (N60 81.70),1858-05-24,out,
+253,"Kallavesi, Kuopio",62.8989,27.735,Kallavesi (N60 81.70),1944-05-18,out,
+256,"Sorsavesi, Sorsak.",62.4506,27.6539,Sorsavesi,1992-05-10,out,
+258,"Haukivesi, Oravi",62.1103,28.6094,Haukivesi (Saimaa N60+75.80),1885-11-19,frozen,
+259,"Pihlajavesi, Savonlinna",61.8503,28.8669,Pihlajavesi (Saimaa),1922-05-14,out,
+259,"Pihlajavesi, Savonlinna",61.8503,28.8669,Pihlajavesi (Saimaa),1923-05-16,out,
+262,"Saimaa, Lauritsala",61.0828,28.275,Saimaa,1888-10-27,frozen,
+262,"Saimaa, Lauritsala",61.0828,28.275,Saimaa,1922-11-20,frozen,
+262,"Saimaa, Lauritsala",61.0828,28.275,Saimaa,1966-12-07,frozen,
+262,"Saimaa, Lauritsala",61.0828,28.275,Saimaa,1981-12-07,frozen,
+264,Saanijärvi,63.3992,25.5753,Saanijärvi,1927-10-24,frozen,
+264,Saanijärvi,63.3992,25.5753,Saanijärvi,1977-05-11,out,
+265,Kolimajärvi,63.175,25.9417,Kolima,1937-05-04,out,
+266,"Kivijärvi, Saarenkylä",63.2667,25.1297,Kivijärvi,1934-11-25,frozen,
+269,Kyyjärvi,63.055,24.5686,Kyyjärvi,1912-05-23,out,
+270,"Pääjärvi, Karstula",62.8469,24.8175,Pääjärvi,1953-11-17,frozen,
+270,"Pääjärvi, Karstula",62.8469,24.8175,Pääjärvi,2000-05-03,out,
+270,"Pääjärvi, Karstula",62.8469,24.8175,Pääjärvi,2025-04-20,out,
+271,Kalmarinjärvi,62.7856,25.0042,Kalmarinselkä,1955-05-25,out,
+271,Kalmarinjärvi,62.7856,25.0042,Kalmarinselkä,1990-04-26,out,
+272,Summasjärvi,62.6761,25.3469,Summasjärvi,1948-12-02,frozen,
+272,Summasjärvi,62.6761,25.3469,Summasjärvi,1955-11-21,frozen,
+273,Vatianjärvi,62.4681,25.9236,Vatianjärvi,1964-05-09,out,
+275,"Pielavesi, Säviä",63.1989,26.6728,Nilakka,1895-11-11,frozen,
+275,"Pielavesi, Säviä",63.1989,26.6728,Nilakka,1949-11-30,frozen,
+277,Iisvesi,62.6678,27.0361,Iisvesi,1971-05-14,out,
+277,Iisvesi,62.6678,27.0361,Iisvesi,2003-05-13,out,
+278,"Hankavesi, Rautalampi",62.6169,26.8303,Hankavesi,1966-05-17,out,
+278,"Hankavesi, Rautalampi",62.6169,26.8303,Hankavesi,1998-05-10,out,
+279,"Konnevesi, etelä",62.6161,26.3525,Konnevesi,1920-05-08,out,
+279,"Konnevesi, etelä",62.6161,26.3525,Konnevesi,1946-11-05,frozen,
+282,Petäjävesi,62.255,25.1764,Jämsänvesi-Petäjävesi,1945-05-01,out,
+284,"Jääsjärvi, Hartola",61.5669,26.0497,Jääsjärvi,1950-11-18,frozen,
+285,Joutsjärvi,61.5183,25.8825,Joutsjärvi,1946-05-06,out,
+290,Ala-Rieveli,61.3356,26.2042,Ala-Rieveli,1991-05-05,out,
+292,"Puula, Kangasniemi",61.9875,26.6492,Puula,1951-05-10,out,
+298,"Ala-Kivijärvi, Ylä-Munni",60.9386,27.5144,Ala-Kivijärvi,1958-11-28,frozen,
+298,"Ala-Kivijärvi, Ylä-Munni",60.9386,27.5144,Ala-Kivijärvi,1968-04-28,out,
+300,Pyhäjärvi,60.7067,26.0122,Pyhäjärvi,1977-12-23,frozen,
+302,Sääksjärvi,60.5089,24.6569,Sääksjärvi,2016-04-13,out,
+306,"Längelmävesi, Kaivanto",61.4178,24.1506,Längelmävesi,2016-11-29,frozen,
+307,Vesijako,61.3547,25.0261,Vesijako,1962-11-30,frozen,
+307,Vesijako,61.3547,25.0261,Vesijako,1980-11-26,frozen,
+309,"Iso-Roinevesi, W-Ranta",61.2075,24.5208,Iso-Roine,1952-04-29,out,
+312,"Jalantijärvi, Sotkia",61.1461,23.795,Jalanti,1934-05-01,out,
+312,"Jalantijärvi, Sotkia",61.1461,23.795,Jalanti,1947-11-15,frozen,
+316,Kitusjärvi,62.2772,24.0556,Kitusjärvi Vehmasjärvi,1963-05-05,out,
+317,"Visuvesi, Kanava",62.1172,23.9281,Vaskivesi-Visuvesi,1933-12-16,frozen,
+318,"Ukonselkä, Kolho",62.1297,24.5108,Keurusselkä (N60 105.40)x1,1908-05-21,out,
+319,"Palosekä, Vilppula",62.0142,24.4725,Ruovesi (N60 96.10)x2,1979-05-08,out,
+322,"Näsijärvi, Tampere",61.5083,23.7758,Näsijärvi (N60 95.40)x1,1987-05-10,out,
+322,"Näsijärvi, Tampere",61.5083,23.7758,Näsijärvi (N60 95.40)x1,1992-11-23,frozen,
+324,Jämijärvi,61.8106,22.7617,Jämijärvi,1948-04-22,out,
+327,"Sääksjärvi, Sääkskoski",61.3936,22.4578,Sääksjärvi,1962-11-24,frozen,
+329,"Lappajärvi, Halkosaari",63.2592,23.6386,Lappajärvi,1946-11-17,frozen,
+329,"Lappajärvi, Halkosaari",63.2592,23.6386,Lappajärvi,2012-05-02,out,
+329,"Lappajärvi, Halkosaari",63.2592,23.6386,Lappajärvi,2020-12-14,frozen,
+331,"Pyhäjärvi, Pyhäsalmi",63.6814,25.9978,Pyhäjärvi,1964-05-16,out,
+331,"Pyhäjärvi, Pyhäsalmi",63.6814,25.9978,Pyhäjärvi,2004-11-19,frozen,
+332,"Kianta, Ämmänsaari",64.8828,28.9353,Kiantajärvi (N43 199.30),1971-05-31,out,
+332,"Kianta, Ämmänsaari",64.8828,28.9353,Kiantajärvi (N43 199.30),1983-11-13,frozen,
+335,"Lentua, Varajoki",64.2031,29.6931,Lentua,1949-05-17,out,
+335,"Lentua, Varajoki",64.2031,29.6931,Lentua,1962-05-14,out,
+335,"Lentua, Varajoki",64.2031,29.6931,Lentua,2016-05-08,out,
+336,"Lammasjärvi, Kuhmo",64.1306,29.5542,Kalliojärvi,1934-11-21,frozen,
+337,"Ontojärvi, Paloniemi",64.1183,29.2894,Ontojärvi-Nurmesjärvi,1997-11-04,frozen,
+339,"Rehja, Kajaani",64.2264,27.7906,Rehja-Nuasjärvi,1936-11-26,frozen,
+339,"Rehja, Kajaani",64.2264,27.7906,Rehja-Nuasjärvi,1955-05-26,out,
+339,"Rehja, Kajaani",64.2264,27.7906,Rehja-Nuasjärvi,1967-12-04,frozen,
+339,"Rehja, Kajaani",64.2264,27.7906,Rehja-Nuasjärvi,1994-05-14,out,
+339,"Rehja, Kajaani",64.2264,27.7906,Rehja-Nuasjärvi,2021-11-24,frozen,
+340,"Oulujärvi, Melalahti",64.3986,27.6553,Oulujärvi (N43 122.20)x3,1982-05-14,out,
+343,Korvuanjärvi,65.3475,28.6664,Korvuanjärvi,1998-11-07,frozen,
+347,Ounasjärvi,68.3969,23.7214,Ounasjärvi,1957-10-23,frozen,
+351,"Mutusjärvi, Riutula",68.9428,26.8108,Mutusjärvi,1950-11-04,frozen,
+351,"Mutusjärvi, Riutula",68.9428,26.8108,Mutusjärvi,1999-06-05,out,
+3288,"Päijänne, Tehi",61.4647,25.3914,Päijänne (kesk. N60+78.10),1957-05-16,out,
+3289,Tuusulanjärvi,60.4164,25.0458,Tuusulanjärvi,1976-11-17,frozen,
+3291,"Oulujärvi, Vaala",64.5503,26.8275,Oulujärvi (N43 122.20)x1,1881-11-03,frozen,
+3291,"Oulujärvi, Vaala",64.5503,26.8275,Oulujärvi (N43 122.20)x1,1970-05-25,out,
+3291,"Oulujärvi, Vaala",64.5503,26.8275,Oulujärvi (N43 122.20)x1,2022-05-19,out,
+3292,Peerajärvi,68.8828,21.0808,Peerajärvi,1973-06-14,out,
+401,"Simpelejärvi, Parikkala",61.6006,29.4897,Simpelejärvi (N60 68.80),1999-02-10,cm,57
+401,"Simpelejärvi, Parikkala",61.6006,29.4897,Simpelejärvi (N60 68.80),2003-02-10,cm,54
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,1951-03-30,cm,47
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,1956-12-20,snow,0
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,1960-01-20,cm,36
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,1967-01-30,cm,44
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,1975-03-15,cm,31
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,1986-03-05,snow,22
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,1991-12-31,snow,2
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,2008-01-20,snow,2
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,2012-12-30,cm,21
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,2013-02-28,snow,10
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,2017-02-28,cm,28
+402,"Saimaa, Lauritsala",61.0825,28.2742,Saimaa,2020-12-31,weak,0
+403,"Pihlajavesi, Savonlinna",61.8503,28.8669,Pihlajavesi (Saimaa),1962-02-15,cm,44
+403,"Pihlajavesi, Savonlinna",61.8503,28.8669,Pihlajavesi (Saimaa),1971-03-30,cm,48
+403,"Pihlajavesi, Savonlinna",61.8503,28.8669,Pihlajavesi (Saimaa),1983-02-10,cm,25
+403,"Pihlajavesi, Savonlinna",61.8503,28.8669,Pihlajavesi (Saimaa),1990-01-30,snow,11
+405,"Haukivesi, Oravi",62.1122,28.5967,Haukivesi (Saimaa N60+75.80),1971-02-15,cm,43
+405,"Haukivesi, Oravi",62.1122,28.5967,Haukivesi (Saimaa N60+75.80),2010-03-20,snow,19
+406,Haukivesi Savonlinna W 4:103a,61.8706,28.9028,Haukivesi (Saimaa N60+75.80),1976-01-15,cm,36
+407,Osmajärvi Sorsakoski W 4:96,62.4414,27.6789,Osmajärvi,1973-11-30,cm,11
+408,Konnusvesi Vääryslahti W 4:80,62.5483,27.7731,Savivesi,1984-01-10,snow,13
+408,Konnusvesi Vääryslahti W 4:80,62.5483,27.7731,Savivesi,1984-03-20,cm,51
+409,"Kallavesi, Itkonniemi",62.8992,27.7367,Kallavesi (N60 81.70),1983-04-30,snow,0
+409,"Kallavesi, Itkonniemi",62.8992,27.7367,Kallavesi (N60 81.70),1995-02-15,snow,16
+409,"Kallavesi, Itkonniemi",62.8992,27.7367,Kallavesi (N60 81.70),2017-02-19,cm,43
+409,"Kallavesi, Itkonniemi",62.8992,27.7367,Kallavesi (N60 81.70),2018-05-06,cm,0
+409,"Kallavesi, Itkonniemi",62.8992,27.7367,Kallavesi (N60 81.70),2022-01-31,snow,14
+409,"Kallavesi, Itkonniemi",62.8992,27.7367,Kallavesi (N60 81.70),2024-03-11,cm,53
+411,Kiteen Pyhäjärvi Syrjäsalmi,61.8789,30.0139,Pyhäjärvi,1973-12-15,cm,33
+412,"Pyhäselkä, Roukalahti",62.4378,29.6494,Pyhäselkä (Saimaa N60+75.80),1993-04-10,cm,60
+412,"Pyhäselkä, Roukalahti",62.4378,29.6494,Pyhäselkä (Saimaa N60+75.80),2002-02-20,cm,54
+412,"Pyhäselkä, Roukalahti",62.4378,29.6494,Pyhäselkä (Saimaa N60+75.80),2009-04-20,snow,5
+412,"Pyhäselkä, Roukalahti",62.4378,29.6494,Pyhäselkä (Saimaa N60+75.80),2013-04-20,snow,0
+412,"Pyhäselkä, Roukalahti",62.4378,29.6494,Pyhäselkä (Saimaa N60+75.80),2024-02-10,snow,18
+413,"Pielinen, Nurmes",63.5178,29.1503,Pielinen,1969-02-28,cm,56
+413,"Pielinen, Nurmes",63.5178,29.1503,Pielinen,1970-02-15,cm,46
+413,"Pielinen, Nurmes",63.5178,29.1503,Pielinen,1986-04-10,snow,6
+413,"Pielinen, Nurmes",63.5178,29.1503,Pielinen,1994-04-20,cm,70
+413,"Pielinen, Nurmes",63.5178,29.1503,Pielinen,2000-01-30,cm,43
+413,"Pielinen, Nurmes",63.5178,29.1503,Pielinen,2006-03-20,snow,30
+413,"Pielinen, Nurmes",63.5178,29.1503,Pielinen,2016-12-30,snow,6
+413,"Pielinen, Nurmes",63.5178,29.1503,Pielinen,2022-05-10,weak,0
+414,Pielinen Nurmes Kuivaniemi,63.5181,29.1475,Pielinen,1985-12-20,cm,24
+414,Pielinen Nurmes Kuivaniemi,63.5181,29.1475,Pielinen,1988-02-10,cm,54
+415,Onkivesi Nerkoo W 4:63,63.3981,27.2969,Onkivesi,1973-02-15,cm,44
+417,Juojärvi Ohtaansalmi W 4:85,62.7747,28.6961,Juojärvi,1965-01-30,cm,32
+418,Rikkavesi Ohtaansalmi W 4:85,62.7747,28.6961,Juojärvi,1979-03-15,snow,40
+420,Koitere Pohatanselkä,62.97,30.8353,Koitere,1980-12-30,snow,16
+420,Koitere Pohatanselkä,62.97,30.8353,Koitere,1986-04-20,snow,4
+420,Koitere Pohatanselkä,62.97,30.8353,Koitere,1992-02-20,snow,15
+421,"Ala-Rieveli, Heinola",61.3519,26.2433,Ala-Rieveli,1967-12-15,cm,7
+421,"Ala-Rieveli, Heinola",61.3519,26.2433,Ala-Rieveli,1983-02-28,snow,15
+421,"Ala-Rieveli, Heinola",61.3519,26.2433,Ala-Rieveli,1986-01-20,snow,19
+421,"Ala-Rieveli, Heinola",61.3519,26.2433,Ala-Rieveli,2009-01-30,snow,13
+422,Tammijärvi Pitkälahti W 14:109,60.5511,26.5542,Tammijärvi,1963-01-15,cm,30
+422,Tammijärvi Pitkälahti W 14:109,60.5511,26.5542,Tammijärvi,1980-03-15,snow,16
+424,Ala-Kivijärvi Ala-Munni W-As,60.9386,27.5144,Ala-Kivijärvi,1991-01-30,cm,45
+425,Ruotsalainen Heinola W 14:67a,61.2006,26.0294,Ruotsalainen,1965-02-28,cm,32
+426,Iitin Kirkkojärvi Kk W 14:72,60.9447,26.3903,Pyhäjärvi,1991-03-20,cm,29
+428,Päijänne Kalkkinen W 14:65,61.2858,25.5772,Päijänne (etel. N60+78.10),1972-02-15,cm,41
+428,Päijänne Kalkkinen W 14:65,61.2858,25.5772,Päijänne (etel. N60+78.10),1973-02-15,cm,27
+428,Päijänne Kalkkinen W 14:65,61.2858,25.5772,Päijänne (etel. N60+78.10),1986-03-10,cm,34
+428,Päijänne Kalkkinen W 14:65,61.2858,25.5772,Päijänne (etel. N60+78.10),1987-02-28,snow,10
+428,Päijänne Kalkkinen W 14:65,61.2858,25.5772,Päijänne (etel. N60+78.10),1987-04-20,snow,1
+429,Vesijärvi Lahti W 14:61,60.9942,25.6511,Vesijärvi,1986-03-10,cm,51
+429,Vesijärvi Lahti W 14:61,60.9942,25.6511,Vesijärvi,1991-02-28,cm,53
+431,Päijänne Haapaniemi  W 14:46a,62.2178,25.8531,Päijänne (pohj. N60+78.10),1967-01-30,cm,38
+431,Päijänne Haapaniemi  W 14:46a,62.2178,25.8531,Päijänne (pohj. N60+78.10),1970-03-30,cm,35
+431,Päijänne Haapaniemi  W 14:46a,62.2178,25.8531,Päijänne (pohj. N60+78.10),1973-03-15,cm,55
+431,Päijänne Haapaniemi  W 14:46a,62.2178,25.8531,Päijänne (pohj. N60+78.10),1985-01-10,cm,27
+432,"Päijänne, Sysmä, Verkkosaaret",61.4783,25.6303,Päijänne (kesk. N60+78.10),1977-12-30,snow,10
+432,"Päijänne, Sysmä, Verkkosaaret",61.4783,25.6303,Päijänne (kesk. N60+78.10),1982-02-10,cm,50
+432,"Päijänne, Sysmä, Verkkosaaret",61.4783,25.6303,Päijänne (kesk. N60+78.10),2005-03-20,snow,7
+433,Päijänne Linnasaari,61.4606,25.415,Päijänne (kesk. N60+78.10),1986-03-10,snow,5
+435,Leivonvesi Simunanniska W-As,62.3803,26.2119,,1968-03-30,cm,52
+435,Leivonvesi Simunanniska W-As,62.3803,26.2119,,1970-02-28,cm,42
+436,"Kuuhankavesi, Hankasalmi",62.2989,26.4736,Kuuhankavesi,1983-01-10,snow,5
+436,"Kuuhankavesi, Hankasalmi",62.2989,26.4736,Kuuhankavesi,2009-12-30,cm,20
+436,"Kuuhankavesi, Hankasalmi",62.2989,26.4736,Kuuhankavesi,2012-03-30,cm,45
+436,"Kuuhankavesi, Hankasalmi",62.2989,26.4736,Kuuhankavesi,2018-03-20,cm,41
+437,"Muurasjärvi, Pihtipudas",63.4708,25.3394,Muurasjärvi,1935-02-15,cm,46
+437,"Muurasjärvi, Pihtipudas",63.4708,25.3394,Muurasjärvi,1949-01-30,cm,44
+437,"Muurasjärvi, Pihtipudas",63.4708,25.3394,Muurasjärvi,1957-03-15,cm,50
+437,"Muurasjärvi, Pihtipudas",63.4708,25.3394,Muurasjärvi,1959-02-28,snow,10
+437,"Muurasjärvi, Pihtipudas",63.4708,25.3394,Muurasjärvi,1963-03-30,cm,56
+437,"Muurasjärvi, Pihtipudas",63.4708,25.3394,Muurasjärvi,1968-02-29,cm,57
+437,"Muurasjärvi, Pihtipudas",63.4708,25.3394,Muurasjärvi,1983-02-28,snow,16
+437,"Muurasjärvi, Pihtipudas",63.4708,25.3394,Muurasjärvi,1987-01-20,cm,58
+437,"Muurasjärvi, Pihtipudas",63.4708,25.3394,Muurasjärvi,2016-04-10,snow,0
+438,"Saanijärvi, Pihtipudas",63.3983,25.5803,Saanijärvi,1976-11-15,cm,18
+438,"Saanijärvi, Pihtipudas",63.3983,25.5803,Saanijärvi,1988-04-10,snow,4
+438,"Saanijärvi, Pihtipudas",63.3983,25.5803,Saanijärvi,1996-02-10,snow,18
+438,"Saanijärvi, Pihtipudas",63.3983,25.5803,Saanijärvi,2003-03-30,cm,56
+438,"Saanijärvi, Pihtipudas",63.3983,25.5803,Saanijärvi,2010-02-20,cm,43
+439,"Kivijärvi, Saarenkylä",63.2683,25.1336,Kivijärvi,1963-03-15,cm,45
+439,"Kivijärvi, Saarenkylä",63.2683,25.1336,Kivijärvi,1989-02-10,cm,45
+439,"Kivijärvi, Saarenkylä",63.2683,25.1336,Kivijärvi,1989-03-30,snow,13
+439,"Kivijärvi, Saarenkylä",63.2683,25.1336,Kivijärvi,1989-04-10,snow,2
+439,"Kivijärvi, Saarenkylä",63.2683,25.1336,Kivijärvi,2003-03-10,snow,13
+439,"Kivijärvi, Saarenkylä",63.2683,25.1336,Kivijärvi,2005-12-20,cm,15
+439,"Kivijärvi, Saarenkylä",63.2683,25.1336,Kivijärvi,2009-01-20,cm,30
+440,Heitjärvi Myllynperä W 14:7a,63.0781,25.0589,Heitjärvi,1962-03-15,cm,53
+440,Heitjärvi Myllynperä W 14:7a,63.0781,25.0589,Heitjärvi,1988-03-20,snow,33
+440,Heitjärvi Myllynperä W 14:7a,63.0781,25.0589,Heitjärvi,1998-03-20,snow,17
+442,Jämsänvesi Petäjävesi,62.2553,25.1761,Jämsänvesi-Petäjävesi,1985-02-28,snow,29
+442,Jämsänvesi Petäjävesi,62.2553,25.1761,Jämsänvesi-Petäjävesi,1990-02-10,snow,0
+442,Jämsänvesi Petäjävesi,62.2553,25.1761,Jämsänvesi-Petäjävesi,1992-03-20,snow,1
+444,"Pääjärvi, Karstula",62.8108,24.8342,Pääjärvi,1966-01-15,cm,42
+444,"Pääjärvi, Karstula",62.8108,24.8342,Pääjärvi,1969-01-30,cm,51
+444,"Pääjärvi, Karstula",62.8108,24.8342,Pääjärvi,1982-02-15,snow,14
+444,"Pääjärvi, Karstula",62.8108,24.8342,Pääjärvi,1985-03-20,snow,27
+444,"Pääjärvi, Karstula",62.8108,24.8342,Pääjärvi,1997-03-10,cm,49
+444,"Pääjärvi, Karstula",62.8108,24.8342,Pääjärvi,1999-03-10,snow,13
+444,"Pääjärvi, Karstula",62.8108,24.8342,Pääjärvi,1999-04-10,snow,0
+444,"Pääjärvi, Karstula",62.8108,24.8342,Pääjärvi,2002-02-28,snow,11
+444,"Pääjärvi, Karstula",62.8108,24.8342,Pääjärvi,2008-02-28,snow,13
+444,"Pääjärvi, Karstula",62.8108,24.8342,Pääjärvi,2010-01-30,cm,34
+444,"Pääjärvi, Karstula",62.8108,24.8342,Pääjärvi,2013-12-10,snow,13
+448,Hankavesi Pitkälahti W 14:36,62.6169,26.8303,Hankavesi,1920-04-15,cm,43
+448,Hankavesi Pitkälahti W 14:36,62.6169,26.8303,Hankavesi,1953-03-30,snow,0
+448,Hankavesi Pitkälahti W 14:36,62.6169,26.8303,Hankavesi,1960-02-15,cm,46
+449,"Pielavesi, Säviä",63.2014,26.6736,Nilakka,1979-11-15,snow,2
+449,"Pielavesi, Säviä",63.2014,26.6736,Nilakka,1980-04-15,cm,51
+449,"Pielavesi, Säviä",63.2014,26.6736,Nilakka,1991-02-20,snow,10
+449,"Pielavesi, Säviä",63.2014,26.6736,Nilakka,1995-11-20,cm,17
+449,"Pielavesi, Säviä",63.2014,26.6736,Nilakka,2006-11-20,cm,17
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,1913-01-30,cm,45
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,1943-03-15,cm,38
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,1944-02-28,snow,13
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,1946-02-15,cm,31
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,1953-12-30,cm,25
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,1956-03-15,snow,25
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,1960-02-28,cm,58
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,1973-01-30,cm,40
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,1989-12-30,snow,0
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,2002-12-30,snow,20
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,2020-01-10,cm,21
+450,"Iisvesi, Suonenjoki",62.6667,27.0475,Iisvesi,2021-03-10,snow,5
+451,Pieksänjärvi W 14:35,62.345,27.17,Pieksänjärvi,1964-01-15,cm,40
+452,Kiesimä Kiesimäntaipa W 14:34b,62.7689,26.5153,Konnevesi,1983-01-10,cm,23
+452,Kiesimä Kiesimäntaipa W 14:34b,62.7689,26.5153,Konnevesi,1983-03-20,snow,12
+452,Kiesimä Kiesimäntaipa W 14:34b,62.7689,26.5153,Konnevesi,1984-03-30,cm,65
+452,Kiesimä Kiesimäntaipa W 14:34b,62.7689,26.5153,Konnevesi,1990-11-30,cm,10
+453,Pohjois-Konnevesi Kiesimäntaip,62.7689,26.5206,Kiesimä,1970-12-30,cm,28
+454,Rasvanki Kolu Ala W 14:30,62.9725,26.7283,Iisvesi,1961-03-15,cm,43
+455,Koivujärvi Halmeniemi W 14:25,63.4478,26.2283,Koivujärvi,1977-11-26,cm,0
+456,"Konnevesi, Näreselkä",62.6439,26.4142,Konnevesi,1988-03-22,cm,46
+456,"Konnevesi, Näreselkä",62.6439,26.4142,Konnevesi,1989-02-28,snow,4
+456,"Konnevesi, Näreselkä",62.6439,26.4142,Konnevesi,2004-02-20,snow,25
+457,"Jääsjärvi, Hartola",61.5739,26.0569,Jääsjärvi,1989-02-20,snow,11
+457,"Jääsjärvi, Hartola",61.5739,26.0569,Jääsjärvi,1989-12-20,cm,37
+457,"Jääsjärvi, Hartola",61.5739,26.0569,Jääsjärvi,1993-03-20,cm,52
+457,"Jääsjärvi, Hartola",61.5739,26.0569,Jääsjärvi,1994-01-10,snow,10
+457,"Jääsjärvi, Hartola",61.5739,26.0569,Jääsjärvi,2001-12-30,snow,16
+457,"Jääsjärvi, Hartola",61.5739,26.0569,Jääsjärvi,2001-12-30,cm,30
+458,"Kyyvesi, Haukivuori",62.0119,27.1917,Kyyvesi,1963-01-30,cm,34
+458,"Kyyvesi, Haukivuori",62.0119,27.1917,Kyyvesi,1964-02-29,cm,59
+458,"Kyyvesi, Haukivuori",62.0119,27.1917,Kyyvesi,1978-02-15,cm,50
+458,"Kyyvesi, Haukivuori",62.0119,27.1917,Kyyvesi,1978-02-28,snow,15
+458,"Kyyvesi, Haukivuori",62.0119,27.1917,Kyyvesi,1997-02-10,snow,1
+458,"Kyyvesi, Haukivuori",62.0119,27.1917,Kyyvesi,1998-01-20,snow,15
+458,"Kyyvesi, Haukivuori",62.0119,27.1917,Kyyvesi,1999-03-30,snow,15
+458,"Kyyvesi, Haukivuori",62.0119,27.1917,Kyyvesi,2016-02-20,snow,8
+459,Hirvensalmi W 14:78,61.805,26.4531,Puula,1962-02-15,cm,43
+460,Puulavesi Otava W 14:76,61.6581,27.0689,Puula,1970-04-30,cm,42
+460,Puulavesi Otava W 14:76,61.6581,27.0689,Puula,1972-12-30,cm,13
+460,Puulavesi Otava W 14:76,61.6581,27.0689,Puula,1987-01-20,cm,46
+461,Tuusulanjärvi,60.4581,25.0767,Tuusulanjärvi,1994-12-10,cm,16
+461,Tuusulanjärvi,60.4581,25.0767,Tuusulanjärvi,2001-03-30,snow,1
+465,"Kirkkojärvi, Kiskonjoki",60.2036,23.3842,Kirkkojärvi,1993-02-10,snow,0
+465,"Kirkkojärvi, Kiskonjoki",60.2036,23.3842,Kirkkojärvi,1994-03-30,cm,85
+469,"Pyhäjärvi, Säkylä",61.0269,22.2033,Pyhäjärvi,2007-01-30,cm,27
+469,"Pyhäjärvi, Säkylä",61.0269,22.2033,Pyhäjärvi,2010-03-10,cm,50
+469,"Pyhäjärvi, Säkylä",61.0269,22.2033,Pyhäjärvi,2017-01-10,snow,0
+469,"Pyhäjärvi, Säkylä",61.0269,22.2033,Pyhäjärvi,2017-02-20,snow,2
+470,"Sääksjärvi, Kokemäki",61.3886,22.4575,Sääksjärvi,1920-02-28,snow,30
+470,"Sääksjärvi, Kokemäki",61.3886,22.4575,Sääksjärvi,1939-01-30,cm,41
+470,"Sääksjärvi, Kokemäki",61.3886,22.4575,Sääksjärvi,1949-12-30,snow,6
+470,"Sääksjärvi, Kokemäki",61.3886,22.4575,Sääksjärvi,1969-12-30,cm,35
+470,"Sääksjärvi, Kokemäki",61.3886,22.4575,Sääksjärvi,1976-02-15,cm,43
+470,"Sääksjärvi, Kokemäki",61.3886,22.4575,Sääksjärvi,1984-01-20,cm,51
+470,"Sääksjärvi, Kokemäki",61.3886,22.4575,Sääksjärvi,1986-03-10,snow,14
+470,"Sääksjärvi, Kokemäki",61.3886,22.4575,Sääksjärvi,1993-12-10,cm,25
+472,Jalantijärvi Sotkia W 35:31,61.1461,23.795,Jalanti,1981-02-28,snow,29
+472,Jalantijärvi Sotkia W 35:31,61.1461,23.795,Jalanti,1984-02-10,snow,35
+473,"Näsijärvi, Naistenlahti, Tampere",61.5094,23.7706,Näsijärvi (N60 95.40)x1,1914-02-28,snow,4
+473,"Näsijärvi, Naistenlahti, Tampere",61.5094,23.7706,Näsijärvi (N60 95.40)x1,1942-03-15,snow,40
+473,"Näsijärvi, Naistenlahti, Tampere",61.5094,23.7706,Näsijärvi (N60 95.40)x1,1977-03-30,cm,45
+473,"Näsijärvi, Naistenlahti, Tampere",61.5094,23.7706,Näsijärvi (N60 95.40)x1,2004-02-20,snow,10
+473,"Näsijärvi, Naistenlahti, Tampere",61.5094,23.7706,Näsijärvi (N60 95.40)x1,2011-02-20,snow,7
+474,"Palovesi, Murole",61.8564,23.9117,Näsijärvi (N60 95.40)x2,1977-01-30,cm,41
+474,"Palovesi, Murole",61.8564,23.9117,Näsijärvi (N60 95.40)x2,1980-03-15,snow,12
+474,"Palovesi, Murole",61.8564,23.9117,Näsijärvi (N60 95.40)x2,1995-04-20,cm,36
+474,"Palovesi, Murole",61.8564,23.9117,Näsijärvi (N60 95.40)x2,2000-03-30,snow,5
+474,"Palovesi, Murole",61.8564,23.9117,Näsijärvi (N60 95.40)x2,2005-03-10,snow,7
+474,"Palovesi, Murole",61.8564,23.9117,Näsijärvi (N60 95.40)x2,2022-01-20,snow,16
+477,"Näsijärvi, Kyrönlahti",61.7139,23.5953,Näsijärvi (N60 95.40)x1,1995-12-30,cm,31
+477,"Näsijärvi, Kyrönlahti",61.7139,23.5953,Näsijärvi (N60 95.40)x1,1998-02-20,cm,38
+477,"Näsijärvi, Kyrönlahti",61.7139,23.5953,Näsijärvi (N60 95.40)x1,2002-03-20,cm,45
+478,Paloselkä Vilppula W 35:59,62.0139,24.4714,Ruovesi (N60 96.10)x2,1979-01-15,snow,25
+478,Paloselkä Vilppula W 35:59,62.0139,24.4714,Ruovesi (N60 96.10)x2,1982-02-15,snow,19
+478,Paloselkä Vilppula W 35:59,62.0139,24.4714,Ruovesi (N60 96.10)x2,1988-01-20,cm,36
+479,"Kitusjärvi, Virrat",62.2769,24.0469,Kitusjärvi Vehmasjärvi,1974-02-28,cm,50
+479,"Kitusjärvi, Virrat",62.2769,24.0469,Kitusjärvi Vehmasjärvi,1986-02-20,cm,48
+479,"Kitusjärvi, Virrat",62.2769,24.0469,Kitusjärvi Vehmasjärvi,1988-11-20,snow,0
+479,"Kitusjärvi, Virrat",62.2769,24.0469,Kitusjärvi Vehmasjärvi,1991-01-30,snow,3
+479,"Kitusjärvi, Virrat",62.2769,24.0469,Kitusjärvi Vehmasjärvi,1993-04-10,snow,0
+479,"Kitusjärvi, Virrat",62.2769,24.0469,Kitusjärvi Vehmasjärvi,1995-01-30,snow,7
+479,"Kitusjärvi, Virrat",62.2769,24.0469,Kitusjärvi Vehmasjärvi,2001-02-10,snow,21
+479,"Kitusjärvi, Virrat",62.2769,24.0469,Kitusjärvi Vehmasjärvi,2004-01-10,cm,26
+479,"Kitusjärvi, Virrat",62.2769,24.0469,Kitusjärvi Vehmasjärvi,2006-02-20,snow,13
+479,"Kitusjärvi, Virrat",62.2769,24.0469,Kitusjärvi Vehmasjärvi,2012-04-20,cm,43
+480,Kyrösjärvi Ikaalinen W 35:82,61.7736,23.055,Kyrösjärvi,1986-01-20,snow,13
+481,Kaijanselkä Kolho W 35:55,62.1297,24.5108,Keurusselkä (N60 105.40)x1,1966-01-30,cm,49
+481,Kaijanselkä Kolho W 35:55,62.1297,24.5108,Keurusselkä (N60 105.40)x1,1994-01-10,snow,12
+483,Sinerväjärvi Multia W 35:52,62.3989,24.8136,Sinervä,1986-04-20,snow,0
+485,Kukkia,61.3297,24.6239,Kukkia,1979-04-15,cm,35
+485,Kukkia,61.3297,24.6239,Kukkia,1994-02-20,cm,55
+486,"Längelmävesi, Kaivanto",61.4247,24.15,Längelmävesi,1992-02-10,snow,1
+486,"Längelmävesi, Kaivanto",61.4247,24.15,Längelmävesi,1993-03-10,snow,13
+486,"Längelmävesi, Kaivanto",61.4247,24.15,Längelmävesi,2025-01-10,snow,6
+487,"Pääjärvi, Lammi",61.0497,25.0489,Pääjärvi,1993-04-01,cm,40
+487,"Pääjärvi, Lammi",61.0497,25.0489,Pääjärvi,1993-11-20,snow,0
+487,"Pääjärvi, Lammi",61.0497,25.0489,Pääjärvi,2018-03-10,snow,11
+487,"Pääjärvi, Lammi",61.0497,25.0489,Pääjärvi,2020-02-10,cm,0
+488,Kernaalanjärvi W 35:24,60.8547,24.6353,Kernaalanjärvi,1961-03-30,cm,37
+489,Haapaniemenjärvi Irjala W-As,60.8531,24.4914,Haapajärvi,1962-02-28,cm,40
+489,Haapaniemenjärvi Irjala W-As,60.8531,24.4914,Haapajärvi,1980-01-15,snow,10
+489,Haapaniemenjärvi Irjala W-As,60.8531,24.4914,Haapajärvi,1988-03-30,snow,3
+489,Haapaniemenjärvi Irjala W-As,60.8531,24.4914,Haapajärvi,1988-04-10,cm,38
+490,Pääjärvi Etola W 35:18,61.0519,25.1297,Pääjärvi,1988-02-01,cm,30
+491,"Kuivajärvi, Saari, Tammela",60.7817,23.8472,Kuivajärvi,1987-12-20,cm,19
+491,"Kuivajärvi, Saari, Tammela",60.7817,23.8472,Kuivajärvi,1989-03-20,snow,0
+491,"Kuivajärvi, Saari, Tammela",60.7817,23.8472,Kuivajärvi,1991-03-20,snow,0
+491,"Kuivajärvi, Saari, Tammela",60.7817,23.8472,Kuivajärvi,1993-12-20,cm,30
+491,"Kuivajärvi, Saari, Tammela",60.7817,23.8472,Kuivajärvi,2001-02-10,snow,0
+491,"Kuivajärvi, Saari, Tammela",60.7817,23.8472,Kuivajärvi,2001-03-20,snow,14
+491,"Kuivajärvi, Saari, Tammela",60.7817,23.8472,Kuivajärvi,2004-01-20,snow,11
+491,"Kuivajärvi, Saari, Tammela",60.7817,23.8472,Kuivajärvi,2005-03-10,snow,9
+491,"Kuivajärvi, Saari, Tammela",60.7817,23.8472,Kuivajärvi,2006-02-10,cm,46
+491,"Kuivajärvi, Saari, Tammela",60.7817,23.8472,Kuivajärvi,2016-02-20,snow,6
+491,"Kuivajärvi, Saari, Tammela",60.7817,23.8472,Kuivajärvi,2024-01-30,snow,15
+493,"Lappajärvi, Halkosaari",63.2594,23.635,Lappajärvi,1974-11-30,cm,7
+493,"Lappajärvi, Halkosaari",63.2594,23.635,Lappajärvi,1998-02-21,cm,48
+493,"Lappajärvi, Halkosaari",63.2594,23.635,Lappajärvi,2002-11-10,cm,18
+493,"Lappajärvi, Halkosaari",63.2594,23.635,Lappajärvi,2014-03-10,cm,28
+493,"Lappajärvi, Halkosaari",63.2594,23.635,Lappajärvi,2020-03-18,snow,0
+493,"Lappajärvi, Halkosaari",63.2594,23.635,Lappajärvi,2022-12-18,cm,16
+494,Ullavanjärvi,63.6414,24.0328,Ullavanjärvi,1982-02-20,cm,52
+495,"Lestijärvi, Niskankorpi",63.5792,24.7328,Lestijärvi,1984-01-10,snow,29
+495,"Lestijärvi, Niskankorpi",63.5792,24.7328,Lestijärvi,1987-04-20,cm,71
+495,"Lestijärvi, Niskankorpi",63.5792,24.7328,Lestijärvi,1988-11-10,snow,0
+495,"Lestijärvi, Niskankorpi",63.5792,24.7328,Lestijärvi,1990-11-30,snow,10
+495,"Lestijärvi, Niskankorpi",63.5792,24.7328,Lestijärvi,2001-02-28,snow,8
+495,"Lestijärvi, Niskankorpi",63.5792,24.7328,Lestijärvi,2012-03-30,snow,0
+496,Lestijärvi Kk,63.5736,24.7486,Lestijärvi,1987-12-10,snow,4
+496,Lestijärvi Kk,63.5736,24.7486,Lestijärvi,1989-02-20,snow,9
+498,Haapajärvi,63.7317,25.3369,Haapajärvi,1979-03-15,snow,31
+500,"Pyhäjärvi, Pyhäsalmi",63.6872,26.0003,Pyhäjärvi,1988-04-02,snow,2
+500,"Pyhäjärvi, Pyhäsalmi",63.6872,26.0003,Pyhäjärvi,1998-12-20,cm,24
+500,"Pyhäjärvi, Pyhäsalmi",63.6872,26.0003,Pyhäjärvi,2001-12-30,snow,12
+500,"Pyhäjärvi, Pyhäsalmi",63.6872,26.0003,Pyhäjärvi,2002-04-10,cm,60
+500,"Pyhäjärvi, Pyhäsalmi",63.6872,26.0003,Pyhäjärvi,2010-03-10,cm,52
+500,"Pyhäjärvi, Pyhäsalmi",63.6872,26.0003,Pyhäjärvi,2018-04-19,cm,54
+500,"Pyhäjärvi, Pyhäsalmi",63.6872,26.0003,Pyhäjärvi,2021-03-30,cm,50
+500,"Pyhäjärvi, Pyhäsalmi",63.6872,26.0003,Pyhäjärvi,2022-04-29,cm,46
+502,Pyhäjoki Uimussuvanto,64.3881,24.33,,1988-03-10,cm,61
+503,"Oulujärvi, Manamansalo",64.4039,27.1694,Oulujärvi (N43 122.20)x1,1986-03-30,snow,14
+503,"Oulujärvi, Manamansalo",64.4039,27.1694,Oulujärvi (N43 122.20)x1,2001-02-20,cm,30
+503,"Oulujärvi, Manamansalo",64.4039,27.1694,Oulujärvi (N43 122.20)x1,2002-12-10,cm,22
+503,"Oulujärvi, Manamansalo",64.4039,27.1694,Oulujärvi (N43 122.20)x1,2009-02-28,snow,22
+503,"Oulujärvi, Manamansalo",64.4039,27.1694,Oulujärvi (N43 122.20)x1,2020-02-10,cm,29
+503,"Oulujärvi, Manamansalo",64.4039,27.1694,Oulujärvi (N43 122.20)x1,2026-12-20,cm,13
+506,"Lammasjärvi, Kuhmo",64.1339,29.5514,Lammasjärvi,1962-12-30,cm,32
+506,"Lammasjärvi, Kuhmo",64.1339,29.5514,Lammasjärvi,1980-12-15,snow,27
+506,"Lammasjärvi, Kuhmo",64.1339,29.5514,Lammasjärvi,1994-01-30,snow,18
+506,"Lammasjärvi, Kuhmo",64.1339,29.5514,Lammasjärvi,2003-02-10,cm,60
+506,"Lammasjärvi, Kuhmo",64.1339,29.5514,Lammasjärvi,2008-04-10,snow,6
+506,"Lammasjärvi, Kuhmo",64.1339,29.5514,Lammasjärvi,2013-02-10,cm,47
+506,"Lammasjärvi, Kuhmo",64.1339,29.5514,Lammasjärvi,2014-04-05,cm,37
+506,"Lammasjärvi, Kuhmo",64.1339,29.5514,Lammasjärvi,2024-03-27,snow,10
+509,"Tyräjärvi, Tyrämäki",65.48,28.6781,Tyräjärvi,1982-03-20,cm,77
+509,"Tyräjärvi, Tyrämäki",65.48,28.6781,Tyräjärvi,1984-04-30,cm,61
+509,"Tyräjärvi, Tyrämäki",65.48,28.6781,Tyräjärvi,1989-03-10,cm,82
+509,"Tyräjärvi, Tyrämäki",65.48,28.6781,Tyräjärvi,2005-04-20,cm,70
+509,"Tyräjärvi, Tyrämäki",65.48,28.6781,Tyräjärvi,2011-01-20,snow,32
+509,"Tyräjärvi, Tyrämäki",65.48,28.6781,Tyräjärvi,2011-11-18,cm,0
+510,Koitijärvi Koitiharju W 61:4,65.6428,28.4281,Koitijärvi,1965-12-30,cm,25
+514,"Unari, Sodankylä",67.1369,25.7472,Unari,1964-12-15,cm,32
+514,"Unari, Sodankylä",67.1369,25.7472,Unari,1992-04-26,snow,18
+514,"Unari, Sodankylä",67.1369,25.7472,Unari,1996-01-10,snow,18
+514,"Unari, Sodankylä",67.1369,25.7472,Unari,1997-01-20,snow,26
+514,"Unari, Sodankylä",67.1369,25.7472,Unari,2000-04-30,snow,1
+514,"Unari, Sodankylä",67.1369,25.7472,Unari,2008-03-20,snow,16
+514,"Unari, Sodankylä",67.1369,25.7472,Unari,2010-02-10,snow,30
+515,Sinettäjärvi W 65:37b,66.6089,25.3761,Sinettäjärvi - Lehtojärvi,1983-03-30,cm,50
+516,"Ounasjärvi, Enontekiö",68.3931,23.6861,Ounasjärvi,1988-05-10,snow,3
+516,"Ounasjärvi, Enontekiö",68.3931,23.6861,Ounasjärvi,1991-01-10,snow,17
+516,"Ounasjärvi, Enontekiö",68.3931,23.6861,Ounasjärvi,1998-01-20,snow,22
+516,"Ounasjärvi, Enontekiö",68.3931,23.6861,Ounasjärvi,2004-11-30,cm,27
+516,"Ounasjärvi, Enontekiö",68.3931,23.6861,Ounasjärvi,2008-01-30,snow,23
+516,"Ounasjärvi, Enontekiö",68.3931,23.6861,Ounasjärvi,2012-04-30,snow,10
+517,Porttipahdan Tekojärvi W 65:2a,67.9906,26.8667,Porttipahdan tekojärvi,1982-01-30,snow,21
+517,Porttipahdan Tekojärvi W 65:2a,67.9906,26.8667,Porttipahdan tekojärvi,1982-04-20,snow,18
+519,"Tornionjoki, Tornio",65.8475,24.1606,,1985-11-30,cm,42
+519,"Tornionjoki, Tornio",65.8475,24.1606,,1992-11-30,cm,37
+519,"Tornionjoki, Tornio",65.8475,24.1606,,1994-01-20,snow,41
+519,"Tornionjoki, Tornio",65.8475,24.1606,,1994-02-10,snow,44
+519,"Tornionjoki, Tornio",65.8475,24.1606,,1996-03-30,snow,23
+519,"Tornionjoki, Tornio",65.8475,24.1606,,2010-01-20,cm,33
+519,"Tornionjoki, Tornio",65.8475,24.1606,,2021-02-20,cm,41
+522,"Tornionjoki, Vuennonkoski",66.1783,23.8167,,1971-01-30,cm,62
+523,"Tornionjoki, Pello",66.7817,23.9672,,1970-01-30,cm,45
+523,"Tornionjoki, Pello",66.7817,23.9672,,1976-10-30,cm,9
+523,"Tornionjoki, Pello",66.7817,23.9672,,1983-02-28,snow,18
+523,"Tornionjoki, Pello",66.7817,23.9672,,2013-03-30,snow,23
+523,"Tornionjoki, Pello",66.7817,23.9672,,2016-04-10,snow,0
+524,Jerisjärvi Kutuniva W 67:7,67.9486,24.0106,Törmäslommol,1989-12-20,snow,6
+524,Jerisjärvi Kutuniva W 67:7,67.9486,24.0106,Törmäslommol,1991-03-30,snow,20
+524,Jerisjärvi Kutuniva W 67:7,67.9486,24.0106,Törmäslommol,1992-11-20,cm,29
+524,Jerisjärvi Kutuniva W 67:7,67.9486,24.0106,Törmäslommol,1995-02-20,cm,61
+524,Jerisjärvi Kutuniva W 67:7,67.9486,24.0106,Törmäslommol,1997-11-20,snow,6
+527,Kilpisjärvi,69.0506,20.7878,Kilpisjärvi - Alajärvi,1986-01-15,cm,57
+527,Kilpisjärvi,69.0506,20.7878,Kilpisjärvi - Alajärvi,1987-12-30,cm,51
+527,Kilpisjärvi,69.0506,20.7878,Kilpisjärvi - Alajärvi,1988-01-30,snow,34
+527,Kilpisjärvi,69.0506,20.7878,Kilpisjärvi - Alajärvi,2002-02-28,snow,31
+527,Kilpisjärvi,69.0506,20.7878,Kilpisjärvi - Alajärvi,2014-11-27,snow,1
+527,Kilpisjärvi,69.0506,20.7878,Kilpisjärvi - Alajärvi,2023-03-02,cm,76
+527,Kilpisjärvi,69.0506,20.7878,Kilpisjärvi - Alajärvi,2023-04-09,snow,26
+528,"Kevojärvi, Utsjoki",69.7589,27.0156,Kevojärvi,1972-05-15,cm,85
+528,"Kevojärvi, Utsjoki",69.7589,27.0156,Kevojärvi,1983-10-26,cm,0
+528,"Kevojärvi, Utsjoki",69.7589,27.0156,Kevojärvi,1984-12-20,snow,12
+528,"Kevojärvi, Utsjoki",69.7589,27.0156,Kevojärvi,1986-12-30,cm,36
+528,"Kevojärvi, Utsjoki",69.7589,27.0156,Kevojärvi,1996-12-30,cm,36
+528,"Kevojärvi, Utsjoki",69.7589,27.0156,Kevojärvi,1999-04-20,cm,77
+528,"Kevojärvi, Utsjoki",69.7589,27.0156,Kevojärvi,2009-02-28,cm,81
+528,"Kevojärvi, Utsjoki",69.7589,27.0156,Kevojärvi,2026-05-10,cm,49
+529,Pulmankijärvi,69.7264,27.9206,Puolbmakkeäsjavri,1996-04-20,cm,88
+531,"Inari, Nellim",68.8508,28.3092,Inarijärvi l. Anarjävri,1962-12-15,cm,31
+531,"Inari, Nellim",68.8508,28.3092,Inarijärvi l. Anarjävri,1982-04-20,cm,75
+531,"Inari, Nellim",68.8508,28.3092,Inarijärvi l. Anarjävri,1984-04-20,cm,74
+531,"Inari, Nellim",68.8508,28.3092,Inarijärvi l. Anarjävri,1984-12-10,cm,43
+531,"Inari, Nellim",68.8508,28.3092,Inarijärvi l. Anarjävri,1985-03-30,cm,83
+531,"Inari, Nellim",68.8508,28.3092,Inarijärvi l. Anarjävri,2020-12-20,cm,15
+531,"Inari, Nellim",68.8508,28.3092,Inarijärvi l. Anarjävri,2026-04-19,snow,0
+532,"Inari, Paksuvuono",68.8647,28.2736,Inarijärvi l. Anarjävri,1989-05-02,cm,56
+532,"Inari, Paksuvuono",68.8647,28.2736,Inarijärvi l. Anarjävri,1996-03-20,cm,86
+532,"Inari, Paksuvuono",68.8647,28.2736,Inarijärvi l. Anarjävri,1996-03-30,cm,87
+532,"Inari, Paksuvuono",68.8647,28.2736,Inarijärvi l. Anarjävri,2001-02-20,snow,30
+532,"Inari, Paksuvuono",68.8647,28.2736,Inarijärvi l. Anarjävri,2006-02-28,snow,13
+532,"Inari, Paksuvuono",68.8647,28.2736,Inarijärvi l. Anarjävri,2006-04-20,cm,58
+532,"Inari, Paksuvuono",68.8647,28.2736,Inarijärvi l. Anarjävri,2020-01-30,cm,46
+532,"Inari, Paksuvuono",68.8647,28.2736,Inarijärvi l. Anarjävri,2023-02-20,snow,19
+534,Äijihjävri Kirakkaköngäs W-As,68.8844,28.2967,Inarijärvi l. Anarjävri,1976-04-30,cm,36
+534,Äijihjävri Kirakkaköngäs W-As,68.8844,28.2967,Inarijärvi l. Anarjävri,1981-11-30,cm,13
+535,Muddusjävri Riutula W 71:7,68.9433,26.8128,Mutusjärvi,1991-02-20,snow,18
+536,Solojävri W 71:8,68.8889,26.9292,,1967-02-28,cm,76
+536,Solojävri W 71:8,68.8889,26.9292,,1972-03-30,cm,71
+536,Solojävri W 71:8,68.8889,26.9292,,1977-12-30,cm,32
+537,Rahajävri Kirakkaköngäs W 71:9,68.7833,27.4006,Inarijärvi l. Anarjävri,1971-11-30,cm,34
+537,Rahajävri Kirakkaköngäs W 71:9,68.7833,27.4006,Inarijärvi l. Anarjävri,1979-04-30,snow,10
+538,Oulankajoki Biol. Asema W 73:1,66.3689,29.3164,,1981-01-30,cm,64
+538,Oulankajoki Biol. Asema W 73:1,66.3689,29.3164,,1985-01-30,snow,28
+538,Oulankajoki Biol. Asema W 73:1,66.3689,29.3164,,1989-01-30,cm,60
+539,Kuusamojärvi Kaihlalaht W 74:2,65.8833,29.3639,Kuusamojärvi,1963-12-30,cm,44
+539,Kuusamojärvi Kaihlalaht W 74:2,65.8833,29.3639,Kuusamojärvi,1967-11-30,cm,17
+539,Kuusamojärvi Kaihlalaht W 74:2,65.8833,29.3639,Kuusamojärvi,1976-12-30,cm,42
+539,Kuusamojärvi Kaihlalaht W 74:2,65.8833,29.3639,Kuusamojärvi,1979-03-30,cm,45
+539,Kuusamojärvi Kaihlalaht W 74:2,65.8833,29.3639,Kuusamojärvi,1980-01-30,snow,21
+539,Kuusamojärvi Kaihlalaht W 74:2,65.8833,29.3639,Kuusamojärvi,1984-03-20,cm,71
+539,Kuusamojärvi Kaihlalaht W 74:2,65.8833,29.3639,Kuusamojärvi,1986-03-20,cm,65
+539,Kuusamojärvi Kaihlalaht W 74:2,65.8833,29.3639,Kuusamojärvi,1990-11-10,snow,6
+540,"Muojärvi, Kuusamo",65.9236,29.5497,Muojärvi-Kirpistö,2015-12-29,cm,29
+540,"Muojärvi, Kuusamo",65.9236,29.5497,Muojärvi-Kirpistö,2021-01-11,snow,12
+540,"Muojärvi, Kuusamo",65.9236,29.5497,Muojärvi-Kirpistö,2021-11-19,weak,0
+540,"Muojärvi, Kuusamo",65.9236,29.5497,Muojärvi-Kirpistö,2022-02-10,snow,31
+540,"Muojärvi, Kuusamo",65.9236,29.5497,Muojärvi-Kirpistö,2023-11-20,snow,4
+540,"Muojärvi, Kuusamo",65.9236,29.5497,Muojärvi-Kirpistö,2026-01-30,cm,42
+541,"Pitkäjärvi, Espoo",60.2481,24.7531,Pitkäjärvi,2017-01-20,cm,24
+541,"Pitkäjärvi, Espoo",60.2481,24.7531,Pitkäjärvi,2019-03-10,cm,41
+541,"Pitkäjärvi, Espoo",60.2481,24.7531,Pitkäjärvi,2026-01-30,cm,25
+543,"Hinjärvi, Narpes",62.685,21.3469,Hinjärv,1993-12-20,snow,0
+2584,"Hiidenvesi, Nummela",60.3564,24.2742,Hiidenvesi,2009-01-30,snow,14
+2585,"Oulujärvi, Paltaselkä",64.3208,27.7331,Oulujärvi (N43 122.20)x3,1999-12-10,cm,17
+2585,"Oulujärvi, Paltaselkä",64.3208,27.7331,Oulujärvi (N43 122.20)x3,2009-04-10,cm,53
+2585,"Oulujärvi, Paltaselkä",64.3208,27.7331,Oulujärvi (N43 122.20)x3,2020-12-25,cm,11
+2586,"Pesiöjärvi, Suomussalmi",64.9364,28.7239,Pesiöjärvi,2008-01-30,cm,50
+2586,"Pesiöjärvi, Suomussalmi",64.9364,28.7239,Pesiöjärvi,2010-12-20,snow,14
+2586,"Pesiöjärvi, Suomussalmi",64.9364,28.7239,Pesiöjärvi,2015-12-10,cm,0
+2586,"Pesiöjärvi, Suomussalmi",64.9364,28.7239,Pesiöjärvi,2020-05-02,snow,5
+2586,"Pesiöjärvi, Suomussalmi",64.9364,28.7239,Pesiöjärvi,2025-12-11,weak,0
+2587,Oijärvi,65.6175,25.9286,Oijärvi,2020-12-20,cm,19
+2647,Tuusulanjärvi,60.4158,25.0444,,2002-02-28,snow,16
+2647,Tuusulanjärvi,60.4158,25.0444,,2002-12-10,cm,25
+2647,Tuusulanjärvi,60.4158,25.0444,,2005-12-10,cm,9
+2647,Tuusulanjärvi,60.4158,25.0444,,2013-12-10,cm,14
+3060,"Petäjävesi, Karikkoselkä",62.2211,25.2372,,2003-01-20,snow,24
+3060,"Petäjävesi, Karikkoselkä",62.2211,25.2372,,2021-12-09,snow,5
+3368,Iso-Naakkima,62.1792,27.1419,,2013-01-22,cm,33
+3368,Iso-Naakkima,62.1792,27.1419,,2014-03-20,snow,2
+3368,Iso-Naakkima,62.1792,27.1419,,2014-03-20,cm,28
+3370,Korpijärvi,61.2847,27.1753,,2022-02-09,snow,14
+3371,Peruvesi,61.5122,26.5569,,2015-02-10,snow,20
+3371,Peruvesi,61.5122,26.5569,,2023-04-11,cm,41
+3373,Pyhävesi,61.4117,26.8267,,2023-01-10,snow,4
+3375,Hietanen,61.3089,26.6836,,2008-03-27,snow,25
+3377,Sääksjärvi,62.0522,27.9539,,2007-02-02,snow,22
+3377,Sääksjärvi,62.0522,27.9539,,2007-03-02,snow,19
+3411,"Koitere, Pohatanselkä",62.9622,30.8117,Koitere,2009-02-28,snow,27
+3526,"Nummijärvi, Kauhajoki",62.28,22.4342,Nummijärvi,2014-01-21,cm,25
+3526,"Nummijärvi, Kauhajoki",62.28,22.4342,Nummijärvi,2019-02-21,snow,1
+3721,Lokka,67.8239,27.7225,Lokan tekojärvi,2025-02-20,cm,59

@@ -1,0 +1,13 @@
+{
+  "country": "FI",
+  "source": "Finnish Meteorological Institute, open data: daily snow depth at weather and rain stations, daily snow maps in 10 km squares; Finnish Environment Institute (Syke): snow walks, water in the snow",
+  "url": "https://en.ilmatieteenlaitos.fi/open-data",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://en.ilmatieteenlaitos.fi/open-data-licence",
+  "attribution": "Finnish Meteorological Institute and Finnish Environment Institute (Syke), CC BY 4.0, processed",
+  "access": "Open, no key. Depth: WFS stored query fmi::observations::weather::daily::multipointcoverage, parameter snow (live: snow_aws). Maps: https://www.nic.funet.fi/index/geodata/ilmatiede/10km_daily_snow/. Snow walks: https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.1/odata/ (table LumiPiste)",
+  "period": "Depth 1892-2026; snow walks 1947-2026",
+  "measures": "Snow depth in centimetres, once a day. On snow walks, the weight of the snow as millimetres of water along a line through forest and field.",
+  "found_how": "Snow depth came along when Finland's rain was fetched from the same service. The snow walks were in the list of tables of the service that gives lake temperatures.",
+  "finding": "Fewer days with snow on the ground: about 4 fewer every ten years since 1960. Whether the snow of mid-March has become thinner is not settled."
+}
