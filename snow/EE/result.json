@@ -1,0 +1,194 @@
+{
+ "station_days": 264431,
+ "stations": 21,
+ "first": "1991-01-01",
+ "last": "2026-12-30",
+ "days_at_least_1cm": 64033,
+ "mid-March depth, cm": {
+  "years": "1991-2026",
+  "n_years": 36,
+  "places": 21,
+  "usual": 8.9,
+  "change_per_decade": -0.159,
+  "chance_percent": 75.58,
+  "shuffle_range_per_decade": [
+   -1.71,
+   1.64
+  ]
+ },
+ "snow days at least 1 cm, October to May": {
+  "years": "1992-2026",
+  "n_years": 35,
+  "places": 21,
+  "usual": 89.5,
+  "change_per_decade": -4.47,
+  "chance_percent": 42.8,
+  "shuffle_range_per_decade": [
+   -9.1,
+   9.11
+  ]
+ },
+ "snow days at least 10 cm, October to May": {
+  "years": "1992-2026",
+  "n_years": 35,
+  "places": 21,
+  "usual": 42.5,
+  "change_per_decade": 0.675,
+  "chance_percent": 89.26,
+  "shuffle_range_per_decade": [
+   -5.56,
+   7.05
+  ]
+ },
+ "snow days at least 20 cm, October to May": {
+  "years": "1992-2026",
+  "n_years": 35,
+  "places": 21,
+  "usual": 19.1,
+  "change_per_decade": 1.362,
+  "chance_percent": 25.87,
+  "shuffle_range_per_decade": [
+   -2.0,
+   2.65
+  ]
+ },
+ "mid-January depth, cm": {
+  "years": "1991-2026",
+  "n_years": 36,
+  "places": 21,
+  "usual": 8.6,
+  "change_per_decade": 1.288,
+  "chance_percent": 22.14,
+  "shuffle_range_per_decade": [
+   -2.06,
+   1.67
+  ]
+ },
+ "mid-February depth, cm": {
+  "years": "1991-2026",
+  "n_years": 36,
+  "places": 21,
+  "usual": 11.3,
+  "change_per_decade": 0.534,
+  "chance_percent": 70.13,
+  "shuffle_range_per_decade": [
+   -2.34,
+   1.96
+  ]
+ },
+ "mid-April depth, cm": {
+  "years": "1991-2026",
+  "n_years": 36,
+  "places": 21,
+  "usual": 0.5,
+  "change_per_decade": -0.012,
+  "chance_percent": 29.47,
+  "shuffle_range_per_decade": [
+   -0.05,
+   0.03
+  ]
+ },
+ "mid-March depth, west of 25.5E (described)": {
+  "years": "1991-2026",
+  "n_years": 36,
+  "places": 11,
+  "usual": 6.9,
+  "change_per_decade": -0.129,
+  "chance_percent": 64.67,
+  "shuffle_range_per_decade": [
+   -1.06,
+   0.99
+  ]
+ },
+ "mid-March depth, east of 25.5E (described)": {
+  "years": "1991-2026",
+  "n_years": 36,
+  "places": 10,
+  "usual": 11.0,
+  "change_per_decade": -0.11,
+  "chance_percent": 87.28,
+  "shuffle_range_per_decade": [
+   -2.57,
+   2.0
+  ]
+ },
+ "mid-March depth, without Narva and Pärnu (described)": {
+  "years": "1991-2026",
+  "n_years": 36,
+  "places": 19,
+  "usual": 9.0,
+  "change_per_decade": -0.128,
+  "chance_percent": 76.91,
+  "shuffle_range_per_decade": [
+   -1.69,
+   1.58
+  ]
+ },
+ "mid-March depth, cm, without the first ten years": {
+  "years": "2001-2026",
+  "n_years": 26,
+  "places": 21,
+  "usual": 8.9,
+  "change_per_decade": -2.064,
+  "chance_percent": 17.03,
+  "shuffle_range_per_decade": [
+   -3.35,
+   2.99
+  ]
+ },
+ "mid-March depth, cm, without the last ten years": {
+  "years": "1991-2016",
+  "n_years": 26,
+  "places": 21,
+  "usual": 8.9,
+  "change_per_decade": 3.626,
+  "chance_percent": 8.83,
+  "shuffle_range_per_decade": [
+   -3.98,
+   4.4
+  ]
+ },
+ "made up, change of 0 per decade: passes, percent": 6.5,
+ "made up, change of -2 per decade: passes, percent": 14.0,
+ "made up, change of -4 per decade: passes, percent": 29.0,
+ "year to year sd, cm": 11.37,
+ "memory": 0.33,
+ "yearly mid-March depth, cm": {
+  "1991": -8.1,
+  "1992": -8.6,
+  "1993": -3.4,
+  "1994": -6.0,
+  "1995": -8.9,
+  "1996": 23.5,
+  "1997": -8.4,
+  "1998": -5.4,
+  "1999": 11.5,
+  "2000": -3.9,
+  "2001": -5.7,
+  "2002": -8.8,
+  "2003": -3.4,
+  "2004": 1.9,
+  "2005": 9.4,
+  "2006": 14.7,
+  "2007": -8.1,
+  "2008": -8.2,
+  "2009": 6.3,
+  "2010": 35.8,
+  "2011": 27.3,
+  "2012": 6.2,
+  "2013": 18.5,
+  "2014": -6.4,
+  "2015": -9.1,
+  "2016": -0.4,
+  "2017": -8.7,
+  "2018": -1.0,
+  "2019": -6.8,
+  "2020": -8.9,
+  "2021": -4.7,
+  "2022": 1.4,
+  "2023": 2.7,
+  "2024": -8.7,
+  "2025": -8.5,
+  "2026": -9.0
+ }
+}
