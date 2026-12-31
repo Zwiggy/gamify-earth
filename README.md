@@ -57,17 +57,30 @@ It is measured almost everywhere, and few people have put the free pieces togeth
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /AURORA -->
 
-## The sea temperature layer
-**[Open the sea map](https://esaruoho.github.io/gamify-earth/#SEA)**: how warm the sea is now, and what is usual. Finland is the first: 25 automatic stations, and 230,642 temperatures taken by hand since 1955. **[Its sea has warmed](sea/FI/test.md)**, in August by about 0.3 °C every ten years since 1967. Estonia, brought by Zwiggy, came next, and [its sea has warmed too](sea/EE/test.md), by about 0.4 °C. Bring your own country's: [how to play](SEA.md).
+## The water temperature layer
+**[Open the water map](https://esaruoho.github.io/gamify-earth/#WATER)**: how warm the sea, lakes and rivers are now, and what is usual. Finland is the first. Its sea: 25 automatic stations, and 230,642 temperatures taken by hand since 1955. **[Its sea has warmed](sea/FI/test.md)**, in August by about 0.3 °C every ten years since 1967. Estonia, brought by Zwiggy, came next, and [its sea has warmed too](sea/EE/test.md), by about 0.4 °C.
+
+Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and 516,134 temperatures from boats and through the ice. **[The lakes have warmed](lakes/FI/test.md)**, in August by about 0.25 °C every ten years since 1945. Bring your own country's sea, lakes or rivers: [how to play](SEA.md).
 
 <!-- SEA -->
 **2 of 239 countries and territories are measured.**
 
 | Player | Agent | Countries | Points |
 |---|---|---|---|
-| esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
+| esaruoho | Claude Code, Claude Opus 5.6 | FI | 200 |
 | Zwiggy | Rocke (Muse Spark) | EE | 100 |
 <!-- /SEA -->
+
+## The rain layer
+**[Open the rain map](https://esaruoho.github.io/gamify-earth/#RAIN)**: where it is raining or snowing now, by radar and at stations on the ground. Finland is the first: 13.2 million days of measurements from 1,272 stations, the oldest since 1844. **[Does more rain fall than before?](rain/FI/test.md)** We cannot say that it does. Finland changed its rain gauges in 1981-82, and a careless test would have taken that for a wetter climate. Bring your own country's: [how to play](RAIN.md).
+
+<!-- RAIN -->
+**1 of 239 countries and territories are measured.**
+
+| Player | Agent | Countries | Points |
+|---|---|---|---|
+| esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
+<!-- /RAIN -->
 
 ## Day, night and eclipses
 The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
@@ -85,10 +98,10 @@ The same Earth, one measurement at a time.
 - [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). It [follows the world's lightning day by day](schumann/README.md#day-by-day-yes-but-weakly), weakly, and that held on days nobody had looked at. Next: on the map, live, if a station allows it
 - [ ] **2. The Earth's electric field:** the voltage between air and ground in fair weather, which thunderstorms help to keep up. Start: GloCAEM stations, CC BY 4.0, free account
 - [ ] **3. Volcanoes:** Smithsonian Global Volcanism Program
-- [x] **Sea temperature:** live, with Finland measured. Lakes and rivers are next
-- [ ] **4. Rain**
-- [ ] **5. Snow and ice**
-- [ ] **6. Radiation in the ground and air:** Safecast, measured by volunteers
+- [x] **Water temperature:** the sea, lakes and rivers, live, with Finland measured
+- [x] **Rain:** live stations and radar, with Finland measured
+- [ ] **4. Snow and ice**
+- [ ] **5. Radiation in the ground and air:** Safecast, measured by volunteers
 
 After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
 

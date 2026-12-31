@@ -1,0 +1,14 @@
+{
+  "country": "FI",
+  "source": "Finnish Meteorological Institute, open data: daily precipitation at weather and rain stations; monthly precipitation maps in 10 km squares; rain radar",
+  "url": "https://en.ilmatieteenlaitos.fi/open-data",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://en.ilmatieteenlaitos.fi/open-data-licence",
+  "attribution": "Finnish Meteorological Institute, CC BY 4.0, processed",
+  "access": "Open, no key. Stations: WFS stored query fmi::observations::weather::daily::multipointcoverage, parameter rrday. Maps: https://www.nic.funet.fi/index/geodata/ilmatiede/. Radar: https://openwms.fmi.fi/geoserver/Radar/wms",
+  "period": "1844-2026",
+  "measures": "Rain and melted snow in a gauge, in millimetres, once a day (from 8 in the morning to 8 the next day in winter time).",
+  "found_how": "The same open service that gives Finland's lightning and sea temperatures. It was asked for July 1844, 1900, 1909 and so on until it stopped answering: Helsinki has readings from July 1844.",
+  "finding": "No clear change in summer rain since 1909, comparing only years measured with the same type of gauge.",
+  "years_note": "Finland got new rain gauges in 1981-82 that catch more, so compare only bars on the same side of the gap."
+}

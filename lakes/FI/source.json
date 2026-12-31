@@ -1,0 +1,13 @@
+{
+  "country": "FI",
+  "source": "Finnish Environment Institute (Syke): surface water temperatures read every day at 78 places on lakes and rivers (hydrology service), and water samples taken from boats and through ice (VESLA, with the ELY Centres)",
+  "url": "https://www.syke.fi/en/environmental-data",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://www.syke.fi/en/environmental-data/use-license-and-responsibilities",
+  "attribution": "Finnish Environment Institute (Syke) and ELY Centres, hydrology service and VESLA, CC BY 4.0, processed",
+  "access": "Open, no key. OData: https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.1/odata/ (table LampoPintavesi) and https://rajapinnat.ymparisto.fi/api/vesla/2.0/odata/",
+  "period": "Every day 1916-2026; from boats 1949-2026",
+  "measures": "The temperature of the water at the surface: once a day by the shore, and now and then from a boat or through the ice, in the top metre.",
+  "found_how": "While looking for sea temperatures, Syke's open interfaces were tried by name. The hydrology service listed a table of surface water temperatures with 509,797 readings, the first from Saimaa on 30 April 1916.",
+  "finding": "The lakes have warmed: in August by about 0.25 °C every ten years since 1945."
+}

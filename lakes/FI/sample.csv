@@ -1,0 +1,991 @@
+id,name,lat,lon,time,depth_m,temp_c,source
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1916-04-30,,1.0,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1921-07-25,,13.0,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1926-08-02,,19.0,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1930-07-10,,19.0,daily place
+1677,Anjala,60.6981,26.8206,1932-11-20,,1.0,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1934-08-24,,18.0,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1935-09-16,,11.0,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1936-08-30,,16.0,daily place
+1677,Anjala,60.6981,26.8206,1937-08-02,,21.0,daily place
+1678,Klåsarö,60.5303,26.5275,1938-06-14,,16.0,daily place
+1678,Klåsarö,60.5303,26.5275,1939-01-31,,0.3,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1939-10-10,,4.0,daily place
+1678,Klåsarö,60.5303,26.5275,1940-07-29,,20.0,daily place
+1670,Äänekoski,62.5981,25.7389,1941-05-26,,4.5,daily place
+1678,Klåsarö,60.5303,26.5275,1942-01-24,,0.2,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1942-10-09,,8.0,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1943-07-17,,17.0,daily place
+1670,Äänekoski,62.5981,25.7389,1944-05-25,,4.0,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1945-01-07,,0.3,daily place
+1670,Äänekoski,62.5981,25.7389,1945-06-15,,12.0,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1945-10-21,,1.4,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1946-03-30,,0.7,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1946-08-11,,17.6,daily place
+1678,Klåsarö,60.5303,26.5275,1946-12-26,,0.2,daily place
+1677,Anjala,60.6981,26.8206,1947-06-11,,14.0,daily place
+1677,Anjala,60.6981,26.8206,1947-10-17,,7.5,daily place
+1670,Äänekoski,62.5981,25.7389,1948-03-27,,1.0,daily place
+1677,Anjala,60.6981,26.8206,1948-08-03,,20.0,daily place
+1670,Äänekoski,62.5981,25.7389,1948-12-15,,0.5,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1949-05-28,,8.3,daily place
+1658,"Pielinen, Nurmes",63.5414,29.1347,1949-10-03,,8.3,daily place
+1670,Äänekoski,62.5981,25.7389,1950-03-16,,0.5,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1950-07-23,,18.9,daily place
+1716,"Inari, Nellim",68.8492,28.3047,1950-11-13,,0.2,daily place
+1678,Klåsarö,60.5303,26.5275,1951-04-22,,1.0,daily place
+1670,Äänekoski,62.5981,25.7389,1951-10-10,,10.5,daily place
+1678,Klåsarö,60.5303,26.5275,1952-03-29,,0.2,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1952-09-16,,11.8,daily place
+1678,Klåsarö,60.5303,26.5275,1953-03-19,,0.2,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1953-09-08,,15.2,daily place
+1677,Anjala,60.6981,26.8206,1954-03-11,,0.2,daily place
+1677,Anjala,60.6981,26.8206,1954-09-04,,17.0,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1955-02-26,,0.3,daily place
+1716,"Inari, Nellim",68.8492,28.3047,1955-08-15,,14.4,daily place
+1678,Klåsarö,60.5303,26.5275,1956-02-15,,0.1,daily place
+1678,Klåsarö,60.5303,26.5275,1956-08-12,,16.2,daily place
+1716,"Inari, Nellim",68.8492,28.3047,1957-02-01,,0.3,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1957-07-26,,21.0,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1958-01-21,,0.4,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1958-07-24,,14.5,daily place
+1659,Pamilo,62.8006,30.4319,1959-01-14,,0.3,daily place
+1659,Pamilo,62.8006,30.4319,1959-07-01,,16.3,daily place
+1678,Klåsarö,60.5303,26.5275,1959-12-06,,0.2,daily place
+1716,"Inari, Nellim",68.8492,28.3047,1960-05-24,,7.3,daily place
+1678,Klåsarö,60.5303,26.5275,1960-10-06,,9.4,daily place
+1714,Kirakkaköngäs,68.7803,27.4042,1961-02-01,,1.1,daily place
+1682,Åkerfors,60.1494,23.8369,1961-04-21,,3.8,daily place
+1693,Sallila,61.0258,22.7033,1961-06-19,,19.6,daily place
+1705,Oijärvi,65.6217,25.9342,1961-08-10,,18.0,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1961-10-01,,11.8,daily place
+1696,"Lappajärvi, Halkosaari",63.2603,23.6356,1961-11-22,,2.8,daily place
+1690,Kyrösjärvi,61.6675,23.1925,1962-02-06,,0.5,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1962-04-24,,3.2,daily place
+1695,Uusikaarlepyy,63.525,22.5325,1962-06-17,,15.8,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1962-08-02,,16.0,daily place
+1659,Pamilo,62.8006,30.4319,1962-09-19,,9.9,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1962-11-10,,4.5,daily place
+1668,Tainionkoski,61.2103,28.7867,1963-01-22,,0.5,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1963-04-18,,0.8,daily place
+1677,Anjala,60.6981,26.8206,1963-06-12,,16.5,daily place
+1670,Äänekoski,62.5981,25.7389,1963-07-30,,18.0,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1963-09-16,,15.8,daily place
+1678,Klåsarö,60.5303,26.5275,1963-11-06,,4.2,daily place
+1693,Sallila,61.0258,22.7033,1964-01-25,,1.0,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1964-04-21,,0.2,daily place
+1677,Anjala,60.6981,26.8206,1964-06-19,,17.5,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,1964-08-07,,17.7,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,1964-09-25,,6.0,daily place
+1668,Tainionkoski,61.2103,28.7867,1964-11-19,,3.0,daily place
+1678,Klåsarö,60.5303,26.5275,1965-02-17,,0.3,daily place
+1696,"Lappajärvi, Halkosaari",63.2603,23.6356,1965-05-06,,2.9,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1965-06-21,,15.2,daily place
+1670,Äänekoski,62.5981,25.7389,1965-08-05,,15.8,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1965-09-17,,12.6,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1965-11-08,,2.8,daily place
+1679,Kuuskoski,60.515,26.4739,1966-01-26,,0.1,daily place
+1659,Pamilo,62.8006,30.4319,1966-04-22,,0.5,daily place
+1682,Åkerfors,60.1494,23.8369,1966-06-13,,14.2,daily place
+1695,Uusikaarlepyy,63.525,22.5325,1966-07-28,,21.3,daily place
+1679,Kuuskoski,60.515,26.4739,1966-09-12,,13.4,daily place
+1668,Tainionkoski,61.2103,28.7867,1966-10-30,,5.1,daily place
+1677,Anjala,60.6981,26.8206,1967-01-07,,0.1,daily place
+1679,Kuuskoski,60.515,26.4739,1967-03-30,,0.1,daily place
+1714,Kirakkaköngäs,68.7803,27.4042,1967-05-28,,4.3,daily place
+1714,Kirakkaköngäs,68.7803,27.4042,1967-07-09,,11.0,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1967-08-22,,17.2,daily place
+1692,Äetsä,61.2789,22.6997,1967-10-03,,11.6,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1967-11-25,,1.6,daily place
+1668,Tainionkoski,61.2103,28.7867,1968-02-09,,0.8,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1968-04-25,,3.9,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1968-06-15,,17.3,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,1968-07-25,,16.0,daily place
+1711,"Kevojärvi, Kevoniemi",69.7558,27.0075,1968-09-03,,10.1,daily place
+1690,Kyrösjärvi,61.6675,23.1925,1968-10-15,,6.0,daily place
+1682,Åkerfors,60.1494,23.8369,1968-12-22,,0.4,daily place
+1690,Kyrösjärvi,61.6675,23.1925,1969-03-21,,0.5,daily place
+1696,"Lappajärvi, Halkosaari",63.2603,23.6356,1969-05-24,,7.8,daily place
+1705,Oijärvi,65.6217,25.9342,1969-07-05,,17.3,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1969-08-15,,18.9,daily place
+1668,Tainionkoski,61.2103,28.7867,1969-09-24,,11.6,daily place
+1678,Klåsarö,60.5303,26.5275,1969-11-09,,0.9,daily place
+1678,Klåsarö,60.5303,26.5275,1970-01-23,,0.2,daily place
+1677,Anjala,60.6981,26.8206,1970-04-20,,1.1,daily place
+1677,Anjala,60.6981,26.8206,1970-06-07,,14.9,daily place
+1717,Oulankajoki,66.3689,29.3153,1970-07-09,,18.6,daily place
+1677,Anjala,60.6981,26.8206,1970-08-10,,19.1,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1970-09-09,,11.6,daily place
+1679,Kuuskoski,60.515,26.4739,1970-10-08,,6.9,daily place
+1693,Sallila,61.0258,22.7033,1970-11-21,,2.8,daily place
+1714,Kirakkaköngäs,68.7803,27.4042,1971-01-27,,1.2,daily place
+1679,Kuuskoski,60.515,26.4739,1971-04-02,,0.1,daily place
+1688,Visuvesi,62.1172,23.9281,1971-05-22,,8.2,daily place
+1698,Länkelä,64.7669,24.8789,1971-06-20,,15.7,daily place
+1710,Onnelansuvanto,69.9125,27.0286,1971-07-17,,13.4,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,1971-08-13,,14.6,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1971-09-09,,12.8,daily place
+1706,Kuivajoki,65.6183,25.2947,1971-10-05,,2.4,daily place
+1695,Uusikaarlepyy,63.525,22.5325,1971-11-07,,0.4,daily place
+1679,Kuuskoski,60.515,26.4739,1971-12-31,,0.1,daily place
+1714,Kirakkaköngäs,68.7803,27.4042,1972-03-04,,1.1,daily place
+1677,Anjala,60.6981,26.8206,1972-05-02,,2.9,daily place
+1666,Puumala,61.5192,28.1814,1972-06-07,,10.4,daily place
+1670,Äänekoski,62.5981,25.7389,1972-07-03,,22.8,daily place
+1666,Puumala,61.5192,28.1814,1972-07-28,,18.6,daily place
+1666,Puumala,61.5192,28.1814,1972-08-22,,18.8,daily place
+1695,Uusikaarlepyy,63.525,22.5325,1972-09-15,,13.2,daily place
+1679,Kuuskoski,60.515,26.4739,1972-10-11,,8.5,daily place
+1692,Äetsä,61.2789,22.6997,1972-11-12,,3.4,daily place
+1691,Hartolankoski,61.3283,22.8497,1973-01-01,,0.7,daily place
+1678,Klåsarö,60.5303,26.5275,1973-03-01,,0.2,daily place
+1676,Kuusankoski,60.9069,26.6517,1973-04-25,,4.0,daily place
+1692,Äetsä,61.2789,22.6997,1973-05-28,,12.2,daily place
+1671,Koivujoki,63.3853,26.4197,1973-06-23,,19.9,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,1973-07-18,,22.5,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,1973-08-13,,18.4,daily place
+1705,Oijärvi,65.6217,25.9342,1973-09-06,,10.4,daily place
+1677,Anjala,60.6981,26.8206,1973-10-01,,7.9,daily place
+1677,Anjala,60.6981,26.8206,1973-11-04,,2.6,daily place
+1693,Sallila,61.0258,22.7033,1973-12-24,,2.6,daily place
+1704,Raasakka,65.3344,25.415,1974-02-18,,0.2,daily place
+1670,Äänekoski,62.5981,25.7389,1974-04-14,,1.9,daily place
+1678,Klåsarö,60.5303,26.5275,1974-05-25,,10.8,daily place
+1700,"Oulujärvi, Manamansalo",64.4019,27.1692,1974-06-20,,22.1,daily place
+1692,Äetsä,61.2789,22.6997,1974-07-15,,17.8,daily place
+1659,Pamilo,62.8006,30.4319,1974-08-09,,17.0,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,1974-09-02,,18.0,daily place
+1696,"Lappajärvi, Halkosaari",63.2603,23.6356,1974-09-26,,10.8,daily place
+1707,Isohaara,65.7897,24.5569,1974-10-22,,2.4,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1974-11-24,,0.3,daily place
+1673,"Jääsjärvi, Hartola",61.5661,26.0497,1975-01-05,,0.2,daily place
+1684,Pappilankoski,61.2031,21.7583,1975-03-06,,1.4,daily place
+1714,Kirakkaköngäs,68.7803,27.4042,1975-04-29,,2.4,daily place
+1676,Kuusankoski,60.9069,26.6517,1975-05-30,,10.4,daily place
+1690,Kyrösjärvi,61.6675,23.1925,1975-06-24,,15.0,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,1975-07-19,,12.6,daily place
+1692,Äetsä,61.2789,22.6997,1975-08-14,,19.6,daily place
+1679,Kuuskoski,60.515,26.4739,1975-09-09,,15.5,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,1975-10-05,,9.4,daily place
+1676,Kuusankoski,60.9069,26.6517,1975-11-03,,2.2,daily place
+1680,Pyhäjärvi,60.7069,26.0136,1975-12-16,,3.0,daily place
+1707,Isohaara,65.7897,24.5569,1976-02-10,,0.2,daily place
+1678,Klåsarö,60.5303,26.5275,1976-04-08,,0.3,daily place
+1668,Tainionkoski,61.2103,28.7867,1976-05-20,,7.0,daily place
+1717,Oulankajoki,66.3689,29.3153,1976-06-13,,10.5,daily place
+1673,"Jääsjärvi, Hartola",61.5661,26.0497,1976-07-08,,16.1,daily place
+1676,Kuusankoski,60.9069,26.6517,1976-08-02,,17.6,daily place
+1678,Klåsarö,60.5303,26.5275,1976-08-26,,17.2,daily place
+1696,"Lappajärvi, Halkosaari",63.2603,23.6356,1976-09-19,,9.6,daily place
+1679,Kuuskoski,60.515,26.4739,1976-10-16,,3.8,daily place
+1684,Pappilankoski,61.2031,21.7583,1976-11-27,,0.2,daily place
+1695,Uusikaarlepyy,63.525,22.5325,1977-01-20,,0.2,daily place
+1668,Tainionkoski,61.2103,28.7867,1977-03-23,,1.0,daily place
+1693,Sallila,61.0258,22.7033,1977-05-13,,6.0,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1977-06-10,,11.8,daily place
+1695,Uusikaarlepyy,63.525,22.5325,1977-07-04,,18.8,daily place
+1671,Koivujoki,63.3853,26.4197,1977-07-29,,16.4,daily place
+1666,Puumala,61.5192,28.1814,1977-08-23,,16.4,daily place
+1711,"Kevojärvi, Kevoniemi",69.7558,27.0075,1977-09-16,,8.0,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1977-10-13,,6.3,daily place
+1658,"Pielinen, Nurmes",63.5414,29.1347,1977-11-15,,2.2,daily place
+1714,Kirakkaköngäs,68.7803,27.4042,1978-01-04,,1.3,daily place
+1668,Tainionkoski,61.2103,28.7867,1978-03-08,,0.7,daily place
+1692,Äetsä,61.2789,22.6997,1978-05-03,,4.3,daily place
+1666,Puumala,61.5192,28.1814,1978-06-06,,11.2,daily place
+1690,Kyrösjärvi,61.6675,23.1925,1978-07-01,,17.0,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1978-07-27,,19.6,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1978-08-22,,12.5,daily place
+1658,"Pielinen, Nurmes",63.5414,29.1347,1978-09-17,,11.6,daily place
+1692,Äetsä,61.2789,22.6997,1978-10-13,,7.0,daily place
+1690,Kyrösjärvi,61.6675,23.1925,1978-11-19,,3.5,daily place
+1693,Sallila,61.0258,22.7033,1979-01-14,,2.2,daily place
+1691,Hartolankoski,61.3283,22.8497,1979-03-16,,0.3,daily place
+1666,Puumala,61.5192,28.1814,1979-05-08,,2.2,daily place
+1678,Klåsarö,60.5303,26.5275,1979-06-06,,18.1,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1979-07-01,,16.6,daily place
+1717,Oulankajoki,66.3689,29.3153,1979-07-25,,17.3,daily place
+1706,Kuivajoki,65.6183,25.2947,1979-08-19,,18.4,daily place
+1679,Kuuskoski,60.515,26.4739,1979-09-13,,14.1,daily place
+1678,Klåsarö,60.5303,26.5275,1979-10-09,,7.4,daily place
+1670,Äänekoski,62.5981,25.7389,1979-11-14,,2.2,daily place
+1690,Kyrösjärvi,61.6675,23.1925,1980-01-01,,0.5,daily place
+1684,Pappilankoski,61.2031,21.7583,1980-03-06,,0.2,daily place
+1692,Äetsä,61.2789,22.6997,1980-04-30,,6.1,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1980-06-01,,12.8,daily place
+1705,Oijärvi,65.6217,25.9342,1980-06-25,,20.2,daily place
+1659,Pamilo,62.8006,30.4319,1980-07-20,,13.0,daily place
+1696,"Lappajärvi, Halkosaari",63.2603,23.6356,1980-08-13,,17.6,daily place
+1680,Pyhäjärvi,60.7069,26.0136,1980-09-07,,15.6,daily place
+1704,Raasakka,65.3344,25.415,1980-10-01,,8.6,daily place
+1693,Sallila,61.0258,22.7033,1980-10-28,,4.5,daily place
+1704,Raasakka,65.3344,25.415,1980-12-15,,0.2,daily place
+1670,Äänekoski,62.5981,25.7389,1981-04-12,,1.7,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1981-06-17,,10.5,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1981-07-29,,20.0,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,1981-09-10,,11.3,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,1981-10-31,,3.7,daily place
+1676,Kuusankoski,60.9069,26.6517,1982-03-02,,0.2,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,1982-05-27,,2.5,daily place
+1666,Puumala,61.5192,28.1814,1982-07-10,,14.4,daily place
+1657,Roukkajankoski,63.6439,29.0969,1982-08-23,,14.0,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,1982-10-08,,9.2,daily place
+1673,"Jääsjärvi, Hartola",61.5661,26.0497,1982-12-13,,0.1,daily place
+1678,Klåsarö,60.5303,26.5275,1983-02-19,,0.1,daily place
+1689,Kolho,62.1297,24.5108,1983-05-17,,10.2,daily place
+1716,"Inari, Nellim",68.8492,28.3047,1983-06-23,,9.0,daily place
+1717,Oulankajoki,66.3689,29.3153,1983-07-30,,16.8,daily place
+1658,"Pielinen, Nurmes",63.5414,29.1347,1983-09-07,,13.5,daily place
+1716,"Inari, Nellim",68.8492,28.3047,1983-10-12,,3.2,daily place
+1688,Visuvesi,62.1172,23.9281,1984-02-04,,0.9,daily place
+1666,Puumala,61.5192,28.1814,1984-05-21,,7.4,daily place
+1711,"Kevojärvi, Kevoniemi",69.7558,27.0075,1984-06-20,,11.7,daily place
+1666,Puumala,61.5192,28.1814,1984-07-19,,17.4,daily place
+1666,Puumala,61.5192,28.1814,1984-08-16,,18.6,daily place
+1689,Kolho,62.1297,24.5108,1984-09-13,,11.2,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1984-10-13,,8.9,daily place
+1677,Anjala,60.6981,26.8206,1984-11-25,,3.0,daily place
+1671,Koivujoki,63.3853,26.4197,1985-05-11,,2.8,daily place
+1666,Puumala,61.5192,28.1814,1985-06-14,,9.3,daily place
+1689,Kolho,62.1297,24.5108,1985-07-12,,18.4,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1985-08-11,,19.7,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1985-09-10,,15.1,daily place
+1697,Lestijoki,63.5833,24.72,1985-10-09,,7.8,daily place
+1697,Lestijoki,63.5833,24.72,1985-11-18,,0.0,daily place
+1706,Kuivajoki,65.6183,25.2947,1986-05-29,,5.5,daily place
+1675,"Päijänne, Kalkkinen",61.2858,25.5772,1986-06-29,,15.4,daily place
+1681,Tuusulanjärvi,60.4544,25.0806,1986-07-28,,21.8,daily place
+1711,"Kevojärvi, Kevoniemi",69.7558,27.0075,1986-08-24,,10.3,daily place
+1717,Oulankajoki,66.3689,29.3153,1986-09-20,,6.4,daily place
+1670,Äänekoski,62.5981,25.7389,1986-10-20,,5.6,daily place
+1666,Puumala,61.5192,28.1814,1986-11-29,,4.2,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,1987-05-11,,4.2,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,1987-06-12,,12.7,daily place
+1700,"Oulujärvi, Manamansalo",64.4019,27.1692,1987-07-09,,16.8,daily place
+1681,Tuusulanjärvi,60.4544,25.0806,1987-08-05,,17.2,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,1987-09-01,,12.9,daily place
+1677,Anjala,60.6981,26.8206,1987-09-28,,10.7,daily place
+1698,Länkelä,64.7669,24.8789,1987-11-04,,2.7,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1988-05-21,,6.0,daily place
+1681,Tuusulanjärvi,60.4544,25.0806,1988-06-20,,17.8,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,1988-07-19,,25.1,daily place
+1688,Visuvesi,62.1172,23.9281,1988-08-17,,16.2,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,1988-09-16,,13.6,daily place
+1702,Kiiminkijoki,65.1775,25.3608,1988-10-14,,4.5,daily place
+1680,Pyhäjärvi,60.7069,26.0136,1989-04-28,,3.3,daily place
+1700,"Oulujärvi, Manamansalo",64.4019,27.1692,1989-05-31,,13.1,daily place
+1702,Kiiminkijoki,65.1775,25.3608,1989-06-29,,20.7,daily place
+1697,Lestijoki,63.5833,24.72,1989-07-27,,20.0,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1989-08-31,,15.4,daily place
+1689,Kolho,62.1297,24.5108,1989-09-29,,9.8,daily place
+1690,Kyrösjärvi,61.6675,23.1925,1989-11-06,,5.5,daily place
+1675,"Päijänne, Kalkkinen",61.2858,25.5772,1990-04-16,,2.5,daily place
+1717,Oulankajoki,66.3689,29.3153,1990-05-25,,5.9,daily place
+1686,Jalantijärvi,61.1461,23.795,1990-06-24,,19.4,daily place
+1717,Oulankajoki,66.3689,29.3153,1990-07-24,,16.0,daily place
+1663,"Kaavinjärvi, Kaavinkoski",62.8886,28.6342,1990-08-23,,16.2,daily place
+1665,Savonlinna,61.8706,28.9028,1990-09-21,,12.7,daily place
+1662,Suuri-Pieksä,63.0894,27.9472,1990-10-22,,6.4,daily place
+1670,Äänekoski,62.5981,25.7389,1991-01-28,,1.8,daily place
+1657,Roukkajankoski,63.6439,29.0969,1991-05-22,,7.8,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1991-07-02,,17.0,daily place
+1700,"Oulujärvi, Manamansalo",64.4019,27.1692,1991-08-06,,19.0,daily place
+1716,"Inari, Nellim",68.8492,28.3047,1991-09-10,,7.5,daily place
+1677,Anjala,60.6981,26.8206,1991-10-17,,9.9,daily place
+1670,Äänekoski,62.5981,25.7389,1991-12-25,,1.5,daily place
+1658,"Pielinen, Nurmes",63.5414,29.1347,1992-05-16,,3.3,daily place
+1666,Puumala,61.5192,28.1814,1992-06-17,,12.6,daily place
+1716,"Inari, Nellim",68.8492,28.3047,1992-07-17,,15.4,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,1992-08-18,,15.4,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1992-09-19,,16.0,daily place
+1670,Äänekoski,62.5981,25.7389,1992-11-03,,1.6,daily place
+1720,"Hinjärvi, Närpiö",62.6853,21.3511,1993-05-18,,13.1,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1993-06-23,,13.6,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1993-07-26,,18.5,daily place
+1716,"Inari, Nellim",68.8492,28.3047,1993-09-03,,10.4,daily place
+1681,Tuusulanjärvi,60.4544,25.0806,1993-10-13,,8.2,daily place
+1681,Tuusulanjärvi,60.4544,25.0806,1994-05-06,,9.4,daily place
+1700,"Oulujärvi, Manamansalo",64.4019,27.1692,1994-06-18,,14.8,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1994-07-26,,19.3,daily place
+1705,Oijärvi,65.6217,25.9342,1994-09-04,,11.0,daily place
+1673,"Jääsjärvi, Hartola",61.5661,26.0497,1994-10-16,,3.6,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1995-05-14,,6.7,daily place
+1707,Isohaara,65.7897,24.5569,1995-06-23,,17.2,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,1995-07-31,,20.6,daily place
+1707,Isohaara,65.7897,24.5569,1995-09-07,,14.0,daily place
+1700,"Oulujärvi, Manamansalo",64.4019,27.1692,1995-10-21,,3.9,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1996-06-06,,15.0,daily place
+1720,"Hinjärvi, Närpiö",62.6853,21.3511,1996-07-16,,10.7,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1996-08-22,,20.7,daily place
+1708,Kilpisjärvi,69.0492,20.7936,1996-10-02,,6.2,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,1996-11-12,,1.3,daily place
+1685,Säkylän Pyhäjärvi,61.1064,22.1747,1997-05-22,,10.1,daily place
+1720,"Hinjärvi, Närpiö",62.6853,21.3511,1997-07-01,,19.1,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,1997-08-08,,21.6,daily place
+1686,Jalantijärvi,61.1461,23.795,1997-09-14,,12.2,daily place
+1711,"Kevojärvi, Kevoniemi",69.7558,27.0075,1997-10-22,,2.1,daily place
+1673,"Jääsjärvi, Hartola",61.5661,26.0497,1998-06-04,,14.2,daily place
+1708,Kilpisjärvi,69.0492,20.7936,1998-07-12,,7.1,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,1998-08-17,,17.6,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,1998-09-23,,13.8,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,1998-11-03,,7.0,daily place
+1670,Äänekoski,62.5981,25.7389,1999-05-29,,10.0,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,1999-07-09,,19.6,daily place
+1675,"Päijänne, Kalkkinen",61.2858,25.5772,1999-08-17,,15.6,daily place
+1708,Kilpisjärvi,69.0492,20.7936,1999-09-27,,7.9,daily place
+1707,Isohaara,65.7897,24.5569,1999-11-20,,0.1,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,2000-06-07,,12.6,daily place
+1711,"Kevojärvi, Kevoniemi",69.7558,27.0075,2000-07-10,,12.5,daily place
+2609,"Unari, Sodankylä",67.1364,25.7456,2000-08-12,,17.1,daily place
+2602,"Ala-Rieveli, Heinola",61.3353,26.2044,2000-09-15,,14.0,daily place
+1705,Oijärvi,65.6217,25.9342,2000-10-20,,7.7,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,2000-12-07,,4.5,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,2001-06-03,,11.1,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,2001-07-07,,17.4,daily place
+1716,"Inari, Nellim",68.8492,28.3047,2001-08-10,,14.5,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,2001-09-14,,14.5,daily place
+2609,"Unari, Sodankylä",67.1364,25.7456,2001-10-19,,4.0,daily place
+1716,"Inari, Nellim",68.8492,28.3047,2002-05-22,,5.8,daily place
+1696,"Lappajärvi, Halkosaari",63.2603,23.6356,2002-06-25,,16.4,daily place
+1685,Säkylän Pyhäjärvi,61.1064,22.1747,2002-07-27,,20.1,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,2002-08-28,,19.7,daily place
+1717,Oulankajoki,66.3689,29.3153,2002-10-01,,5.2,daily place
+2603,"Kyyvesi, Haukivuori",62.0122,27.1956,2003-05-28,,13.2,daily place
+1700,"Oulujärvi, Manamansalo",64.4019,27.1692,2003-06-30,,15.3,daily place
+2648,Tuusulanjärvi,60.4142,25.0397,2003-07-30,,24.0,daily place
+2605,"Pääjärvi, Lammi",61.0517,25.13,2003-08-31,,15.3,daily place
+1694,"Näsijärvi, Kyrönlahti",61.7117,23.5547,2003-10-04,,9.9,daily place
+1717,Oulankajoki,66.3689,29.3153,2004-05-04,,0.1,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,2004-06-13,,13.5,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,2004-07-14,,19.0,daily place
+2606,"Kuivajärvi, Saari, Tammela",60.7817,23.8417,2004-08-12,,20.2,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,2004-09-11,,12.1,daily place
+1694,"Näsijärvi, Kyrönlahti",61.7117,23.5547,2004-10-12,,6.7,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,2005-05-08,,8.8,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,2005-06-16,,17.3,daily place
+2608,"Ounasjärvi, Enontekiö",68.3806,23.6153,2005-07-15,,14.6,daily place
+1658,"Pielinen, Nurmes",63.5414,29.1347,2005-08-14,,18.6,daily place
+1717,Oulankajoki,66.3689,29.3153,2005-09-12,,12.2,daily place
+2600,"Pääjärvi, Karstula",62.87,24.7794,2005-10-12,,9.8,daily place
+2602,"Ala-Rieveli, Heinola",61.3353,26.2044,2005-11-26,,3.4,daily place
+1699,"Nuasjärvi, Vuokatti",64.1631,28.2422,2006-06-09,,12.3,daily place
+2605,"Pääjärvi, Lammi",61.0517,25.13,2006-07-08,,20.1,daily place
+1720,"Hinjärvi, Närpiö",62.6853,21.3511,2006-08-08,,21.1,daily place
+2607,"Pesiöjärvi, Suomussalmi",64.9319,28.7503,2006-09-08,,15.0,daily place
+1708,Kilpisjärvi,69.0492,20.7936,2006-10-12,,6.1,daily place
+1694,"Näsijärvi, Kyrönlahti",61.7117,23.5547,2007-04-30,,6.6,daily place
+1720,"Hinjärvi, Närpiö",62.6853,21.3511,2007-06-09,,19.8,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,2007-07-11,,18.3,daily place
+1699,"Nuasjärvi, Vuokatti",64.1631,28.2422,2007-08-11,,20.4,daily place
+2601,"Konnevesi, etelä",62.6161,26.3528,2007-09-11,,13.1,daily place
+2603,"Kyyvesi, Haukivuori",62.0122,27.1956,2007-10-13,,6.5,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,2008-04-27,,4.2,daily place
+2607,"Pesiöjärvi, Suomussalmi",64.9319,28.7503,2008-06-08,,12.5,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,2008-07-10,,18.4,daily place
+1708,Kilpisjärvi,69.0492,20.7936,2008-08-09,,10.4,daily place
+2603,"Kyyvesi, Haukivuori",62.0122,27.1956,2008-09-08,,13.1,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,2008-10-10,,9.3,daily place
+3081,Lohjanjärvi,60.2231,23.8753,2008-11-14,,6.5,daily place
+1673,"Jääsjärvi, Hartola",61.5661,26.0497,2009-05-31,,16.8,daily place
+2601,"Konnevesi, etelä",62.6161,26.3528,2009-07-01,,20.1,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,2009-08-01,,22.0,daily place
+3094,"Päijänne, Päijätsalo",61.4675,25.59,2009-08-30,,17.4,daily place
+1673,"Jääsjärvi, Hartola",61.5661,26.0497,2009-09-29,,11.0,daily place
+2605,"Pääjärvi, Lammi",61.0517,25.13,2009-11-01,,4.8,daily place
+1705,Oijärvi,65.6217,25.9342,2010-05-18,,16.5,daily place
+2603,"Kyyvesi, Haukivuori",62.0122,27.1956,2010-06-18,,14.5,daily place
+1705,Oijärvi,65.6217,25.9342,2010-07-18,,18.2,daily place
+3094,"Päijänne, Päijätsalo",61.4675,25.59,2010-08-16,,21.0,daily place
+2601,"Konnevesi, etelä",62.6161,26.3528,2010-09-16,,13.3,daily place
+1664,"Haukivesi, Oravi",62.1128,28.6106,2010-10-17,,6.6,daily place
+2600,"Pääjärvi, Karstula",62.87,24.7794,2011-05-09,,7.2,daily place
+1720,"Hinjärvi, Närpiö",62.6853,21.3511,2011-06-11,,22.9,daily place
+2603,"Kyyvesi, Haukivuori",62.0122,27.1956,2011-07-11,,23.5,daily place
+1720,"Hinjärvi, Närpiö",62.6853,21.3511,2011-08-10,,16.5,daily place
+2606,"Kuivajärvi, Saari, Tammela",60.7817,23.8417,2011-09-08,,16.0,daily place
+1673,"Jääsjärvi, Hartola",61.5661,26.0497,2011-10-08,,10.6,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,2011-11-08,,6.4,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,2012-05-07,,4.4,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,2012-06-12,,14.9,daily place
+1705,Oijärvi,65.6217,25.9342,2012-07-11,,17.5,daily place
+2600,"Pääjärvi, Karstula",62.87,24.7794,2012-08-09,,17.7,daily place
+2609,"Unari, Sodankylä",67.1364,25.7456,2012-09-07,,11.7,daily place
+1708,Kilpisjärvi,69.0492,20.7936,2012-10-07,,6.3,daily place
+2600,"Pääjärvi, Karstula",62.87,24.7794,2012-11-12,,1.4,daily place
+2604,"Längelmävesi, Kaivanto",61.4178,24.1506,2013-05-29,,15.8,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,2013-06-28,,22.6,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,2013-07-27,,20.3,daily place
+1708,Kilpisjärvi,69.0492,20.7936,2013-08-25,,11.8,daily place
+3094,"Päijänne, Päijätsalo",61.4675,25.59,2013-09-23,,13.9,daily place
+3485,Nerosjärvi,61.2578,24.9414,2013-10-25,,5.9,daily place
+3081,Lohjanjärvi,60.2231,23.8753,2014-04-18,,4.9,daily place
+1699,"Nuasjärvi, Vuokatti",64.1631,28.2422,2014-05-30,,11.6,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,2014-06-29,,13.7,daily place
+3094,"Päijänne, Päijätsalo",61.4675,25.59,2014-07-28,,25.5,daily place
+1660,"Pielisjoki, Joensuu",62.5983,29.7706,2014-08-28,,17.1,daily place
+1705,Oijärvi,65.6217,25.9342,2014-09-26,,3.3,daily place
+1685,Säkylän Pyhäjärvi,61.1064,22.1747,2014-10-28,,7.1,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,2015-05-01,,7.3,daily place
+1658,"Pielinen, Nurmes",63.5414,29.1347,2015-06-09,,10.8,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,2015-07-09,,17.8,daily place
+1696,"Lappajärvi, Halkosaari",63.2603,23.6356,2015-08-08,,19.0,daily place
+1705,Oijärvi,65.6217,25.9342,2015-09-07,,12.6,daily place
+1711,"Kevojärvi, Kevoniemi",69.7558,27.0075,2015-10-08,,5.6,daily place
+1717,Oulankajoki,66.3689,29.3153,2015-11-10,,0.8,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,2016-05-21,,15.6,daily place
+1708,Kilpisjärvi,69.0492,20.7936,2016-06-21,,6.2,daily place
+2603,"Kyyvesi, Haukivuori",62.0122,27.1956,2016-07-21,,18.5,daily place
+2605,"Pääjärvi, Lammi",61.0517,25.13,2016-08-20,,16.2,daily place
+2606,"Kuivajärvi, Saari, Tammela",60.7817,23.8417,2016-09-19,,13.4,daily place
+2608,"Ounasjärvi, Enontekiö",68.3806,23.6153,2016-10-19,,4.3,daily place
+2606,"Kuivajärvi, Saari, Tammela",60.7817,23.8417,2017-05-21,,15.0,daily place
+2648,Tuusulanjärvi,60.4142,25.0397,2017-06-26,,16.7,daily place
+1664,"Haukivesi, Oravi",62.1128,28.6106,2017-07-27,,17.4,daily place
+1696,"Lappajärvi, Halkosaari",63.2603,23.6356,2017-08-26,,14.8,daily place
+1700,"Oulujärvi, Manamansalo",64.4019,27.1692,2017-09-25,,11.1,daily place
+2600,"Pääjärvi, Karstula",62.87,24.7794,2017-10-25,,4.0,daily place
+1699,"Nuasjärvi, Vuokatti",64.1631,28.2422,2018-05-27,,12.8,daily place
+3094,"Päijänne, Päijätsalo",61.4675,25.59,2018-06-26,,16.8,daily place
+1658,"Pielinen, Nurmes",63.5414,29.1347,2018-07-27,,24.7,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,2018-08-26,,16.8,daily place
+1708,Kilpisjärvi,69.0492,20.7936,2018-09-25,,8.1,daily place
+3081,Lohjanjärvi,60.2231,23.8753,2018-10-26,,8.2,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,2019-05-18,,9.5,daily place
+2603,"Kyyvesi, Haukivuori",62.0122,27.1956,2019-06-20,,19.2,daily place
+2605,"Pääjärvi, Lammi",61.0517,25.13,2019-07-20,,18.7,daily place
+2606,"Kuivajärvi, Saari, Tammela",60.7817,23.8417,2019-08-19,,18.0,daily place
+2608,"Ounasjärvi, Enontekiö",68.3806,23.6153,2019-09-18,,10.6,daily place
+1672,"Pielavesi, Säviä",63.1986,26.6731,2019-10-20,,4.4,daily place
+2606,"Kuivajärvi, Saari, Tammela",60.7817,23.8417,2020-05-12,,8.5,daily place
+2602,"Ala-Rieveli, Heinola",61.3353,26.2044,2020-06-18,,23.0,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,2020-07-19,,20.3,daily place
+1708,Kilpisjärvi,69.0492,20.7936,2020-08-18,,10.6,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,2020-09-17,,6.9,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,2020-10-18,,2.4,daily place
+2606,"Kuivajärvi, Saari, Tammela",60.7817,23.8417,2020-11-29,,2.0,daily place
+1700,"Oulujärvi, Manamansalo",64.4019,27.1692,2021-05-31,,11.6,daily place
+1687,"Kitusjärvi, Virrat",62.2772,24.0556,2021-07-02,,21.1,daily place
+1699,"Nuasjärvi, Vuokatti",64.1631,28.2422,2021-08-02,,19.2,daily place
+2602,"Ala-Rieveli, Heinola",61.3353,26.2044,2021-09-01,,15.1,daily place
+1711,"Kevojärvi, Kevoniemi",69.7558,27.0075,2021-10-02,,6.6,daily place
+1720,"Hinjärvi, Närpiö",62.6853,21.3511,2021-11-06,,5.6,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,2022-06-07,,12.3,daily place
+1720,"Hinjärvi, Närpiö",62.6853,21.3511,2022-07-08,,17.9,daily place
+2601,"Konnevesi, etelä",62.6161,26.3528,2022-08-07,,18.0,daily place
+2602,"Ala-Rieveli, Heinola",61.3353,26.2044,2022-09-06,,14.3,daily place
+1709,"Tornionjoki, Kukkolankoski",65.9775,24.0597,2022-10-07,,6.7,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,2022-11-12,,7.7,daily place
+2604,"Längelmävesi, Kaivanto",61.4178,24.1506,2023-06-06,,12.4,daily place
+2601,"Konnevesi, etelä",62.6161,26.3528,2023-07-08,,17.6,daily place
+1674,"Päijänne, Sysmä",61.4783,25.6308,2023-08-09,,21.1,daily place
+1664,"Haukivesi, Oravi",62.1128,28.6106,2023-09-09,,16.3,daily place
+2600,"Pääjärvi, Karstula",62.87,24.7794,2023-10-09,,8.2,daily place
+1694,"Näsijärvi, Kyrönlahti",61.7117,23.5547,2024-05-24,,17.2,daily place
+1720,"Hinjärvi, Närpiö",62.6853,21.3511,2024-06-28,,22.5,daily place
+1661,"Kallavesi, Kuopio",62.8989,27.7347,2024-07-29,,23.8,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,2024-08-28,,19.6,daily place
+2648,Tuusulanjärvi,60.4142,25.0397,2024-09-27,,14.6,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,2024-10-29,,9.2,daily place
+1673,"Jääsjärvi, Hartola",61.5661,26.0497,2025-05-18,,11.3,daily place
+1696,"Lappajärvi, Halkosaari",63.2603,23.6356,2025-06-24,,14.1,daily place
+3094,"Päijänne, Päijätsalo",61.4675,25.59,2025-07-24,,22.3,daily place
+1694,"Näsijärvi, Kyrönlahti",61.7117,23.5547,2025-08-26,,14.9,daily place
+2601,"Konnevesi, etelä",62.6161,26.3528,2025-09-26,,12.3,daily place
+1664,"Haukivesi, Oravi",62.1128,28.6106,2025-10-29,,6.9,daily place
+2600,"Pääjärvi, Karstula",62.87,24.7794,2026-04-29,,4.9,daily place
+2606,"Kuivajärvi, Saari, Tammela",60.7817,23.8417,2026-06-09,,18.8,daily place
+1696,"Lappajärvi, Halkosaari",63.2603,23.6356,2026-07-14,,18.3,daily place
+2605,"Pääjärvi, Lammi",61.0517,25.13,2026-08-15,,17.2,daily place
+1667,"Saimaa, Lauritsala",61.0792,28.2764,2026-09-16,,15.3,daily place
+2605,"Pääjärvi, Lammi",61.0517,25.13,2026-10-20,,8.4,daily place
+3094,"Päijänne, Päijätsalo",61.4675,25.59,2026-12-30,,0.7,daily place
+1089,Lohjanj. Isoselkä 91,60.24221,23.97119,1949-06-22T00:00,0.3,13.7,boat sample
+22034,Kiteenjärvi 1,62.10181,30.16958,1962-06-20T00:00,1.0,16.0,boat sample
+138,"Vesijärvi,Kajaanselkä 80",61.14572,25.45277,1963-03-26T00:00,1.0,0.3,boat sample
+7661,Pyhäjä K6a Naistenmatka,61.474,23.61795,1964-01-02T00:00,1.0,0.2,boat sample
+26656,Evijärven syvänne,63.41337,23.46784,1964-06-16T00:00,1.0,16.5,boat sample
+22034,Kiteenjärvi 1,62.10181,30.16958,1965-03-22T00:00,1.0,1.7,boat sample
+6417,Köyliönjärvi 94 va94,61.10574,22.35575,1966-01-21T00:00,1.0,1.1,boat sample
+11673,Pyhäjärvi syv 006 83,61.02105,26.47933,1966-07-18T00:00,1.0,17.8,boat sample
+842,Tuusulanjärvi syvänne 89,60.43653,25.05332,1967-03-28T00:00,1.0,0.9,boat sample
+10508,Saimaa Vatavalk 048 49,61.24399,28.79315,1967-10-17T00:00,1.0,10.7,boat sample
+12105,Vuohijärvi Lautan 039 86,61.18183,26.69905,1968-05-03T00:00,1.0,4.1,boat sample
+8713,Kyrösjä 120,61.79027,23.10485,1968-10-14T00:00,1.0,7.3,boat sample
+31541,Porolanlampi 2,64.28739,27.64354,1969-04-17T00:00,1.0,1.0,boat sample
+22951,Karjalanjärvi 9,62.02858,29.72145,1969-10-08T00:00,1.0,5.4,boat sample
+10273,Saimaa Honkalahti 192,61.14316,28.4587,1970-04-02T00:00,1.0,0.2,boat sample
+24623,Päijänne 638,61.77632,25.52946,1970-07-09T00:00,1.0,17.3,boat sample
+6754,Illoistenjärvi itä,60.40409,22.20408,1970-10-26T00:00,1.0,4.9,boat sample
+27172,Vuohtojärvi,63.59216,24.91877,1971-03-22T00:00,1.0,0.7,boat sample
+8993,Koskelanlampi N38,62.03051,24.6319,1971-06-29T00:00,1.0,17.9,boat sample
+10259,Saimaa Honkalahti 035,61.14169,28.46528,1971-10-11T00:00,1.0,2.9,boat sample
+31072,Valkeajärvi,64.5457,26.63429,1972-03-14T00:00,1.0,0.7,boat sample
+35741,Iso-Siikajärvi,65.16875,27.96733,1972-04-26T00:00,1.0,2.0,boat sample
+34111,Särämäjärvi 1,64.26606,27.83618,1972-08-07T00:00,0.5,21.2,boat sample
+15387,Säytjärvi 076,62.17159,27.25576,1972-10-25T00:00,0.0,2.1,boat sample
+22712,Viinijärvi 7 Kuusisaari,62.79265,29.26292,1973-02-13T00:00,1.0,0.2,boat sample
+22290,Pyhäselkä 6 Kaskesniemi,62.573,29.65642,1973-03-28T00:00,1.0,0.4,boat sample
+31501,Kattilajärvi syv,64.27205,27.55535,1973-05-23T00:00,1.0,11.6,boat sample
+9004,Kaijanselkä N47,62.12769,24.54633,1973-07-24T00:00,1.0,21.2,boat sample
+870,Tuusulanjärvi 4,60.45487,25.07137,1973-08-28T00:00,0.0,13.7,boat sample
+851,Tuusulanjärvi 20,60.44065,25.04256,1973-12-10T00:00,1.0,1.1,boat sample
+19780,Juojärvi 2B,62.79744,28.48521,1974-03-05T00:00,1.0,0.3,boat sample
+17395,P-Kallavesi 325,62.92869,27.60449,1974-04-04T00:00,1.0,0.5,boat sample
+7719,Vanajanse 99 Viidennumer,61.18413,24.04866,1974-06-06T00:00,1.0,12.3,boat sample
+7768,Vanaja 65 Pikkuvuolle,61.24875,23.99473,1974-07-31T00:00,1.0,17.0,boat sample
+1106,Lohjanj. Hållsnäsf. 31,60.18468,23.8976,1974-09-04T00:00,1.0,18.1,boat sample
+10349,Saimaa Ylä-Lyly 028,61.20799,28.48885,1974-11-19T00:00,1.0,4.7,boat sample
+19327,Pöljänjärvi 1,63.12781,27.57493,1975-02-27T00:00,1.0,0.4,boat sample
+6677,Hammarsbodaträsket,60.04628,22.40533,1975-04-02T11:00,1.0,2.3,boat sample
+27395,Luodonjärvi P6,63.70388,22.7311,1975-05-27T00:00,1.0,12.7,boat sample
+26254,Pieni Multianjärvi 2,62.41969,24.76935,1975-08-03T00:00,1.0,21.1,boat sample
+1212,Lohjanj. Pappilans. 3,60.26744,24.07946,1975-09-02T00:00,0.0,17.3,boat sample
+29259,Kostonjärvi NO1,65.77265,28.49111,1975-12-10T00:00,1.0,0.3,boat sample
+19068,Syväri 4,63.20719,28.09708,1976-03-08T00:00,1.0,0.3,boat sample
+2828,Kivilampi keskiosa 2,60.26273,24.50704,1976-04-07T00:00,1.0,0.7,boat sample
+27395,Luodonjärvi P6,63.70388,22.7311,1976-05-31T00:00,1.0,15.4,boat sample
+33929,"Nuasjärvi, Jormaslahti 6",64.13834,28.07779,1976-07-27T10:00,0.6,19.3,boat sample
+1089,Lohjanj. Isoselkä 91,60.24221,23.97119,1976-08-25T12:00,1.0,19.6,boat sample
+56,"Päijänne, Lautasaari 1",61.18181,25.58159,1976-10-27T00:00,1.0,4.5,boat sample
+8029,Näsijä 119 Aitolahden ed,61.52877,23.80692,1977-02-18T00:00,1.0,0.5,boat sample
+20622,Iisvesi 61,62.76718,26.8752,1977-03-24T14:00,1.0,0.6,boat sample
+29255,Kostonjärvi III,65.75478,28.52597,1977-05-10T12:00,0.5,0.2,boat sample
+26844,Vissavesi allas,63.54531,23.80334,1977-07-04T00:00,1.0,16.1,boat sample
+17195,Kallavesi 356,62.88687,27.7208,1977-08-10T00:00,1.0,18.2,boat sample
+17036,Kallavesi Rautoniemi 10,62.81334,27.73018,1977-09-12T14:00,1.0,13.2,boat sample
+7770,Vanaja 42 Kärjenniemi,61.25198,23.97201,1978-01-17T00:00,1.0,0.4,boat sample
+53851,Tampaja Hemstrand 2,60.23601,24.41264,1978-03-13T00:00,1.0,0.6,boat sample
+17370,P-Kallavesi Neulalahti 1,62.9029,27.61082,1978-04-11T00:00,1.0,1.7,boat sample
+1735,Vanajav. Mervinselkä 31,61.0907,24.35656,1978-06-06T00:00,1.0,19.1,boat sample
+10507,Saimaa Pekonsaari 043,61.24235,28.74185,1978-07-25T00:00,1.0,17.8,boat sample
+23215,Pielinen 111 Nurmes,63.52774,29.15356,1978-08-21T12:00,0.5,14.3,boat sample
+17985,Porovesi 17,63.54207,27.18913,1978-10-10T00:00,1.0,5.2,boat sample
+37617,MUOTKAJÄRVI 114,68.33337,23.38746,1979-01-24T00:00,1.0,0.6,boat sample
+9168,Pakkalanjärvi 3,61.44503,24.40632,1979-03-13T11:00,1.0,1.7,boat sample
+16954,Kallavesi 401,62.77551,27.86654,1979-04-09T00:00,1.0,0.5,boat sample
+8688,Kyrösjä Santanenä,61.71723,23.21083,1979-05-24T00:00,1.0,9.9,boat sample
+10169,Saimaa Mertaniemi 085,61.07888,28.16333,1979-07-12T00:00,1.0,22.4,boat sample
+10367,Saimaa Kaidonselkä 026,61.22925,28.43121,1979-08-13T12:00,1.0,16.8,boat sample
+22077,Orivesi 43 Puhosselkä,62.10009,29.90724,1979-09-05T00:00,1.0,14.5,boat sample
+5320,Storträsket 1,63.37181,22.078,1979-11-06T11:00,0.8,1.4,boat sample
+19859,Hoikka 107,62.81687,28.5876,1980-02-19T11:00,1.0,0.6,boat sample
+1778,Vanajans. Kuhanselkä 17,61.1946,24.2919,1980-03-24T00:00,1.0,0.1,boat sample
+17035,Kallavesi 382,62.81326,27.76293,1980-04-17T00:00,1.0,0.9,boat sample
+16844,Pöksänlampi 5,62.70227,27.63582,1980-06-12T00:00,0.3,18.5,boat sample
+10317,Saimaa Muuttoluoto 030,61.16635,28.43821,1980-07-23T11:00,1.0,18.7,boat sample
+8825,Jämijärvi Matinsaari,61.81365,22.69748,1980-08-19T00:00,0.0,18.6,boat sample
+25074,Ruuhijärvi,62.19042,26.12476,1980-09-22T00:00,1.0,12.7,boat sample
+32091,Kangasjärvi 2,64.53036,27.89217,1981-01-07T00:00,1.0,0.4,boat sample
+32612,Iso-Kanniainen 021,64.90931,29.07478,1981-02-23T00:00,1.0,0.5,boat sample
+8164,Näsijä 116 Vankavesi,61.83667,23.86937,1981-03-25T11:00,1.0,0.2,boat sample
+37498,KEROJÄRVI 1             ,67.75391,24.21185,1981-05-05T00:00,1.0,0.1,boat sample
+1159,Lohjanj. Isoselkä 22,60.25057,23.91869,1981-06-23T09:00,1.0,13.1,boat sample
+18752,Juurusvesi 4,63.07348,27.75845,1981-07-31T00:00,1.0,20.6,boat sample
+13359,Kaupinselkä 034,61.84845,28.92675,1981-08-24T11:00,1.0,16.7,boat sample
+31823,Kivesjärvi 2,64.40933,27.49706,1981-10-01T00:00,1.0,9.6,boat sample
+1724,Vanajav.Hattulanselkä 33,61.04333,24.41302,1982-01-18T00:00,1.0,0.2,boat sample
+19012,Pieni-Aviolampi 130,63.05654,28.54941,1982-02-23T12:00,1.0,0.7,boat sample
+101,"Päijänne, Padasjoens. 19",61.3653,25.30019,1982-03-23T00:00,1.0,0.2,boat sample
+33661,Kokkolampi,64.64083,29.42886,1982-04-15T00:00,1.0,0.6,boat sample
+38491,YLLÄSLOMPOLO 1          ,67.50534,24.33068,1982-06-06T14:00,0.5,9.0,boat sample
+1960,"Ormajärvi, keskiosa 1",61.10481,24.97384,1982-07-13T00:00,0.0,20.0,boat sample
+10496,Immalanjärvi 399,61.22704,28.93301,1982-08-02T12:00,0.0,20.0,boat sample
+19279,Kevätön 1,63.09019,27.61135,1982-08-18T14:00,1.0,17.4,boat sample
+14861,Suonteenlahti 001,61.7813,26.49797,1982-09-14T00:00,0.5,6.8,boat sample
+22831,Pieni-Onkamo 10,62.36802,29.91955,1982-11-04T11:00,1.0,1.7,boat sample
+1125,Lohjanj. Ahtialans. 28,60.20208,23.8804,1983-02-08T12:00,1.0,0.4,boat sample
+1796,"Äimäjärvi, Kalliomaa 4",61.09479,24.0777,1983-03-10T00:00,1.0,0.8,boat sample
+33929,"Nuasjärvi, Jormaslahti 6",64.13834,28.07779,1983-03-30T00:00,1.0,0.0,boat sample
+7795,Lotilanjärvi 2,61.27388,24.00443,1983-05-18T14:00,1.0,13.6,boat sample
+29007,Pukkajärvi,65.83485,29.46549,1983-06-23T00:00,1.0,12.3,boat sample
+7782,Kortese K16 Niittysaari,61.26257,23.7793,1983-07-25T00:00,0.0,19.3,boat sample
+33745,Salmijärvi 1,64.67849,28.52938,1983-08-11T13:00,1.0,17.3,boat sample
+13014,Yövesi 056,61.48862,27.27176,1983-08-30T00:00,1.0,14.0,boat sample
+22134,Orivesi 2 Samppaanselkä,62.23187,29.46127,1983-10-10T13:00,1.0,8.0,boat sample
+22529,Iso Mäntylampi 106,62.89901,30.04712,1984-01-12T12:00,1.0,0.2,boat sample
+9261,Längelmäv 102 Ponsanse,61.5389,24.341,1984-02-23T12:00,1.0,0.5,boat sample
+22310,Pyhäselkä 8,62.59772,29.6756,1984-03-22T13:00,1.0,0.8,boat sample
+35256,Kotajärvi,64.14952,30.13838,1984-04-25T09:00,1.0,1.0,boat sample
+34787,Lentua syvänne 132,64.23312,29.50915,1984-06-12T13:00,1.0,11.6,boat sample
+22918,Pyhäjärvi 116,61.91384,29.98317,1984-07-16T15:00,1.0,19.1,boat sample
+25100,Lipeälampi 1,62.25193,26.11759,1984-08-07T00:00,1.0,18.5,boat sample
+156,"Vesijärvi, Kiviniemi 17",61.05352,25.58659,1984-08-28T00:00,1.0,15.5,boat sample
+3957,Niemisvesi Raatikan syv.,62.59194,24.27008,1984-10-02T00:00,1.0,8.2,boat sample
+17251,Kallavesi 340H,62.92736,27.71161,1985-01-16T00:00,1.0,0.2,boat sample
+18767,Suuri-Pieksä 1A,63.0814,27.96092,1985-03-11T10:00,1.0,0.2,boat sample
+21736,Kaatiojärvi 20,62.47463,30.61488,1985-04-03T00:00,1.0,0.1,boat sample
+27472,Öjanjärvi Bysundet  Ö5,63.81015,22.92228,1985-05-27T00:00,1.0,6.0,boat sample
+31669,Paltaselkä 138,64.32097,27.59013,1985-07-01T10:00,1.0,12.4,boat sample
+9209,Längelmäv Myllyojanlahti,61.4806,24.23827,1985-07-25T11:00,0.0,18.8,boat sample
+25114,Leppävesi 12/4,62.26991,26.04119,1985-08-15T00:00,1.0,18.0,boat sample
+39193,ISO-TUOLPUJÄRVI 1       ,69.07075,27.43437,1985-09-03T00:00,1.0,10.1,boat sample
+17872,Onkivesi 9.12,63.3643,27.27629,1985-10-16T00:00,1.0,4.3,boat sample
+2536,Lapinjärvi keskiosa 161,60.62957,26.16527,1986-01-22T00:00,1.0,0.6,boat sample
+15640,Myllynlahti 124,61.4366,27.12212,1986-03-04T00:00,1.0,0.2,boat sample
+14500,Ruotsalainen 032,61.2137,26.00742,1986-04-02T00:00,1.0,0.7,boat sample
+4824,Vähä-Lauttajärvi,62.53415,23.83968,1986-05-27T10:00,1.0,10.8,boat sample
+36902,MYLLYLAMPI 1            ,66.71827,27.39127,1986-06-26T08:00,1.0,18.3,boat sample
+37019,JAVARUSJÄRVI J3         ,66.87863,26.9652,1986-07-22T00:00,1.0,16.0,boat sample
+9158,Längelmäv V7a P-maa sair,61.42869,24.14364,1986-08-07T13:00,0.0,19.2,boat sample
+39977,KÖNKÄSENJÄRVI 2         ,68.11989,23.6338,1986-08-26T11:00,1.0,9.4,boat sample
+18681,Iso-Vehkalahti Apajal. 5,63.0367,28.36694,1986-09-25T00:00,1.0,8.9,boat sample
+24685,Vääräjärvet,61.89792,25.90372,1986-12-22T00:00,1.0,1.0,boat sample
+34536,Iso Matolampi,64.02201,28.22201,1987-02-25T13:00,1.0,1.0,boat sample
+25131,"Leppävesi, Vihtalahti 6",62.33224,25.9377,1987-03-25T00:00,1.0,0.4,boat sample
+29881,Joukamoj Karjalansaari,65.86694,29.86493,1987-04-24T00:00,1.0,0.4,boat sample
+9917,Niemijärvi Siikainen,61.84193,21.78239,1987-06-17T12:00,1.0,13.7,boat sample
+38693,SIEPPIJÄRVI 1           ,67.15105,23.9925,1987-07-21T00:00,0.5,19.0,boat sample
+23222,Pielinen 11 Vinkerlahti,63.53794,29.13215,1987-08-13T10:00,1.0,14.3,boat sample
+35735,Suolijärvi 8,65.13675,28.06887,1987-09-02T00:00,1.0,9.3,boat sample
+12793,Nuuskeenjärvi oja 054,60.85984,27.84473,1987-09-28T13:00,0.3,8.4,boat sample
+67,"Kurisjärvi, keskiosa 1",61.23108,25.66037,1987-10-27T13:40,1.0,5.3,boat sample
+26374,Kotalampi,62.29334,26.08245,1988-01-26T00:00,1.0,1.2,boat sample
+17658,Maaninkajärvi Kinnul. 2,63.12404,27.35764,1988-03-07T15:00,1.0,0.4,boat sample
+14614,Majutvesi 009,61.48933,25.68465,1988-04-07T00:00,1.0,1.0,boat sample
+26590,Kerttuanjärvi silta,63.41223,23.30611,1988-05-16T16:00,0.5,12.0,boat sample
+24365,Pielinen 281 Nunnanlahti,63.18069,29.43451,1988-06-15T09:00,0.0,12.2,boat sample
+24710,Matkusjärvi,61.98479,25.99941,1988-07-18T00:00,1.0,25.9,boat sample
+22955,Ätäskö 10,62.04099,29.98941,1988-08-08T11:00,1.0,17.8,boat sample
+40812,Koirus Säyneensalon läns,62.62711,27.70592,1988-08-24T11:00,1.0,16.1,boat sample
+32950,Iijärvi 008,65.5051,29.55696,1988-09-22T16:00,1.0,9.3,boat sample
+26260,Iso-Liesjärvi,62.44935,24.80808,1988-12-08T00:00,1.0,1.8,boat sample
+17710,Maaninkajärvi 29,63.15777,27.27631,1989-02-13T00:00,1.0,0.2,boat sample
+44763,Petäisjärven silta,62.25832,24.42109,1989-03-15T15:00,1.0,0.4,boat sample
+24595,"Patalahti, Säyrylänsalmi",61.88595,25.28741,1989-05-03T00:00,1.0,9.8,boat sample
+4793,Kauhajärvi,63.02681,23.45121,1989-06-13T13:00,1.0,15.2,boat sample
+31470,Sokajärvi 9,64.24933,27.59986,1989-07-12T10:00,1.0,18.6,boat sample
+18044,Kiuruvesi 2,63.64458,26.65341,1989-08-02T11:20,1.0,19.6,boat sample
+32619,Pesiönlahti 1,64.91818,28.79633,1989-08-21T00:00,0.5,15.9,boat sample
+19942,Kaavinjärvi 2,62.95239,28.49751,1989-09-11T13:00,1.0,12.9,boat sample
+21062,Savijärvi 019,63.41055,26.53734,1989-10-10T14:30,1.0,4.8,boat sample
+42334,Selkäyden kanava 1,63.42889,26.54806,1990-01-10T10:10,0.1,0.1,boat sample
+22231,Kuorinka 17,62.61964,29.40788,1990-02-22T10:00,1.0,0.8,boat sample
+10181,Saimaa Tuosa-Manner 006,61.08718,28.27248,1990-03-22T00:00,1.0,2.5,boat sample
+13014,Yövesi 056,61.48862,27.27176,1990-05-08T00:00,1.0,8.4,boat sample
+13229,Kaartilanselkä 019,61.73349,28.39589,1990-06-07T00:00,1.0,12.6,boat sample
+27800,Piipsjärvi alapää,64.2897,24.91993,1990-07-09T11:00,1.0,18.2,boat sample
+22953,Pyhäjärvi 2 Syrjäsalmi,62.03361,29.91296,1990-07-31T10:00,1.0,17.2,boat sample
+3706,"Vesijärvi, Siikaniemi 24",61.05989,25.57779,1990-08-20T00:00,1.0,19.8,boat sample
+1116,Lohjanj. Hållsnäsf. 29,60.1941,23.89792,1990-09-10T11:00,1.0,14.8,boat sample
+7782,Kortese K16 Niittysaari,61.26257,23.7793,1990-10-11T11:00,1.0,6.6,boat sample
+10660,Kyynelmys 062,61.16186,27.35437,1990-12-18T11:00,1.0,1.2,boat sample
+8684,Kyrösjä I4b Viljakkalans,61.70686,23.29939,1991-02-12T12:30,1.0,0.9,boat sample
+24774,Päijänne 69,62.18173,25.79207,1991-03-13T00:00,1.0,0.2,boat sample
+41832,Koskelovesi 6,62.67243,26.86897,1991-04-09T00:00,1.0,2.5,boat sample
+22723,Viinijärvi 176,62.80337,29.26931,1991-05-30T00:00,1.0,10.8,boat sample
+43897,Lahnajärvi,62.03264,25.02032,1991-07-02T00:00,1.0,16.5,boat sample
+6416,Köyliönjärvi 2,61.08497,22.3771,1991-07-25T13:00,1.0,19.8,boat sample
+43903,Nummijärvi Nummen syv.,62.29811,22.42876,1991-08-13T17:30,1.0,17.8,boat sample
+26656,Evijärven syvänne,63.41337,23.46784,1991-08-28T00:00,1.0,18.6,boat sample
+23132,Pielinen 7 Kalkkusaari,63.29169,29.57836,1991-09-30T13:30,1.0,10.5,boat sample
+10508,Saimaa Vatavalk 048 49,61.24399,28.79315,1991-11-20T00:00,1.0,3.9,boat sample
+25046,Tienvierus-Olkilampi,62.08148,26.1677,1992-02-11T00:00,1.0,0.9,boat sample
+6343,Koskeljärvi pohjoinen,60.95846,22.13016,1992-03-10T11:20,1.0,3.4,boat sample
+20983,Itäjärvi 061,63.28498,26.94112,1992-03-31T11:00,1.0,0.5,boat sample
+14056,Sahalampi 026,62.09415,28.90182,1992-06-01T00:00,0.5,9.8,boat sample
+15363,Kyyvesi Kurkisens. 132,62.07701,27.10311,1992-06-25T10:10,0.0,15.3,boat sample
+46826,Haukivesi 237,62.29282,27.91584,1992-07-21T00:00,0.0,17.7,boat sample
+17251,Kallavesi 340H,62.92736,27.71161,1992-08-11T00:00,1.0,16.2,boat sample
+28707,Kivarinjärvi syvänne,65.39876,27.03066,1992-08-26T12:30,1.0,10.2,boat sample
+24855,Patajärvi,62.15778,25.44265,1992-09-21T00:00,1.0,12.5,boat sample
+49681,Byträsket pohjoisranta 2,59.94025,23.43216,1992-11-10T13:00,0.1,1.2,boat sample
+18577,Muuruvesi 2,63.00293,28.2029,1993-02-04T11:00,1.0,0.4,boat sample
+41056,Hakojärvi 061,63.47121,26.63585,1993-03-11T13:00,1.0,1.0,boat sample
+31650,Paltaselkä 11,64.31188,27.64432,1993-04-01T12:45,1.0,0.2,boat sample
+842,Tuusulanjärvi syvänne 89,60.43653,25.05332,1993-05-25T09:00,0.0,16.8,boat sample
+1088,Lönnhammarinjärvi kesk. 1,60.18266,23.63134,1993-06-30T12:15,1.0,17.6,boat sample
+1828,"Vuorenselkä, keskiosa 1",61.15769,24.57704,1993-07-28T13:00,0.0,19.1,boat sample
+20433,Rautalampi 086,62.65277,26.7889,1993-08-18T00:00,1.0,16.0,boat sample
+24345,Pyhäjärvi 118 Honkasaari,61.89803,29.92118,1993-09-08T00:00,1.0,12.1,boat sample
+13788,Sääksjärvi 065,62.06644,27.92623,1993-10-15T11:00,1.0,4.3,boat sample
+11406,Valkialampi Pyhältö 100,60.72946,27.32211,1994-01-04T12:10,1.0,1.1,boat sample
+18551,Melavesi 1,62.92237,28.14586,1994-02-22T13:00,1.0,0.5,boat sample
+46955,Tesväri keskiosa 1,60.24728,23.65869,1994-03-22T10:00,1.0,0.9,boat sample
+38026,PORTTIPAHTA P8          ,68.12505,26.33703,1994-05-13T00:00,1.0,1.8,boat sample
+44071,"Vesijärvi, Kahvisaari 40",61.00902,25.6409,1994-06-14T13:00,0.0,16.8,boat sample
+51642,PITKÄPERÄ MELTOSJÄRVI 1 ,66.5268,24.6433,1994-07-12T15:30,0.2,24.2,boat sample
+155,"Vesijärvi, Isosaari 6",61.0462,25.59118,1994-08-03T00:00,1.0,22.5,boat sample
+101,"Päijänne, Padasjoens. 19",61.3653,25.30019,1994-08-18T00:00,1.0,18.6,boat sample
+54806,ISO AHVENJÄRVI 1        ,68.36116,23.636,1994-09-05T20:40,0.1,11.5,boat sample
+23014,Pielinen 9 Rukavesi,62.92994,30.18379,1994-10-12T08:50,1.0,7.8,boat sample
+7697,Pyhäjä 107 Lehtisaari,61.49191,23.67386,1995-01-12T14:00,1.0,0.3,boat sample
+22299,Pielisjoki 35 Hasanniemi,62.59021,29.73173,1995-03-07T00:00,1.0,0.1,boat sample
+22800,Suuri-Onkamo 12,62.28691,30.02771,1995-03-29T09:25,1.0,1.1,boat sample
+17871,Onkivesi Linnansalmi 6A,63.36257,27.3668,1995-05-29T16:00,1.0,18.3,boat sample
+8962,Kuorev N41a Paalisense,61.98403,24.68682,1995-06-27T10:00,0.0,18.9,boat sample
+10181,Saimaa Tuosa-Manner 006,61.08718,28.27248,1995-07-26T00:00,0.0,18.3,boat sample
+54811,SOMPUJÄRVI 1            ,65.95105,25.16279,1995-08-14T16:15,0.0,16.4,boat sample
+53258,Pihlajav Moinselkä 290,61.75867,29.12209,1995-08-29T10:55,1.0,17.6,boat sample
+7418,Liekovesi Tyrvään vl 1,61.32894,22.84728,1995-10-02T10:00,1.0,10.1,boat sample
+7428,Rautav K2,61.34982,22.96706,1995-10-24T12:00,1.0,8.1,boat sample
+38201,KANTOJÄRVI ARPELA 1     ,65.98591,24.29837,1996-01-17T00:00,1.0,0.7,boat sample
+18716,Juurusvesi 6,63.0593,27.79091,1996-02-28T15:00,1.0,0.3,boat sample
+13366,Pihlajavesi 163,61.86134,28.87709,1996-03-25T13:00,1.0,0.6,boat sample
+43462,Kuhajärvi 057,61.94468,28.97653,1996-05-13T09:15,1.0,8.8,boat sample
+6757,Taattistenjärvi,60.45399,21.897,1996-06-12T12:30,1.0,18.7,boat sample
+7580,Kirkkojärvi K12,61.32711,23.73516,1996-07-11T11:00,0.0,15.7,boat sample
+17945,Kirmanjärvi 1,63.49345,27.29199,1996-08-05T10:00,1.0,17.4,boat sample
+17459,Niemisjärvi 092,62.97765,27.26061,1996-08-19T14:00,1.0,21.7,boat sample
+52245,Ylemmäinen 226,62.37807,27.40829,1996-09-04T00:00,1.0,17.3,boat sample
+989,Stora Lonoks keskiosa 1,60.20523,24.31453,1996-10-07T10:00,1.0,8.9,boat sample
+6757,Taattistenjärvi,60.45399,21.897,1997-01-08T13:00,1.0,1.9,boat sample
+41438,Härönlampi 216,63.42777,27.96789,1997-02-24T10:30,1.0,0.8,boat sample
+10379,Saimaa Ilkonselkä 021 46,61.26203,28.17784,1997-03-18T11:00,1.0,0.6,boat sample
+52799,Saravesi 24,62.39,26.01937,1997-04-22T00:00,1.0,3.2,boat sample
+39605,POSIONJÄRVI AHVENSALM S1,66.09293,28.12704,1997-06-10T00:00,0.0,16.8,boat sample
+22086,Orivesi 56 Lokkiluoto,62.1094,29.87927,1997-07-02T11:00,1.0,20.5,boat sample
+14725,Pieksänjärvi 018,62.35299,27.15304,1997-07-28T00:00,1.0,22.4,boat sample
+21225,Mäkijärvi 59,62.98451,27.17487,1997-08-12T11:00,1.0,21.3,boat sample
+34802,Lentua 17,64.25892,29.63726,1997-08-26T12:30,1.0,16.2,boat sample
+25796,Jämsänvesi 17,62.26264,25.1604,1997-09-24T00:00,1.0,9.8,boat sample
+49895,Porovesi TKP 1,63.55211,27.19121,1997-11-26T11:00,1.0,0.5,boat sample
+21781,Saarilampi 5,62.58452,30.27764,1998-02-16T13:30,1.0,2.2,boat sample
+52111,Hanhijärvi,62.01681,22.91595,1998-03-16T10:00,0.6,0.3,boat sample
+23168,Jamalinjärvi 48,63.3937,29.9507,1998-04-07T13:50,1.0,0.5,boat sample
+25846,Puteri,62.66577,25.23995,1998-06-03T00:00,1.0,10.1,boat sample
+39159,INARIJÄRVI MOOSSINAS.22 ,68.83223,27.71497,1998-06-30T00:00,1.0,10.8,boat sample
+59288,SIEPPIJÄRVI LUUSUA SJ3,67.13994,24.00286,1998-07-23T00:00,1.0,18.7,boat sample
+24979,Tyyppälänjärvi,62.29595,25.77978,1998-08-12T00:00,1.0,18.3,boat sample
+56527,P-Kallavesi 330 per,62.9626,27.64619,1998-08-25T12:40,0.0,16.2,boat sample
+42568,Kaakkurinlampi 958,65.3046,29.00194,1998-09-16T11:00,1.0,11.2,boat sample
+26248,Sinervä,62.39359,24.81257,1998-10-29T00:00,1.0,6.0,boat sample
+41233,Suuri-Kaijo 107,63.38597,27.83829,1999-02-10T13:15,1.0,2.3,boat sample
+11673,Pyhäjärvi syv 006 83,61.02105,26.47933,1999-03-15T13:00,1.0,0.2,boat sample
+29768,Ala-Vuotunki,66.15796,29.51477,1999-04-12T00:00,1.0,0.6,boat sample
+13568,Saarijärvi 041,61.7321,27.25098,1999-06-02T11:45,0.0,13.2,boat sample
+10690,Vieruvanjärvi 064,61.19492,27.36135,1999-06-30T12:30,1.0,25.6,boat sample
+22365,Pesu 27,62.57902,30.13105,1999-07-27T12:15,1.0,18.2,boat sample
+13955,Vuoriselkä 255,62.23597,28.0603,1999-08-17T00:00,1.0,16.8,boat sample
+13882,Peonselkä 235,62.11487,28.43447,1999-08-31T11:00,1.0,15.9,boat sample
+46117,TORKOJÄRVET 127 066006  ,68.49265,28.33951,1999-09-29T00:00,1.0,5.8,boat sample
+24488,Pieni Hietajärvi 24,63.16367,30.69297,1999-11-23T11:15,1.0,1.5,boat sample
+58606,Juoperinlampi,63.9592,29.89684,2000-02-21T11:25,1.0,1.3,boat sample
+21736,Kaatiojärvi 20,62.47463,30.61488,2000-03-20T00:00,1.0,0.3,boat sample
+37500,KEROJÄRVI 2,67.75705,24.20598,2000-04-13T00:00,1.0,0.4,boat sample
+26176,Keurusselkä Kaunissaari,62.22563,24.69827,2000-06-08T16:00,0.0,12.1,boat sample
+8714,Kyrösjä Karttu pohj,61.79883,23.05725,2000-07-10T13:25,0.0,19.3,boat sample
+1116,Lohjanj. Hållsnäsf. 29,60.1941,23.89792,2000-07-31T10:00,0.0,18.1,boat sample
+1506,Averia keskiosa 1,60.45506,24.37336,2000-08-16T09:00,1.0,18.7,boat sample
+58889,Saimaa Riutanselkä 546,61.14277,27.98156,2000-08-31T11:00,0.0,17.6,boat sample
+42412,Längelmäv Patasalmi,61.5286,24.29351,2000-10-09T12:30,0.0,11.6,boat sample
+24926,Kotanen,62.27071,25.51888,2001-01-15T00:00,1.0,0.6,boat sample
+1724,Vanajav.Hattulanselkä 33,61.04333,24.41302,2001-03-05T16:15,1.0,0.3,boat sample
+25113,"Leppävesi, Metsolahti 3",62.26198,26.06223,2001-03-27T00:00,1.0,0.3,boat sample
+22962,Ätäskö 140,62.07185,29.985,2001-05-16T00:00,1.0,11.3,boat sample
+1161,Lohjanj. Liessaari 10,60.25203,24.02001,2001-06-18T00:00,1.0,15.0,boat sample
+750,Valkjärvi keskiosa 2,60.40173,24.72067,2001-07-18T00:00,1.0,22.1,boat sample
+2827,Kaljärvi keskiosa 5,60.26214,24.41941,2001-08-09T00:00,1.0,20.5,boat sample
+1894,"Kuohijärvi, Matoniemi 1",61.23757,24.87188,2001-08-23T14:00,1.0,19.1,boat sample
+59334,KASKASJÄRVI 1,68.82223,21.64029,2001-09-22T10:30,1.0,7.4,boat sample
+44136,Immalanjärvi 438,61.18265,28.96341,2001-11-08T00:00,1.0,1.4,boat sample
+28546,Kivijärvi,65.00753,26.94964,2002-02-05T09:30,1.0,0.8,boat sample
+61141,Luotosenjärvi 015,60.59476,27.39192,2002-03-12T10:15,1.0,2.7,boat sample
+32986,Pieni-Pesiöjärvi,64.98207,28.62528,2002-04-03T00:00,1.0,0.6,boat sample
+40408,Vaherjärvi,61.80734,25.65829,2002-05-28T00:00,1.0,16.3,boat sample
+1158,Lohjanj. Aurlahti 53,60.24951,24.03428,2002-06-25T13:25,0.0,19.3,boat sample
+26825,Ullavanjärvi,63.6458,24.04109,2002-07-24T00:00,1.0,20.8,boat sample
+44325,Nilojärvi Nij,65.97874,29.15221,2002-08-13T00:00,1.0,17.3,boat sample
+4902,Kuorasjärvi et.syv.,62.69106,23.25433,2002-08-27T14:00,1.0,21.7,boat sample
+31915,Kivijärvi 7,64.10846,27.57272,2002-10-01T00:00,0.5,6.0,boat sample
+47263,Majajärvi,61.68195,23.46616,2002-12-02T13:00,1.0,3.1,boat sample
+25406,Suojärvi,62.55975,25.88526,2003-02-12T00:00,1.0,1.6,boat sample
+18421,Pienenveden luusua 3,63.85771,27.42101,2003-03-10T13:45,0.1,0.3,boat sample
+53856,Pieni-Virmas Myllysel.5A,62.87239,27.00405,2003-03-25T13:00,1.0,0.7,boat sample
+17848,Onkivesi 3,63.3473,27.37259,2003-05-12T12:15,1.0,6.6,boat sample
+8962,Kuorev N41a Paalisense,61.98403,24.68682,2003-06-12T10:00,1.0,14.8,boat sample
+9430,Längelmäv V11a Pappilans,61.63869,24.37076,2003-07-09T12:00,0.0,18.7,boat sample
+3877,Suihkonsalmi,62.51306,24.0209,2003-07-30T13:20,0.5,24.9,boat sample
+7527,Siilijärvi,61.51831,23.00732,2003-08-14T14:10,1.0,19.3,boat sample
+10287,Saimaa Vehkataipale 012,61.15175,28.22507,2003-08-28T00:00,1.0,16.4,boat sample
+25580,Veitjärvi,63.1383,24.83314,2003-09-30T00:00,1.0,8.4,boat sample
+24486,Iso Hietajärvi 27,63.16154,30.71034,2003-12-16T10:30,1.0,1.3,boat sample
+13967,Siitinselkä 134,62.25444,27.96587,2004-02-23T11:00,1.0,0.2,boat sample
+18644,Juurusvesi 24,63.01712,27.82551,2004-03-16T09:30,1.0,0.8,boat sample
+31945,Vehkanen,64.14349,27.5831,2004-04-06T00:00,0.4,0.3,boat sample
+59792,Maitiaislahti 4,61.19739,26.0651,2004-06-01T12:00,1.0,11.7,boat sample
+7664,Pyhäjä Selkäsaari,61.4775,23.65168,2004-07-06T12:50,0.0,15.9,boat sample
+24528,Päijänne 76 b,61.65964,25.48772,2004-07-29T00:00,1.0,18.2,boat sample
+58870,Saimaa Korosniemens 539,61.2741,28.57177,2004-08-17T00:00,1.0,17.7,boat sample
+15136,Santaranjärvi 118,61.83551,26.94393,2004-08-31T09:45,0.0,16.2,boat sample
+32042,Iijärvi 137,64.48812,28.16039,2004-10-12T00:00,1.0,6.3,boat sample
+17239,Kallavesi 345,62.91913,27.74718,2005-01-25T12:10,1.0,0.3,boat sample
+25034,Pohjois-Syväjärvi,62.4479,25.61938,2005-03-09T00:00,1.0,0.2,boat sample
+45728,NUNARAJÄRVI 1           ,67.67883,25.37659,2005-03-30T00:00,1.0,0.4,boat sample
+18801,Juurusvesi 3,63.09282,27.7647,2005-05-18T15:30,1.0,6.8,boat sample
+62048,Juurikkasalmi 022,62.57159,28.78833,2005-06-21T14:00,0.0,17.7,boat sample
+57765,ALA-VOHO 7,66.14354,27.30863,2005-07-20T00:00,1.0,22.2,boat sample
+60578,Ruumenlampi 308,62.64056,29.43403,2005-08-09T08:00,1.0,21.1,boat sample
+25641,Ilmojärvi,63.13192,25.95219,2005-08-24T15:50,1.0,18.2,boat sample
+12105,Vuohijärvi Lautan 039 86,61.18183,26.69905,2005-09-21T00:00,1.0,13.3,boat sample
+58236,Pääjärvi 95 välisyvyys,61.06616,25.12972,2005-11-15T13:00,0.0,7.0,boat sample
+14573,Ylä-Rieveli 072,61.41082,26.43952,2006-02-20T12:20,1.0,0.2,boat sample
+48202,NUORALAMPI 1            ,66.65031,25.17949,2006-03-20T00:00,1.0,0.7,boat sample
+32093,Heiluanjärvi 010,64.53301,27.75474,2006-04-11T00:00,1.0,0.6,boat sample
+4534,Kyrkösjärvi syvänne,62.73252,22.82224,2006-06-06T00:00,1.0,12.7,boat sample
+58253,Jormasjärvi 5,64.033,28.15087,2006-07-04T00:00,1.0,19.8,boat sample
+49930,Tyvijärvi 12 T 556,61.54885,22.01351,2006-07-26T13:25,1.0,22.8,boat sample
+18421,Pienenveden luusua 3,63.85771,27.42101,2006-08-15T11:30,0.5,20.2,boat sample
+10435,Saimaa Kolarinlahti 036,61.14724,28.52129,2006-08-29T00:00,0.0,18.6,boat sample
+50633,Iso-Olvasjärvi,65.087,27.04349,2006-09-21T09:40,1.0,10.8,boat sample
+11178,Vuorilampi 091,60.73146,27.91852,2006-11-14T00:00,1.0,1.6,boat sample
+45165,PÖYLIÖJÄRVI PÖYKKÖLÄ 3  ,66.45102,25.79649,2007-02-20T13:30,1.0,0.6,boat sample
+15798,Suuri Raudanvesi 186,62.03159,28.41621,2007-03-15T14:40,1.0,0.9,boat sample
+36800,PERÄOJA SUOMUTUNTURI 2  ,66.57356,27.96582,2007-04-12T00:00,0.1,0.3,boat sample
+4534,Kyrkösjärvi syvänne,62.73252,22.82224,2007-06-01T00:00,1.0,15.4,boat sample
+7578,Pyhäjä Toutosenselkä,61.32493,23.64517,2007-07-03T10:30,1.0,20.2,boat sample
+22605,Sysmäjärvi 28,62.68309,29.06513,2007-07-30T10:30,0.0,19.9,boat sample
+39306,MUTUSJÄRVI 1,68.97812,26.79284,2007-08-16T10:00,1.0,16.0,boat sample
+959,Tjusträsk 2,60.15587,24.22547,2007-09-03T09:00,1.0,15.8,boat sample
+27396,Luodonjärvi Admiral L11,63.71759,22.77021,2007-10-17T00:00,1.0,5.8,boat sample
+21592,Kilpijärvi 011,63.59532,26.55167,2008-02-06T11:15,1.0,0.5,boat sample
+12300,Sääskjärvi 001,60.82773,26.22298,2008-03-11T00:00,1.0,1.4,boat sample
+25376,Ylemmäinen,62.25666,26.43946,2008-04-02T00:00,1.0,1.5,boat sample
+58641,Saimaa Kaupunginl 535,61.06421,28.18835,2008-05-27T15:55,0.0,13.0,boat sample
+38556,KEIMIÖJÄRVI 1,67.95332,24.15894,2008-06-30T00:00,1.0,13.6,boat sample
+18668,Akonvesi 1,63.03058,28.26292,2008-07-29T00:00,0.0,18.5,boat sample
+11674,Arrajärvi Karjusaari 038,61.01951,26.12834,2008-08-18T11:25,1.0,17.4,boat sample
+14173,Haapajärvi 036,62.08433,27.35646,2008-09-02T10:00,1.0,13.2,boat sample
+14155,Haapajärvi 037,62.05918,27.36764,2008-10-20T14:45,1.0,6.1,boat sample
+63719,Pölläns Kauvonlahti 405,61.75705,29.37169,2009-02-11T00:00,1.0,0.6,boat sample
+64229,Putulanjärvi,62.59496,23.40293,2009-03-17T00:00,0.8,0.2,boat sample
+52245,Ylemmäinen 226,62.37807,27.40829,2009-04-07T11:50,1.0,1.2,boat sample
+15854,Hietajärvi 126,61.56196,26.32447,2009-06-09T12:00,0.0,14.2,boat sample
+17712,Saarinen 198,63.1636,27.04457,2009-07-13T10:00,1.0,18.8,boat sample
+66214,Keyritty Koivulahden ed.,63.45821,28.30661,2009-08-05T10:00,1.0,19.5,boat sample
+18752,Juurusvesi 4,63.07348,27.75845,2009-08-20T14:00,1.0,16.9,boat sample
+1096,Lohjanj. Kyrköfjärd. 291,60.17175,23.89295,2009-09-14T11:45,0.0,16.6,boat sample
+24564,Päijänne 657,61.78861,25.25509,2009-11-04T11:55,1.0,5.0,boat sample
+52891,Pieni-Virmas 1A,62.87346,26.9956,2010-03-09T13:20,1.0,0.4,boat sample
+9101,Sappeenjärvi,61.39315,24.46667,2010-03-29T13:50,1.0,0.7,boat sample
+1944,"Teuronjärvi, Lakkola 5",61.06303,24.86191,2010-05-31T10:00,1.0,15.0,boat sample
+29572,Yli-Kitka Kesähauta,66.20835,28.98222,2010-07-07T00:00,1.0,19.4,boat sample
+60057,Koitere 131 Hötönhauta,62.97424,30.6294,2010-08-03T11:20,1.0,22.7,boat sample
+57520,Kaurislampi 065,60.86941,27.43819,2010-08-19T00:00,1.0,19.6,boat sample
+66942,Suuri-Antikka 316,61.89642,28.67826,2010-09-07T10:30,0.0,12.5,boat sample
+9517,Iso-Hanhijärvi,61.79908,24.28112,2010-10-26T10:00,1.0,4.1,boat sample
+38388,RATASJÄRVI 236          ,66.52933,23.89327,2011-03-01T14:40,1.0,1.2,boat sample
+7644,Pyhäjä Kotolahti 2,61.45252,23.55184,2011-03-22T16:15,1.0,0.3,boat sample
+67560,"Hirvijärvi, Itälahti 4",62.83098,23.13337,2011-05-11T00:00,1.0,12.0,boat sample
+13229,Kaartilanselkä 019,61.73349,28.39589,2011-06-15T11:30,1.0,14.6,boat sample
+13202,Puumalan Lohi alap 133,61.53547,28.20541,2011-07-20T12:00,1.0,21.2,boat sample
+43321,Pesosjärvi syvänne,66.29674,29.50836,2011-08-15T10:30,1.0,15.7,boat sample
+6122,Ylisjärvi,60.36154,23.27771,2011-08-29T11:45,1.0,19.7,boat sample
+22225,Keskimmäinen-Sulkama 20,62.6062,29.18068,2011-10-10T10:30,1.0,8.7,boat sample
+57073,Tuohtiainen Inkilänl 383,61.02949,27.36719,2012-02-14T00:00,1.0,0.1,boat sample
+63918,Lievestuoreenj.Kylmälah.,62.26383,26.17825,2012-03-18T09:50,1.0,0.9,boat sample
+19441,Susi-Kervinen 43,63.62421,28.0619,2012-04-12T14:30,1.0,0.6,boat sample
+17930,Nerkoonjärvi 1,63.47146,27.24764,2012-06-12T12:30,0.0,16.5,boat sample
+38102,LOKKA L1,67.82505,27.73542,2012-07-18T00:00,1.0,15.6,boat sample
+647,"Erkylänjärvi, itäosa 1",60.70731,24.89532,2012-08-09T13:30,1.0,18.9,boat sample
+13525,Likolampi 052,61.69555,27.2675,2012-08-27T00:00,1.0,18.0,boat sample
+31018,Syrjä,63.845,29.01841,2012-10-01T00:00,1.0,8.7,boat sample
+37657,PALLASJÄRVI 90,68.03009,24.18132,2012-12-18T00:00,1.0,0.6,boat sample
+15631,Pyhävesi 115,61.4298,26.85189,2013-03-12T08:45,1.0,0.1,boat sample
+28736,Jongunjärvi,65.32178,27.23789,2013-04-03T10:45,1.0,0.3,boat sample
+10523,Saimaa Kytönen 046,61.26116,28.74051,2013-06-05T10:40,0.0,17.7,boat sample
+43329,Pahkajärvi 054,62.08047,28.87493,2013-07-10T13:15,0.0,22.0,boat sample
+22427,Pirttilampi 40,62.59779,30.2931,2013-08-06T12:10,1.0,20.5,boat sample
+8105,Näsijä Tervalahti 2,61.61847,23.84577,2013-08-22T15:00,1.0,19.4,boat sample
+8310,Paloselkä N33,62.03736,24.30414,2013-09-16T09:40,0.0,15.6,boat sample
+8164,Näsijä 116 Vankavesi,61.83667,23.86937,2013-10-30T09:40,1.0,7.2,boat sample
+1132,Lohjanj. Ristisalmi 64,60.20412,23.77913,2014-03-04T08:50,1.0,1.7,boat sample
+60316,KÄSMÄNJO.KÖNKÄÄNLAMPI P2,66.65039,27.98577,2014-03-24T12:28,0.5,0.1,boat sample
+64072,Toiviojärvi 178,61.8428,27.94132,2014-06-09T12:50,0.0,21.8,boat sample
+14355,Suuri Humaljärvi 020,62.5139,28.69029,2014-07-15T11:00,0.0,20.9,boat sample
+14090,Ala-Luotojärvi 007,62.07928,29.17732,2014-08-07T11:30,0.0,24.2,boat sample
+13807,Puruvesi 39,61.88887,29.52149,2014-08-21T10:30,0.0,18.4,boat sample
+9677,Isojärvi Vähä-Kolkka,61.75801,21.80016,2014-09-29T15:30,1.0,11.0,boat sample
+17136,Kallavesi 358,62.86847,27.68774,2015-01-26T14:30,1.0,0.1,boat sample
+2432,"Sotkajärvi, pohjoisosa 1",60.90558,24.02097,2015-03-10T14:51,1.0,2.0,boat sample
+37657,PALLASJÄRVI 90,68.03009,24.18132,2015-04-20T00:00,1.0,0.6,boat sample
+1462,Muslammi keskiosa 1,60.60844,24.14857,2015-06-24T08:50,1.0,17.3,boat sample
+10512,Haapavesi Hämeens 053,61.26035,28.85403,2015-07-29T10:55,0.0,19.2,boat sample
+647,"Erkylänjärvi, itäosa 1",60.70731,24.89532,2015-08-18T11:45,1.0,19.8,boat sample
+18845,Sulkavanjärvi 14,63.11684,27.70054,2015-09-02T10:25,1.0,17.5,boat sample
+8644,Mahnalanselkä,61.53272,23.30914,2015-10-26T16:10,1.0,7.7,boat sample
+82702,Emäkoski,62.5509,27.77047,2016-03-07T12:00,0.5,0.6,boat sample
+18644,Juurusvesi 24,63.01712,27.82551,2016-03-30T00:00,1.0,0.7,boat sample
+22279,Pyhäselkä 9 Pyhäsaari,62.53073,29.73732,2016-06-14T10:20,0.0,11.5,boat sample
+2874,Kolmperä 1 Nuuksio,60.29253,24.59446,2016-07-13T13:00,1.0,19.8,boat sample
+21400,Oravilahti Kaivantolah.1,62.59009,27.61448,2016-08-08T15:15,1.0,21.1,boat sample
+11643,Urajärvi 025,60.93007,26.43246,2016-08-23T10:30,1.0,19.4,boat sample
+53853,Melavesi 4,62.92737,28.11554,2016-09-15T11:00,1.0,13.6,boat sample
+12234,Vekaranjärvi 025,61.11161,27.00627,2016-11-02T10:00,1.0,3.8,boat sample
+17114,Leväsenlampi 645,62.85609,27.62814,2017-03-09T08:38,1.0,2.8,boat sample
+19879,Rikkavesi 26,62.80724,28.74926,2017-03-28T11:10,1.0,1.2,boat sample
+52799,Saravesi 24,62.39,26.01937,2017-06-12T12:58,0.0,15.0,boat sample
+7721,Vanaja 48 Tuomonsaaret,61.18539,24.01535,2017-07-13T12:05,1.0,18.2,boat sample
+23937,Palojärvi 7,62.81344,30.49781,2017-08-03T14:05,1.0,18.5,boat sample
+2216,"Valajärvi, Martinniemi 2",60.79525,24.49147,2017-08-17T11:00,0.0,18.9,boat sample
+21219,Hirvijärvi 06,62.97403,26.90691,2017-08-31T12:35,0.0,14.3,boat sample
+1524,Sääksjärvi pohjoisosa 2,60.51462,24.66152,2017-10-18T10:20,1.0,8.3,boat sample
+10326,Saimaa Suomensalo 202,61.16348,28.43444,2018-02-27T10:30,1.0,0.4,boat sample
+20859,Nilakka 3,63.17576,26.37153,2018-03-21T14:45,1.0,0.2,boat sample
+43893,Kaivovesi,62.20615,25.94828,2018-05-23T17:10,1.0,16.2,boat sample
+11001,Haapajärvi 015,60.93105,28.28743,2018-07-03T12:35,1.0,16.2,boat sample
+7591,Pyhäjä Sorvanselkä,61.40298,23.4743,2018-07-30T12:02,1.0,24.4,boat sample
+52098,Lavajärvi,62.22064,23.31114,2018-08-14T10:00,1.0,17.2,boat sample
+10523,Saimaa Kytönen 046,61.26116,28.74051,2018-08-29T08:51,1.0,18.9,boat sample
+9668,Isojärvi Sotamiehenluoto,61.72749,21.89072,2018-10-09T11:20,1.0,7.8,boat sample
+36784,KEMIJÄRVI LAUTALAHTI 102,66.53208,27.21874,2019-02-12T10:17,1.0,0.9,boat sample
+52098,Lavajärvi,62.22064,23.31114,2019-03-19T08:30,1.0,3.7,boat sample
+58889,Saimaa Riutanselkä 546,61.14277,27.98156,2019-05-15T12:36,1.0,9.6,boat sample
+33588,Kevättijärvi,64.7429,29.74089,2019-07-11T10:15,1.0,14.2,boat sample
+25979,Vihanninjärvi,62.73093,24.79068,2019-08-08T14:03,1.0,16.7,boat sample
+12682,Torsa 012,61.42117,29.17899,2019-08-26T15:57,1.0,17.0,boat sample
+64143,Vaskivesi Jäähdyslahti,62.18204,23.81696,2019-10-07T14:45,1.0,8.1,boat sample
+66726,Lievest.purkuputken ed.,62.2657,26.18028,2020-02-25T13:45,1.0,0.8,boat sample
+13117,Harvio 256,61.58654,27.6588,2020-03-18T12:12,1.0,2.2,boat sample
+51796,Joutsansalmi 2,61.73739,26.11872,2020-06-01T11:06,1.0,16.1,boat sample
+583,Pilvijärvi eteläosa 1,60.31134,25.30296,2020-07-07T09:30,1.0,19.8,boat sample
+18716,Juurusvesi 6,63.0593,27.79091,2020-07-29T11:45,0.0,19.6,boat sample
+8797,Kankarinjärvi,62.19036,23.10593,2020-08-13T11:55,1.0,19.6,boat sample
+10512,Haapavesi Hämeens 053,61.26035,28.85403,2020-08-26T11:00,0.0,18.9,boat sample
+6751,Kakskerranj Harjattula,60.3678,22.25774,2020-09-21T10:08,1.0,14.3,boat sample
+26286,Lievejärvi,61.58533,24.9305,2020-10-28T13:36,1.0,7.3,boat sample
+58641,Saimaa Kaupunginl 535,61.06421,28.18835,2021-03-09T10:55,1.0,0.5,boat sample
+83021,Ruuppalampi,62.12769,23.37841,2021-03-24T15:10,1.0,0.5,boat sample
+14690,Vangasjärvi 026,62.31448,27.06703,2021-06-09T12:03,1.0,21.2,boat sample
+26260,Iso-Liesjärvi,62.44935,24.80808,2021-07-12T12:32,1.0,24.8,boat sample
+10436,Saimaa Kolarinlahti 037,61.14949,28.50971,2021-08-02T12:55,1.0,20.7,boat sample
+1661,Vanajav.Miemalanselkä 40,60.9548,24.52925,2021-08-16T15:40,1.0,19.4,boat sample
+15533,Härkäjärvi 026,62.1077,26.8162,2021-08-26T13:38,0.0,15.3,boat sample
+23039,Pusonjärvi 36,62.98744,29.87435,2021-09-15T12:50,0.0,10.9,boat sample
+13282,Saarijärvi 159,61.68964,29.40602,2021-10-25T13:06,1.0,5.9,boat sample
+973,Bakträsk Lövnäsudden 1,60.18517,24.36624,2022-03-02T00:00,1.0,1.0,boat sample
+25501,Mäntyjärvi,63.03439,26.1685,2022-03-22T11:21,1.0,1.6,boat sample
+30967,Ukonjärvi,63.76192,28.22191,2022-06-07T11:30,0.0,13.4,boat sample
+10112,Simpelejärvi Kirkkos 016,61.57681,29.45239,2022-07-14T09:42,1.0,22.4,boat sample
+52592,Pienivesi 5,63.85957,27.42755,2022-08-08T11:10,1.0,17.7,boat sample
+9130,Kirkkojärvi,61.45657,24.06145,2022-08-19T00:00,1.0,22.5,boat sample
+17186,Kallavesi Kuopionlahti 4,62.88463,27.68609,2022-09-06T13:25,1.0,13.8,boat sample
+66726,Lievest.purkuputken ed.,62.2657,26.18028,2022-10-20T00:00,1.0,8.6,boat sample
+8842,Kotojärvi,61.99667,22.7996,2023-03-02T09:17,1.0,0.8,boat sample
+85024,Nurmijärvi Kummiins 086,61.36259,29.18485,2023-03-23T12:25,1.0,1.0,boat sample
+33697,Ruokojärvi 012,64.70267,29.23477,2023-06-07T11:00,1.0,11.4,boat sample
+37663,VUONTISJÄRVI KYLÄ 1     ,68.43606,23.98988,2023-07-17T09:45,0.2,18.3,boat sample
+9053,Mallasv 105,61.29157,24.14675,2023-08-09T10:53,1.0,19.5,boat sample
+58841,Kuolimo Liisansaari 267,61.34115,27.4216,2023-08-23T00:00,0.0,20.2,boat sample
+1158,Lohjanj. Aurlahti 53,60.24951,24.03428,2023-09-18T11:57,0.0,17.0,boat sample
+36941,KOSTAMOJÄRVI 2,66.78474,27.45141,2023-12-13T10:59,1.0,0.8,boat sample
+61002,"Oinasjärvi, purkupaik 1A",60.53911,23.77521,2024-03-12T12:00,1.0,1.8,boat sample
+35326,Saunajärvi 6,63.90102,29.97913,2024-04-18T11:30,1.0,1.0,boat sample
+1267,Kirkkojärvi keskiosa 16,60.40898,24.30924,2024-06-27T10:46,0.0,23.0,boat sample
+21424,P-Kallavesi Neulalahti 2,62.89606,27.61857,2024-07-26T11:40,1.0,21.4,boat sample
+61123,Iso-Jälä 13,63.00686,27.75438,2024-08-14T11:10,1.0,20.0,boat sample
+49374,Pieni-Virmas Myllyselkä4,62.87723,27.00503,2024-08-27T12:25,1.0,18.0,boat sample
+10174,Saimaa Luukkaansalmi 003,61.07934,28.24961,2024-10-07T13:05,1.0,13.5,boat sample
+2752,Loojärvi keskiosa 1,60.20985,24.51362,2025-02-24T11:25,1.0,1.6,boat sample
+16159,Saittajärvi 138,62.64447,27.36394,2025-03-18T12:43,1.0,1.7,boat sample
+29959,Torankijärvi to 1,65.95407,29.18297,2025-05-26T14:40,1.0,9.5,boat sample
+25917,Löytänä,62.89177,25.04478,2025-07-14T11:30,1.0,22.5,boat sample
+24505,Päijänne Kuhmoinen 2,61.53867,25.18558,2025-08-07T11:40,1.0,22.5,boat sample
+25614,Poikkeusjärvi,63.3683,24.92553,2025-08-21T11:15,1.0,15.6,boat sample
+421,Kanteleenjärvi Holma 1,60.66092,25.67535,2025-09-18T10:50,0.0,14.9,boat sample
+71854,Rautav Evonlahti,61.3434,23.00046,2025-11-12T00:00,1.0,6.6,boat sample
+2324,"Viralanjärvi, keskiosa 1",60.8975,24.53826,2026-03-11T09:40,1.0,2.1,boat sample
+36796,KEMIJÄRVI LEHTOSALMI 58,66.56235,27.71448,2026-05-25T10:07,1.0,12.6,boat sample
+98568,Kursunkijärvi 1,66.43421,25.73832,2026-07-13T10:55,0.0,19.3,boat sample
+35690,Luppojärvi,65.05881,27.44539,2026-08-12T11:30,0.0,14.8,boat sample
+49640,SEVERIJÄRVI KARJAKANS.6 ,66.4716,27.33363,2026-09-02T09:15,1.0,15.1,boat sample
+31011,Iso-Savonjärvi,63.94323,28.08742,2026-12-15T12:15,1.0,0.3,boat sample

@@ -1,0 +1,187 @@
+{
+ "daily places": {
+  "readings": 509797,
+  "spikes": 10,
+  "used": 509771,
+  "first": "1916-04-30",
+  "last": "2026-12-30"
+ },
+ "boat samples": {
+  "samples": 516296,
+  "used": 516134,
+  "first": 1949,
+  "last": 2026
+ },
+ "August": {
+  "years": "1945-2026",
+  "n_years": 72,
+  "places": 64,
+  "degrees_per_decade": 0.253,
+  "chance_percent": 0.11
+ },
+ "May": {
+  "years": "1945-2026",
+  "n_years": 71,
+  "places": 56,
+  "degrees_per_decade": 0.404,
+  "chance_percent": 0.01
+ },
+ "June": {
+  "years": "1945-2026",
+  "n_years": 72,
+  "places": 63,
+  "degrees_per_decade": 0.21,
+  "chance_percent": 1.42
+ },
+ "July": {
+  "years": "1945-2026",
+  "n_years": 72,
+  "places": 63,
+  "degrees_per_decade": 0.211,
+  "chance_percent": 4.54
+ },
+ "September": {
+  "years": "1945-2026",
+  "n_years": 73,
+  "places": 64,
+  "degrees_per_decade": 0.316,
+  "chance_percent": 0.08
+ },
+ "October": {
+  "years": "1945-2026",
+  "n_years": 72,
+  "places": 62,
+  "degrees_per_decade": 0.32,
+  "chance_percent": 0.41
+ },
+ "August, boat samples": {
+  "years": "1962-2026",
+  "n_years": 65,
+  "places": 2337,
+  "degrees_per_decade": 0.344,
+  "chance_percent": 0.22
+ },
+ "August without first ten years": {
+  "years": "1961-2026",
+  "n_years": 66,
+  "places": 64,
+  "degrees_per_decade": 0.315,
+  "chance_percent": 0.32
+ },
+ "August without last ten years": {
+  "years": "1945-2016",
+  "n_years": 62,
+  "places": 64,
+  "degrees_per_decade": 0.263,
+  "chance_percent": 0.49
+ },
+ "August, lakes": {
+  "years": "1945-2026",
+  "n_years": 82,
+  "places": 44,
+  "degrees_per_decade": 0.196,
+  "chance_percent": 0.35
+ },
+ "August, rivers": {
+  "years": "1961-2026",
+  "n_years": 59,
+  "places": 20,
+  "degrees_per_decade": 0.323,
+  "chance_percent": 0.48
+ },
+ "August, south of 64 degrees": {
+  "years": "1938-2026",
+  "n_years": 89,
+  "places": 45,
+  "degrees_per_decade": 0.202,
+  "chance_percent": 0.11
+ },
+ "August, north of 64 degrees": {
+  "years": "1961-2026",
+  "n_years": 66,
+  "places": 19,
+  "degrees_per_decade": 0.25,
+  "chance_percent": 1.2
+ },
+ "made up, no warming: passes, percent": 4.5,
+ "made up, 0.2 per decade: found, percent": 81.5,
+ "made up, 0.3 per decade: found, percent": 99.5,
+ "August, daily against boat, same years": {
+  "years": 65,
+  "correlation": 0.979
+ },
+ "yearly August": {
+  "1945": 0.84,
+  "1946": 0.13,
+  "1947": 0.24,
+  "1948": -1.62,
+  "1949": -2.05,
+  "1950": 0.35,
+  "1961": -0.85,
+  "1962": -2.54,
+  "1963": 0.18,
+  "1964": -1.2,
+  "1965": -2.25,
+  "1966": -0.83,
+  "1967": 0.75,
+  "1968": -0.95,
+  "1969": 1.0,
+  "1970": 0.18,
+  "1971": -0.35,
+  "1972": 0.58,
+  "1973": -0.52,
+  "1974": -0.98,
+  "1975": 0.02,
+  "1976": -0.59,
+  "1977": -1.07,
+  "1978": -1.26,
+  "1979": 0.08,
+  "1980": 0.66,
+  "1981": -1.14,
+  "1982": -0.49,
+  "1983": -0.77,
+  "1984": -0.3,
+  "1985": -0.21,
+  "1986": -1.38,
+  "1987": -3.54,
+  "1988": -1.13,
+  "1989": -0.37,
+  "1990": 0.24,
+  "1991": 0.93,
+  "1992": -2.11,
+  "1993": -1.0,
+  "1994": 0.85,
+  "1995": -0.4,
+  "1996": 1.29,
+  "1997": 1.39,
+  "1998": -1.07,
+  "1999": -0.97,
+  "2000": 0.11,
+  "2001": -0.13,
+  "2002": 2.37,
+  "2003": 1.31,
+  "2004": 0.64,
+  "2005": 0.41,
+  "2006": 1.92,
+  "2007": 1.6,
+  "2008": -1.17,
+  "2009": 0.87,
+  "2010": 1.57,
+  "2011": 0.95,
+  "2012": 0.22,
+  "2013": 1.13,
+  "2014": 2.01,
+  "2015": 0.81,
+  "2016": 0.08,
+  "2017": -0.29,
+  "2018": 1.76,
+  "2019": -0.65,
+  "2020": 0.68,
+  "2021": -0.36,
+  "2022": 1.57,
+  "2023": 1.54,
+  "2024": 1.87,
+  "2025": 1.35,
+  "2026": 0.06
+ }
+}

@@ -1,11 +1,11 @@
 """Turn a country's daily sea temperatures into stations.csv and normals.csv, the files the sea map is drawn from.
 
-usage: python3 sea/make_normals.py XX days.csv       standard library only
+usage: python3 sea/make_normals.py XX days.csv      or lakes/XX for lakes and rivers.        standard library only
 Input columns: id,name,lat,lon,day,mean_c (others are ignored), one row per station and day. Values under -1 or over 32 C are left out.
 normals.csv: the year is cut into 36 stretches (three a month: days 1-10, 11-20, 21-end). For each station and stretch: the number of days,
 the average, and the coldest and warmest tenth of days. Only stretches with days from at least 3 years. A moved buoy gets its last place."""
 import csv, collections, os, sys
-H = os.path.dirname(os.path.abspath(__file__)); cc = sys.argv[1]; S = collections.defaultdict(list); out = 0
+H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); cc = sys.argv[1] if '/' in sys.argv[1] else 'sea/' + sys.argv[1]; S = collections.defaultdict(list); out = 0
 for r in csv.DictReader(open(sys.argv[2], encoding='utf-8')):
     if not r['mean_c'] or not r['id']: continue
     v = float(r['mean_c'])
