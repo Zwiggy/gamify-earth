@@ -22,10 +22,26 @@
 - South of 64 degrees (10 places, from 1973) 4.2 days earlier every ten years, north of it (28 places, from 1941) 1.0 day.
 - Places that may be regulated (461, from 1901): 1.5 days earlier. Dams have their part in that, so it proves nothing about the weather.
 
-**Checks**
+## The same question in small brooks
+**Yes there too, about 16 days earlier than in 1958, and more firmly than in the rivers.** Rivers need power stations and dams to be steered, and brooks this small have no power station. The rule was [written down and published](plan.md) before any trend in them was looked at.
+
+| What | Places | Years | Change per ten years | How often chance does as well |
+|---|---|---|---|---|
+| **Half of January-June's water gone by, brooks** | 59 | 1958-2025 | **2.4 days earlier** | **0.03 %** (needed: under 5 %) |
+| without the first ten years | 59 | 1968-2025 | 2.9 days earlier | 0.14 % |
+| without the last ten years | 59 | 1958-2015 | 2.1 days earlier | 0.49 % |
+| Brooks, the years both have | 59 | 1959-2025 | 2.3 days earlier | 0.51 % |
+| The 36 unregulated rivers, the same years | 36 | 1959-2025 | 1.5 days earlier | 2.0 % |
+
+- **This is not a wholly separate proof.** Brooks and rivers live under the same weather, and their early and late years mostly match (correlation 0.83).
+- Ditches dug in forests and fields make water run off sooner, so they may explain a part.
+- Made-up years with no change passed 3 % of the time (5 % expected). A change of 2 days every ten years was found 88 % of the time.
+- All numbers: [brooks/result.json](brooks/result.json).
+
+**Checks on the river test**
 - Made-up years with no change passed 4 % of the time (5 % expected).
 - A change of 1 day every ten years was found half the time, 2 days nearly always (98 %).
 - Without the first ten years: 2.1 days earlier (chance 0.9 %). Without the last ten: 1.6 days (5.8 %).
 - **Changed after the first results:** filled-in stretches of over 30 days were left out. The main result stayed at 1.6 days.
 
-**Run it again:** `fetch.py flow`, `clean.py flow`, `test.py flow`. All numbers: [result.json](result.json).
+**Run it again:** `fetch.py flow`, `clean.py flow`, `test.py flow`. For the brooks `fetch.py brook`, `clean.py brook`, `brooks.py`. All numbers: [result.json](result.json).

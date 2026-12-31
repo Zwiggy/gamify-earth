@@ -9,4 +9,5 @@
 - **Zero can be real.** Some channels are dry most of the year, such as old riverbeds beside power stations. Those with no usual flow are not on the drawn map.
 - **The same river counted twice:** a big river has many places along it. The circles are not to be added up.
 - **"Usual" means 1991-2026,** at places with at least 8 years. It is not the official 30-year average.
+- **Small brooks:** 1,259,849 days from 99 places, 1931-2026, in the folder [brooks](brooks/stations.csv). They are given as litres a second from each square kilometre of land, so they cannot be compared with the rivers' numbers. The service adds new days about once a year, so they are never live. 65 have a usual year. Many were chosen to study ditches and logging in the forest, so they are not untouched nature.
 - **Names:** "(lake outlet)" is the service's word *luusua*, the place where a river leaves its lake.

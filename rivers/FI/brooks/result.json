@@ -1,0 +1,47 @@
+{
+ "brooks": 97,
+ "middle of the half-year's water in the brooks, day of the year": {
+  "years": "1958-2025",
+  "n_years": 68,
+  "places": 59,
+  "usual": 115.2,
+  "change_per_decade": -2.442,
+  "chance_percent": 0.03
+ },
+ "brooks, the years both have": {
+  "years": "1959-2025",
+  "n_years": 67,
+  "places": 59,
+  "usual": 115.2,
+  "change_per_decade": -2.312,
+  "chance_percent": 0.51
+ },
+ "the 36 unregulated rivers, the same years": {
+  "years": "1959-2025",
+  "n_years": 67,
+  "places": 36,
+  "usual": 129.6,
+  "change_per_decade": -1.488,
+  "chance_percent": 2.01
+ },
+ "middle of the half-year's water in the brooks, day of the year, without the first ten years": {
+  "years": "1968-2025",
+  "n_years": 58,
+  "places": 59,
+  "usual": 115.2,
+  "change_per_decade": -2.932,
+  "chance_percent": 0.14
+ },
+ "middle of the half-year's water in the brooks, day of the year, without the last ten years": {
+  "years": "1958-2015",
+  "n_years": 58,
+  "places": 59,
+  "usual": 115.2,
+  "change_per_decade": -2.134,
+  "chance_percent": 0.49
+ },
+ "made up, change of 0 per decade: passes, percent": 3.0,
+ "made up, change of -1 per decade: passes, percent": 35.5,
+ "made up, change of -2 per decade: passes, percent": 88.5,
+ "the two sets go together, year by year (correlation)": 0.83
+}

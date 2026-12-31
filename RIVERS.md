@@ -30,6 +30,8 @@ python3 tools/rivers.py                                # checks everything and r
 
 **Optional:** `years.csv` (`year,value`, each year against the average one), and `years_note` in `source.json` that says what the bars show.
 
+**Also optional:** the height of rivers goes in `levels/XX/rivers/`, and small brooks (litres a second from each square kilometre) in `rivers/XX/brooks/`. Each needs `stations.csv` and `normals.csv`, made by the same script: `python3 rivers/make_normals.py levels/XX/rivers days.csv`. They come on the map but give no points of their own.
+
 **Live:** if the source is a running service, needs no key and lets web pages read it, add it to `NETS` in `docs/rivers-layer.js`.
 
 **Safety:** this is not a flood warning service. Never write anything that tells people a river is safe.

@@ -39,7 +39,7 @@ def level(i, a, G):
 
 
 def tables(path, f):
-    A = pd.read_csv(path, usecols=['id', 'name', 'lat', 'water', 'basin', 'number', 'regulated'], dtype={'number': str, 'regulated': str}).drop_duplicates('id').set_index('id')
+    A = pd.read_csv(path, usecols=['id', 'name', 'lat', 'water', 'basin', 'number', 'regulated'], dtype={'number': str, 'regulated': str, 'water': str}).drop_duplicates('id').set_index('id')
     d = pd.DataFrame([(*r, h) for (i, h), (a, G) in grids(path).items() for r in f(i, a, G)], columns=['place', 'y', 'q', 't', 'part']); d['share'] = 100 * d.t / d.groupby(['place', 'part', 'q']).t.transform('mean'); return A, d
 
 

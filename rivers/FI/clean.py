@@ -13,6 +13,7 @@ OUT = {4, *range(101, 108), 110, 117}
 FREE = {1412, 1318, 3576, 1347, 1235, 1413, 1409, 1316, 1204, 1406, 1111, 1389, 1427, 1400, 896, 1202, 1203, 1230, 1335, 1336, 1425, 1391, 1393, 1396, 1317, 1410, 1426, 1374, 1377, 1378, 1390, 1397, 1197, 1198, 1315, 1200, 1120, 1076, 1348, 1349, 1341, 1411}
 
 
+def side(n): m = re.search(r',\s*(ylä|ala|y)(vesi)?\s*$', n, re.I) or re.search(r'\s(ylä|ala)vesi\s*$', n, re.I); return '' if not m else ' (downstream side)' if m[1].lower() == 'ala' else ' (upstream side)'      # of a dam or rapids
 def tidy(n): return re.sub(r'\s*-\s*luusua', ' (lake outlet)', L.tidy(n.replace('Ylävesi', 'ylä').replace('Alavesi', 'ala')))
 
 
@@ -32,7 +33,7 @@ def read(kind, files):
     d = pd.concat([pd.read_csv(f) for f in files]).drop_duplicates(['id', 'day']).sort_values(['id', 'day']); n = len(d); m = d.flag.isin(OUT); k = {'rows': n, 'marked': int(m.sum())}; d = d[~m & d.value.notna()]
     f = d.flag == 1; q = ((f != f.shift()) | (d.id != d.id.shift())).cumsum(); x = f & (q.map(q.value_counts()) > 30); k['filled in for over 30 days'] = int(x.sum()); d = d[~x]
     G = pd.read_csv(H + '/../../levels/FI/regulated.csv').groupby('lake_id').from_year.min(); r = lambda j: 'no' if j not in G.index else str(int(G[j])) if G[j] == G[j] else 'yes'
-    A = pd.DataFrame([dict(id=p['Paikka_Id'], name=tidy(p['Nimi']), lat=L.dms(p['KoordLat']), lon=L.dms(p['KoordLong']), water=re.sub(r'\s*\(.*?\)\s*(x\d+)?|\s*x\d+$', '', p['JarviNimi'] or '').strip(), basin=p['PaaVesalNimi'].strip(), number=p['JarviNro'] or '', regulated=('no' if p['Paikka_Id'] in FREE else '') if kind == 'flow' else '' if kind in ('height', 'brook') or r(p['Jarvi_Id']) == 'no' and not same(p) else r(p['Jarvi_Id'])) for p in P]).drop_duplicates('id'); d['part'] = 0
+    A = pd.DataFrame([dict(id=p['Paikka_Id'], name=re.sub(r',?\s+(ylä|ala)(vesi)?$', '', tidy(p['Nimi']), flags=re.I) + side(p['Nimi']) if kind == 'height' else tidy(p['Nimi']), lat=L.dms(p['KoordLat']), lon=L.dms(p['KoordLong']), water=re.sub(r'\s*\(.*?\)\s*(x\d+)?|\s*x\d+$', '', p['JarviNimi'] or '').strip(), basin=p['PaaVesalNimi'].strip(), number=p['JarviNro'] or '', regulated=('no' if p['Paikka_Id'] in FREE else '') if kind == 'flow' else '' if kind in ('height', 'brook') or r(p['Jarvi_Id']) == 'no' and not same(p) else r(p['Jarvi_Id'])) for p in P]).drop_duplicates('id'); d['part'] = 0
     if kind == 'height': A = A[~A.name.str.contains(SEA)].copy(); A['water'] = [n.split(', ')[-1] if LAKE(n) else '' for n in A.name]; d = d[d.id.isin(A.id)]
     if kind in ('level', 'height'): q = stretches(d); short = q.map(q.value_counts()) < 60; k['short stretches'] = int(short.sum()); d = d[~short].copy(); q = stretches(d); d['part'] = q.groupby(d.id).transform('max') - q; k['places with a new zero'] = int(d[d.part > 0].id.nunique())
     x = lone(d, kind, A.id[A.regulated == 'no']); k['lone days'] = int(x.sum()); return d[~x], A, k
