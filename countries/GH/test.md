@@ -75,7 +75,7 @@ on WGLC's longer 2010-2025 record. The two networks rank the 312 cells alike (ra
 busiest cells side by side in the south-west (centre 5.375 N, 2.125 W here, 11.077 strokes per km2 a year; WGLC
 5.375 N, 2.375 W, 2.383). Neighbours from the same file agree in kind: Burkina Faso, lit to the north, has 7.143
 per km2 a year south of 11.0 N against Ghana's 6.209 at least 10.0 N, and its latitude bands continue Ghana's
-north (10-11 N: Burkina Faso 7.251, Ghana 6.217; 9-10 N: 6.511 against 6.173); Togo, lit to the east, has 6.577 per km2 a year and Cote d'Ivoire, still dark, reads 5.052 from the same file, Togo's bands running with Ghana's
+north (10-11 N: Burkina Faso 7.251, Ghana 6.217; 9-10 N: 6.511 against 6.173); Togo to the east has 6.577 per km2 a year and Cote d'Ivoire to the west 5.052, Togo's bands running with Ghana's
 busy east (8-9 N: Togo 6.387, Ghana east 8.383; 9-10 N: 7.861 against 7.345). Elevation is Copernicus DEM GLO-90
 (ESA); its highest sampled point in the grid cells is 853 m, near Afadjato's 885 m.
 

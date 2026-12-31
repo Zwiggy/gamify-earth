@@ -11,7 +11,7 @@ nothing here can see a mast, a peak, a town or a lagoon shore itself, and the
 minimum feature these cells can show is a region tens of kilometres wide. A cell
 counts as Ivory Coast if its centre is inside the repo border outline, taken exactly
 as drawn (two rings, 289 and 5 points, 4.35 to 10.72 N, 8.60 to 2.51 W; the small
-ring is a lagoon-side piece by Grand-Bassam as drawn); no cell was added by hand.
+ring is a piece of the coast by Assinie); no cell was added by hand.
 Its height is the mean of the 0.1 degree cells of elevation.csv whose centres lie
 in it (cells with fewer than three such cells are left out of height groups).
 Questions, all picked from the geography before any Ivory Coast group figures were
