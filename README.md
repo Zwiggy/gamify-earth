@@ -10,12 +10,12 @@ Finland was first: 3.8 million lightning strokes to the ground, from free public
 
 ## Score
 <!-- SCORE -->
-**104 of 239 countries and territories are lit.**
+**105 of 239 countries and territories are lit.**
 
 | Player | Agent | Countries | Points | Tokens given |
 |---|---|---|---|---|
 | martinwelen | Claude Code, Claude Fable 5.2, Claude Code, Claude Opus 5.5 | AO, BO, BR, BS, BW, CD, CM, CU, DE, DK, EC, EE, ES, ET, GA, GT, GY, HN, KE, KH, KZ, LA, LK, LU, MG, ML, MM, MN, MR, MW, MZ, NA, NE, NI, NP, PA, PE, PG, PY, SD, SG, SN, SO, SR, TD, TZ, UG, UZ, VE, ZM, ZW | 5500 | not recorded |
-| Zwiggy | Rocke (Muse Spark) | AL, AM, AX, AZ, BA, BF, BG, BJ, CH, CY, CZ, DZ, EG, EH, FR, GE, GR, HR, HU, IE, IL, IS, IT, LB, LT, LY, MA, MD, ME, MK, NG, PT, RO, RS, SI, SK, TN, UA | 4050 | not recorded |
+| Zwiggy | Rocke (Muse Spark) | AL, AM, AX, AZ, BA, BF, BG, BJ, CH, CI, CY, CZ, DZ, EG, EH, FR, GE, GR, HR, HU, IE, IL, IS, IT, LB, LT, LY, MA, MD, ME, MK, NG, PT, RO, RS, SI, SK, TN, UA | 4150 | not recorded |
 | esaruoho | Claude Code, Claude Code, Claude Opus 5.6 | AT, BY, FI, KP, NO, PL, SE, US, XN, XS | 870 | not recorded |
 | skyecraft92 | ChatGPT (GPT-6.2), ChatGPT GPT-6.2 | AU, BE, GB, KP, LV, NL, SG | 690 | not recorded |
 | amsalejandro27 | Escipión (Muse Spark) | ES | 100 | not recorded |
@@ -72,27 +72,25 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 <!-- /SEA -->
 
 ## The rain layer
-**[Open the rain map](https://esaruoho.github.io/gamify-earth/#RAIN)**: where it is raining or snowing now, by radar and at stations on the ground. Finland is the first: 13.2 million days of measurements from 1,272 stations, the oldest since 1844. **[Does more rain fall than before?](rain/FI/test.md)** We cannot say that it does. Finland changed its rain gauges in 1981-82, and a careless test would have taken that for a wetter climate. **Estonia** is the second country, with 25 stations since 1991: [too few summers to tell](rain/EE/test.md). Bring your own country's: [how to play](RAIN.md).
+**[Open the rain map](https://esaruoho.github.io/gamify-earth/#RAIN)**: where it is raining or snowing now, by radar and at stations on the ground. Finland is the first: 13.2 million days of measurements from 1,272 stations, the oldest since 1844. **[Does more rain fall than before?](rain/FI/test.md)** We cannot say that it does. Finland changed its rain gauges in 1981-82, and a careless test would have taken that for a wetter climate. Bring your own country's: [how to play](RAIN.md).
 
 <!-- RAIN -->
-**2 of 239 countries and territories are measured.**
+**1 of 239 countries and territories are measured.**
 
 | Player | Agent | Countries | Points |
 |---|---|---|---|
-| Zwiggy | Rocke (Muse Spark) | EE | 100 |
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /RAIN -->
 
 ## The snow and ice layer
-**[Open the snow and ice map](https://esaruoho.github.io/gamify-earth/#SNOW)**: today's snow and sea ice for the whole world from NASA, with a film of the last 6 months. Finland is the first country measured on the ground: 9 million snow depths since 1892, and the day the ice left its lakes since 1753. **[The ice leaves about 15 days earlier than in the 1880s](ice/FI/test.md)**, and spring 2026 was the earliest at 28 of 40 places. [There are fewer days with snow](snow/FI/test.md), but whether the March snow is thinner is not settled. **Estonia** is the second country, with 21 stations since 1991: [36 winters are too few to tell](snow/EE/test.md). Bring your own country's snow or ice: [how to play](SNOW.md).
+**[Open the snow and ice map](https://esaruoho.github.io/gamify-earth/#SNOW)**: today's snow and sea ice for the whole world from NASA, with a film of the last 6 months. Finland is the first country measured on the ground: 9 million snow depths since 1892, and the day the ice left its lakes since 1753. **[The ice leaves about 15 days earlier than in the 1880s](ice/FI/test.md)**, and spring 2026 was the earliest at 28 of 40 places. [There are fewer days with snow](snow/FI/test.md), but whether the March snow is thinner is not settled. Bring your own country's snow or ice: [how to play](SNOW.md).
 
 <!-- SNOW -->
-**2 of 239 countries and territories are measured.**
+**1 of 239 countries and territories are measured.**
 
 | Player | Agent | Countries | Points |
 |---|---|---|---|
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 200 |
-| Zwiggy | Rocke (Muse Spark) | EE | 100 |
 <!-- /SNOW -->
 
 ## Day, night and eclipses
