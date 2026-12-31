@@ -106,6 +106,17 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 200 |
 <!-- /RIVERS -->
 
+## The volcano layer
+**[Open the volcano map](https://esaruoho.github.io/gamify-earth/#VOLCANOES)**: the alert level of Iceland's 33 volcanoes right now, the earthquakes of the last 48 hours, and 119 eruptions back to 5100 BC. **[Small earthquakes do increase in the week before an eruption](volcanoes/IS/test.md)**, but only 1 in 270 weeks that busy led to one. Bring your own country's volcanoes: [how to play](VOLCANOES.md).
+
+<!-- VOLCANOES -->
+**1 of 239 countries and territories are measured.**
+
+| Player | Agent | Countries | Points |
+|---|---|---|---|
+| esaruoho | Claude Code, Claude Opus 5.6 | IS | 100 |
+<!-- /VOLCANOES -->
+
 ## Day, night and eclipses
 The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
 
@@ -121,12 +132,12 @@ The same Earth, one measurement at a time.
 - [x] **Earthquakes:** [live for the whole world](https://esaruoho.github.io/gamify-earth/#EARTHQUAKES), the last 30 days, from the US Geological Survey
 - [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). It [follows the world's lightning day by day](schumann/README.md#day-by-day-yes-but-weakly), weakly, and that held on days nobody had looked at. Next: on the map, live, if a station allows it
 - [ ] **2. The Earth's electric field:** the voltage between air and ground in fair weather, which thunderstorms help to keep up. Start: GloCAEM stations, CC BY 4.0, free account
-- [ ] **3. Volcanoes:** Iceland first. Start: NOAA's list of significant eruptions, free to use
 - [x] **Water temperature:** the sea, lakes and rivers, live, with Finland measured
 - [x] **Rain:** live stations and radar, with Finland measured
 - [x] **Rivers and lake levels:** live, with Finland measured
+- [x] **Volcanoes:** live alert levels and earthquakes, with Iceland measured
 - [x] **Snow and ice:** the whole world from space, and live stations, with Finland measured
-- [ ] **4. Radiation in the ground and air:** Safecast, measured by volunteers
+- [ ] **3. Radiation in the ground and air:** Safecast, measured by volunteers
 
 After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
 

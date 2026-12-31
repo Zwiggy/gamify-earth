@@ -14,7 +14,7 @@ def need(ok, msg):
         bad.append(msg)
 
 
-def read(name, drawn):
+def read(name, drawn, proof=PROOF):
     """Every country in the folder `name`. drawn(folder, country entry) adds what the map needs, from level 3 up."""
     A, C = f'{ROOT}/{name}', {}
     for cc in sorted(d for d in os.listdir(A) if re.fullmatch('[A-Z]{2}', d)):
@@ -22,7 +22,7 @@ def read(name, drawn):
         try:
             need(cc in BORDERS, f'{name}/{cc}: not a country code in data/borders.json')
             n = 0
-            for k, files in PROOF.items():
+            for k, files in proof.items():
                 if not all(os.path.exists(f'{d}/{f}') for f in files):
                     break
                 n = k
@@ -69,7 +69,7 @@ def finish(tag, var, C, P, word, extra={}):
     P = sorted(({**p, 'agents': sorted(p['agents']), 'countries': sorted(p['countries'])} for p in P.values()), key=lambda p: -p['points'])
     js = json.dumps(dict(c=C, **extra, people=P, points=POINTS), ensure_ascii=False, separators=(',', ':'))
     open(f'{ROOT}/docs/{tag}.js', 'w', encoding='utf-8').write(f'const {var}={js};\n')
-    lit = {cc for D in (C, *extra.values()) for cc in D if D[cc]['l'] >= 3}
+    lit = {cc for D in (C, *(v for v in extra.values() if isinstance(v, dict))) for cc in D if D[cc]['l'] >= 3}
     T = f'**{len(lit)} of {len(BORDERS)} countries and territories are measured.**\n\n| Player | Agent | Countries | Points |\n|---|---|---|---|\n' + ''.join(
         f"| {p['human']} | {', '.join(p['agents'])} | {', '.join(p['countries'])} | {p['points']} |\n" for p in P)
     t = open(ROOT + '/README.md', encoding='utf-8').read(); m = tag.upper()

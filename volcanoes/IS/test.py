@@ -1,6 +1,7 @@
 """Do small earthquakes warn before a volcano erupts? Follows volcanoes/IS/plan.md. usage: python3 volcanoes/IS/test.py DIR     (the folder fetch.py filled; needs numpy, pandas, matplotlib)
 Writes result.json, before.csv (one row per eruption) and before.png."""
 import glob, json, os, sys
+from multiprocessing import Pool
 import numpy as np, pandas as pd
 H = os.path.dirname(os.path.abspath(__file__)); KM, MAG, QUIET, SPAN = 20, 1., 60, 365; R0 = pd.Timestamp('1992-01-01')
 E = {'GRV': '1996-09-30 1998-12-18 2004-11-01 2011-05-21', 'HEK': '2000-02-26', 'EYJ': '2010-03-20 2010-04-14', 'BAR': '2014-08-29',
@@ -47,6 +48,14 @@ def test(X, starts, w, n, g, keep=None):
     Z /= m; return real, 100 * (1 + int((Z >= real).sum())) / (n + 1), m, A
 
 
+def fake(a):
+    k, up, X, T = a; r = np.random.default_rng(100 + k); L = len(next(iter(X.values()))); Y = {c: x.copy() for c, x in X.items()}; Q = {c: sorted((t + int(r.integers(0, L))) % L for t in D) for c, D in T.items()}
+    if up:
+        for c, D in Q.items():
+            for t in D: b = max(0, t - 7); Y[c][b:t] = Y[c][b:t] + r.poisson(2 * max(.15, np.mean(X[c][max(0, t - 365):t + 365])), t - b)
+    return test(Y, Q, 7, 500, r)[1] < 5
+
+
 if __name__ == '__main__':
     g = np.random.default_rng(1); n, used, X = daily(sys.argv[1]); day = lambda s: (pd.Timestamp(s) - R0).days; T = {c: [day(s) for s in v.split()] for c, v in E.items()}; F = {}
     for c, D in T.items():
@@ -64,16 +73,12 @@ if __name__ == '__main__':
     for c in X:
         s, bad = O[c]; ok = [t for t in range(7, L - 7) if not bad[t]][::7]; b = [t for t in ok if A7[c][t] >= mid]; busy += len(b); hit += sum(any(t <= u < t + 7 for u in T[c]) for t in b)
     R['false alarms'] = {'rank of the middle eruption week': mid, 'separate weeks at least that busy': busy, 'followed by an eruption within 7 days': hit}; print(R['false alarms'])
-    def fake(k, up):
-        r = np.random.default_rng(100 + k); Y = {c: x.copy() for c, x in X.items()}; Q = {c: sorted((t + int(r.integers(0, L))) % L for t in D) for c, D in T.items()}
-        if up:
-            for c, D in Q.items():
-                for t in D: a = max(0, t - 7); Y[c][a:t] = Y[c][a:t] + r.poisson(2 * max(.15, np.mean(X[c][max(0, t - 365):t + 365])), t - a)
-        return test(Y, Q, 7, 500, r)[1] < 5
-    for up, k in ((False, 100), (True, 40)): v = 100 * float(np.mean([fake(i, up) for i in range(k)])); R['made up, ' + ('three times the usual quakes' if up else 'no link') + ': passes, percent'] = round(v, 1); print('fake', up, v, flush=True)
+    for up, k in ((False, 200), (True, 100)):
+        with Pool(5) as pool: v = 100 * float(np.mean(pool.map(fake, [(i, up, X, T) for i in range(k)])))
+        R['made up, ' + ('three times the usual quakes' if up else 'no link') + ': passes, percent'] = round(v, 1); print('fake', up, v, flush=True)
     json.dump(R, open(H + '/result.json', 'w'), indent=1)
     import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
     plt.rcParams.update({'text.color': '#e6edf3', 'axes.labelcolor': '#e6edf3', 'xtick.color': '#b8c3ce', 'ytick.color': '#e6edf3', 'font.size': 11}); f, a = plt.subplots(figsize=(10, 7), facecolor='#0d1117'); a.set_facecolor('#0d1117'); V = {v['code']: v['name'] for v in json.load(open(sys.argv[1] + '/volcanoes.json'))}; y = np.arange(len(B))[::-1]
     a.axvspan(0, 50, color='#161d27'); a.axvline(50, color='#7d8a98', lw=1, ls='--'); a.hlines(y, 50, B.rank_7_days, color='#3b4757', lw=2); a.scatter(B.rank_7_days, y, s=70, c=['#ff6b4a' if v == 'yes' else '#f2b04a' for v in B.after_a_year_of_quiet], zorder=3)
-    a.set_yticks(y, [f'{V[c]}, {d}' for c, d in zip(B.volcano, B.eruption)]); a.set_xlim(0, 103); a.set_xlabel('Rank of the week before the eruption: 100 = no week within a year had more earthquakes, 50 = an ordinary week'); a.set_title('Earthquakes in the week before each eruption (red: after a year of quiet)', fontsize=13); a.spines[:].set_visible(False); a.tick_params(length=0)
+    a.set_yticks(y, [f'{V[c]}, {d}' for c, d in zip(B.volcano, B.eruption)]); a.set_xlim(0, 103); a.set_xlabel('Rank of the week before: 100 = no week within a year had more, 50 = an ordinary week'); a.set_title('Earthquakes in the week before each eruption (red: after a year of quiet)', fontsize=13); a.spines[:].set_visible(False); a.tick_params(length=0)
     f.text(.5, .01, 'Data: Icelandic Meteorological Office, CC BY 4.0, processed.', ha='center', fontsize=9, color='#9aa7b4'); f.tight_layout(rect=(0, .03, 1, 1)); f.savefig(H + '/before.png', dpi=110, facecolor=f.get_facecolor())

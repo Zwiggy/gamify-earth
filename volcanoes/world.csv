@@ -1,0 +1,280 @@
+name,country,lat,lon,eruptions,first_year,last_year,largest,deaths
+Merapi,Indonesia,-7.54,110.446,28,1587,2017,4,5536
+Etna,Italy,37.748,14.999,25,-141,2018,3,16123
+Semeru,Indonesia,-8.108,112.922,25,1860,2022,4,1027
+Mayon,Philippines,13.257,123.685,19,1766,2018,4,4704
+Vesuvius,Italy,40.821,14.426,18,-2420,1944,5,6906
+Kelud,Indonesia,-7.935,112.314,18,1311,2014,5,15464
+Asamayama,Japan,36.406,138.523,18,1596,1961,4,2360
+Asosan,Japan,32.885,131.085,16,1331,2016,3,37
+Kilauea,United States,19.421,-155.287,16,1790,2018,4,5413
+Hekla,Iceland,63.983,-19.666,16,1104,1980,5,602
+Stromboli,Italy,38.789,15.213,15,1879,2024,3,13
+Aira,Japan,31.577,130.659,15,764,2013,5,343
+Katla,Iceland,63.633,-19.083,15,920,2011,5,2
+Dieng Volcanic Complex,Indonesia,-7.2,109.879,11,1786,2017,2,480
+Fuego,Guatemala,14.473,-90.88,11,1581,2018,4,218
+Tungurahua,Ecuador,-1.467,-78.442,11,-1010,2011,5,5012
+Karangetang,Indonesia,2.781,125.407,10,1940,2015,3,21
+Gamalama,Indonesia,0.81,127.332,10,1608,2014,3,1350
+Sinabung,Indonesia,3.17,98.392,10,2010,2019,4,28
+Manam,Papua New Guinea,-4.08,145.037,9,1899,2019,4,25
+Taal,Philippines,14.011,120.998,9,-3580,2020,6,1741
+Kirishimayama,Japan,31.934,130.862,9,1566,2011,3,12
+Krakatau,Indonesia,-6.101,105.423,9,416,2018,6,36855
+Savaii,Samoa,-13.612,-172.525,8,1905,1907,2,
+Myojinsho,Japan,31.888,139.918,8,1915,1953,2,31
+Toya,Japan,42.544,140.839,8,1663,1978,5,65
+Rabaul,Papua New Guinea,-4.246,152.194,7,683,1994,6,519
+Santorini,Greece,36.404,25.396,7,-1610,1926,7,49
+Grimsvotn,Iceland,64.416,-17.316,7,1629,1996,4,9356
+Karthala,Comoros,-11.75,43.38,6,1883,2005,3,20
+Paluweh,Indonesia,-8.32,121.708,6,1928,2013,3,232
+Banda Api,Pacific Ocean,-4.523,129.881,6,1598,1988,3,4
+Awu,Indonesia,3.689,125.447,6,1711,1966,4,8468
+Cotopaxi,Ecuador,-0.677,-78.436,6,-455,1877,4,340
+Soufriere Hills,Montserrat,16.72,-62.18,6,1997,2006,3,24
+Pelee,Martinique,14.809,-61.166,6,1902,1902,4,29523
+Pinatubo,Philippines,15.13,120.35,6,-3550,1993,6,824
+Bardarbunga,Iceland,64.633,-17.516,6,1477,1729,6,
+Okataina,New Zealand,-38.157,176.507,5,1886,2015,5,161
+Raung,Indonesia,-8.119,114.056,5,1593,1817,5,1001
+Iliwerung,Indonesia,-8.532,123.573,5,1870,1983,3,1241
+Kie Besi,Indonesia,0.32,127.4,5,1550,1890,4,2326
+Camiguin,Philippines,9.203,124.673,5,1871,1954,3,572
+Unzendake,Japan,32.761,130.299,5,1664,1993,2,15087
+Yasur,Vanuatu,-19.532,169.447,5,1863,1995,3,3
+Marapi,Indonesia,-0.38,100.474,5,1975,2024,2,251
+Pacaya,Guatemala,14.382,-90.601,5,1565,2021,3,2
+Calbuco,Chile,-41.33,-72.618,5,1893,2015,4,
+Ambae,Vanuatu,-15.389,167.835,5,1670,2018,3,204
+Hakoneyama,Japan,35.233,139.021,5,1933,1972,,16
+Midagahara,Japan,36.571,137.59,5,1858,1967,,4
+Sumisujima,Japan,31.44,140.051,5,1984,2018,,
+Ritter Island,Papua New Guinea,-5.519,148.115,4,1888,2007,2,
+Nyiragongo,"Congo, DRC",-1.52,29.25,4,1977,2021,2,133
+Ijen,Indonesia,-8.058,114.242,4,1817,2024,2,2
+Lewotobi,Indonesia,-8.542,122.775,4,1869,2025,2,13
+Bulusan,Philippines,12.769,124.056,4,1933,2011,2,11
+Kusatsu-Shiranesan,Japan,36.618,138.528,4,1932,2018,3,12
+Izu-Oshima,Japan,34.724,139.394,4,1789,1986,3,3
+Witori,Papua New Guinea,-5.575,150.516,4,-4000,1914,6,
+Kolumbo,Greece,36.524,25.483,4,1650,1650,4,140
+"Lengai, Ol Doinyo",Tanzania,-2.764,35.914,4,1917,1967,4,
+Taupo,New Zealand,-38.781,175.893,4,-1460,1910,6,64
+Tinakula,Solomon Is.,-10.386,165.804,4,1840,1971,3,
+Ambrym,Vanuatu,-16.25,168.12,4,50,2018,6,31
+Miyakejima,Japan,34.094,139.526,4,1874,2000,3,13
+Klyuchevskoy,Russia,56.056,160.642,4,1762,2025,3,2
+Sheveluch,Russia,56.653,161.36,4,1854,2024,5,
+Colima,Mexico,19.514,-103.62,4,1576,1913,4,13
+"Chichon, El",Mexico,17.36,-93.23,4,1375,1982,5,1913
+Santa Maria,Guatemala,14.757,-91.552,4,1902,1990,6,10205
+Villarrica,Chile,-39.42,-71.93,4,1949,1971,3,94
+Soufriere St. Vincent,St. Vincent & the Grenadines,13.33,-61.18,4,1812,2021,4,1738
+"Hudson, Cerro",Chile,-45.9,-72.97,4,-1890,1991,6,5
+Arenal,Costa Rica,10.463,-84.703,4,1968,2000,3,85
+Campi Flegrei,Italy,40.827,14.139,3,1538,2017,3,30
+Ruang,Indonesia,2.3,125.37,3,1870,2024,2,400
+Banua Wuhu,Indonesia,3.138,125.491,3,1889,1919,3,
+Kanlaon,Philippines,10.41,123.13,3,1996,2024,3,3
+Nasudake,Japan,37.125,139.963,3,1410,1921,3,183
+Tangkuban Parahu,Indonesia,-6.77,107.6,3,1846,1978,2,6
+Guntur,Indonesia,-7.143,107.841,3,1690,1829,3,
+Aogashima,Japan,32.458,139.759,3,1780,1785,3,149
+Hokkaido-Komagatake,Japan,42.063,140.677,3,1640,1929,5,727
+Tokachidake,Japan,43.418,142.686,3,1926,1962,3,149
+Augustine,United States,59.363,-153.435,3,350,1883,4,8
+St. Helens,United States,46.2,-122.18,3,-1860,1980,6,61
+Mauna Loa,United States,19.475,-155.608,3,1868,1919,2,77
+Popocatepetl,Mexico,19.023,-98.622,3,1919,2022,3,6
+San Salvador,El Salvador,13.734,-89.294,3,590,1917,3,325
+Irazu,Costa Rica,9.979,-83.852,3,1963,2019,3,55
+"Ruiz, Nevado del",Colombia,4.892,-75.324,3,1595,1985,4,24716
+Guagua Pichincha,Ecuador,-0.171,-78.598,3,1660,1999,4,4
+Sao Jorge,Portugal,38.65,-28.08,3,1580,1808,3,1072
+La Palma,Spain,28.57,-17.83,3,1677,2021,3,2
+Fogo,Cape Verde,14.95,-24.35,3,1847,2014,2,
+Lokon-Empung,Indonesia,1.358,124.792,3,1775,2011,3,2
+"Huila, Nevado del",Colombia,2.93,-76.03,3,1994,2008,3,660
+Karkar,Papua New Guinea,-4.647,145.976,2,1895,1979,2,23
+Whakaari/White Island,New Zealand,-37.52,177.18,2,1914,2019,2,33
+Niuafo'ou,Tonga,-15.6,-175.63,2,1853,1886,4,25
+Nyamulagira,"Congo, DRC",-1.408,29.2,2,1912,1938,3,20
+Oku Volcanic Field,Cameroon,6.25,10.5,2,1984,1986,3,1737
+Lamongan,Indonesia,-7.981,113.341,2,1843,1869,2,12
+Agung,Indonesia,-8.343,115.508,2,1963,1963,5,1148
+Sirung,Indonesia,-8.497,124.131,2,1953,1987,0,130
+Teon,Pacific Ocean,-6.976,129.144,2,1659,1660,4,3
+Dukono,Indonesia,1.699,127.878,2,1550,2026,3,3
+Gamkonora,Indonesia,1.38,127.53,2,1564,1673,5,
+Kuchinoerabujima,Japan,30.443,130.217,2,1841,1933,4,8
+Bandaisan,Japan,37.601,140.072,2,1888,1938,4,463
+Adatarayama,Japan,37.647,140.281,2,1900,1997,2,76
+Dakataua,Papua New Guinea,-5.046,150.1,2,653,1895,6,
+Long Island,Papua New Guinea,-5.358,147.12,2,-2040,1660,6,2000
+St. Andrew Strait,Papua New Guinea,-2.38,147.35,2,350,1953,0,
+Bagana,Papua New Guinea,-6.137,155.196,2,1883,2023,3,
+Savo,Solomon Is.,-9.13,159.82,2,1568,1840,3,1101
+Papandayan,Indonesia,-7.32,107.73,2,1772,1924,3,2958
+Galunggung,Indonesia,-7.25,108.058,2,1822,1982,5,4079
+Izu-Torishima,Japan,30.484,140.303,2,1902,1939,3,127
+Alaid,Russia,50.861,155.565,2,1854,1981,3,
+Avachinsky,Russia,53.256,158.836,2,1827,1827,2,
+Shishaldin,United States,54.756,-163.97,2,1825,1856,3,
+Churchill,United States,61.38,-141.75,2,60,847,6,
+Cosiguina,Nicaragua,12.98,-87.57,2,1835,1951,5,
+Purace,Colombia,2.32,-76.4,2,1885,1949,3,17
+Dona Juana,Colombia,1.5,-76.936,2,1899,1936,4,73
+Puyehue-Cordon Caulle,Chile,-40.59,-72.117,2,1960,2011,4,
+Kick 'em Jenny,Netherlands,12.3,-61.64,2,1939,1965,1,
+Krafla,Iceland,65.715,-16.728,2,1729,1977,2,
+Oraefajokull,Iceland,64,-16.65,2,1362,1727,5,223
+Coropuna,Peru,-15.52,-72.65,2,1784,1990,3,
+Kuwae,Vanuatu,-16.83,168.523,2,1430,1958,2,
+Hualalai,United States,19.692,-155.87,2,1784,1800,0,2
+Sangay,Ecuador,-2.005,-78.341,2,1976,2021,3,2
+Raoul Island,New Zealand,-29.27,-177.92,2,-250,2006,6,1
+Okmok,United States,53.43,-168.13,2,-100,1878,6,
+"Arhab, Harra of",Yemen,15.603,44.098,2,200,500,,
+Redoubt,United States,60.485,-152.742,2,-1550,2009,3,
+East Epi,Vanuatu,-16.68,168.389,2,1901,2023,1,
+Tengger Caldera,Indonesia,-7.942,112.95,2,2004,2010,3,2
+Ontakesan,Japan,35.893,137.48,2,1984,2014,3,84
+Rinjani,Indonesia,-8.42,116.47,2,1994,2016,3,31
+Akita-Yakeyama,Japan,39.964,140.757,2,1986,1988,,4
+Taisetsuzan,Japan,43.664,142.854,2,1958,1961,,4
+Hood,United States,45.374,-121.695,2,1934,1980,,2
+Kadovar,Papua New Guinea,-3.608,144.588,2,2018,2018,2,
+Ischia,Italy,40.73,13.897,1,1302,1302,,
+Alayta,Ethiopia,12.888,40.573,1,1907,1907,2,
+"Fournaise, Piton de la",Reunion,-21.244,55.708,1,1972,1972,2,3
+Bam,Papua New Guinea,-3.613,144.818,1,1954,1954,2,25
+Dama Ali,Ethiopia,11.28,41.63,1,1631,1631,,50
+Batur,Indonesia,-8.24,115.378,1,1963,1963,2,2
+Tambora,Indonesia,-8.25,118,1,1815,1815,7,60000
+Iya,Indonesia,-8.891,121.641,1,1969,1969,3,2
+Serua,Pacific Ocean,-6.312,130.017,1,1692,1692,4,
+Colo,Indonesia,-0.162,121.601,1,1983,1983,4,
+Soputan,Indonesia,1.112,124.737,1,1845,1845,2,118
+Mahawu,Indonesia,1.352,124.865,1,1958,1958,2,1
+Ragang,Philippines,7.691,124.507,1,1873,1873,2,
+Didicas,Philippines,19.077,122.202,1,1969,1969,2,3
+Unnamed,Taiwan,24,121.83,1,1853,1853,2,
+Fujisan,Japan,35.361,138.728,1,1707,1707,4,
+Niigata-Yakeyama,Japan,36.921,138.036,1,1974,1974,2,3
+Azumayama,Japan,37.735,140.244,1,1893,1893,2,2
+Zaozan [Zaosan],Japan,38.144,140.44,1,1867,1867,2,3
+Chokaisan,Japan,39.099,140.049,1,1801,1801,2,8
+Dubbi,Eritrea,13.579,41.809,1,1861,1861,3,106
+"Uwayrid, Harrat",Saudi Arabia,27.08,37.25,1,640,640,2,
+Kyejo,Tanzania,-9.229,33.792,1,1800,1800,2,
+Cameroon,Cameroon,4.203,9.17,1,1909,1909,2,
+Tofua Arc at 21.3°S,Tonga,-21.338,-175.65,1,1907,1907,0,
+Ofu-Olosega,United States,-14.175,-169.618,1,1866,1866,2,
+Lamington,Papua New Guinea,-8.95,148.15,1,1951,1951,4,2942
+Kavachi,Solomon Is.,-8.991,157.979,1,1951,1951,2,
+Ciremai,Indonesia,-6.895,108.408,1,1698,1698,3,
+Hachijojima,Japan,33.137,139.766,1,1606,1606,2,
+Oshima-Oshima,Japan,41.51,139.367,1,1741,1741,4,2000
+Raikoke,Russia,48.292,153.25,1,1778,1778,4,15
+Sinarka,Russia,48.873,154.182,1,1872,1872,4,
+Kharimkotan,Russia,49.12,154.508,1,1933,1933,5,2
+Karymsky,Russia,54.049,159.443,1,1996,1996,2,
+Bezymianny,Russia,55.972,160.595,1,1956,1956,5,
+Cleveland,United States,52.825,-169.944,1,1944,1944,3,1
+Vsevidof,United States,53.13,-168.693,1,1957,1957,2,
+Novarupta,United States,58.266,-155.159,1,1912,1912,6,2
+Spurr,United States,61.299,-152.251,1,1992,1992,4,1
+Izalco,El Salvador,13.813,-89.633,1,1920,1920,3,
+Ilopango,El Salvador,13.672,-89.053,1,450,450,6,30000
+"Negro, Cerro",Nicaragua,12.506,-86.702,1,1992,1992,3,11
+Maderas,Nicaragua,11.446,-85.515,1,1996,1996,,6
+Rincon de la Vieja,Costa Rica,10.83,-85.324,1,1966,1966,3,
+"Azul, Cerro",Ecuador,-0.92,-91.408,1,1943,1943,3,1
+Huaynaputina,Peru,-16.614,-70.854,1,1600,1600,6,1500
+Unnamed,Chile,-33.62,-76.83,1,1839,1839,2,
+Lonquimay,Chile,-38.379,-71.586,1,1988,1988,3,1
+Carran-Los Venados,Chile,-40.35,-72.07,1,1955,1955,4,2
+Liamuiga,St. Kitts & Nevis,17.37,-62.8,1,1843,1843,0,
+Soufriere Guadeloupe,Guadeloupe,16.044,-61.664,1,1843,1843,,
+Askja,Iceland,65.033,-16.783,1,1875,1875,5,
+Fayal,Portugal,38.576,-28.713,1,1672,1672,2,3
+Pico,Portugal,38.47,-28.4,1,1718,1718,2,2
+Furnas,Portugal,37.77,-25.32,1,1630,1630,4,200
+Tenerife,Spain,28.271,-16.641,1,1706,1706,2,
+Lanzarote,Spain,29.03,-13.63,1,1730,1730,2,
+Deception Island,Antarctica,-62.957,-60.637,1,1967,1967,3,
+Victory,Papua New Guinea,-9.2,149.072,1,1890,1890,2,
+Balbi,Papua New Guinea,-5.916,155.001,1,1825,1825,,
+Sorikmarapi,Indonesia,0.686,99.539,1,1892,1892,2,180
+Kaba,Indonesia,-3.522,102.615,1,1833,1833,2,126
+Ambalatungan Group,Philippines,17.32,121.1,1,1952,1952,1,12
+Tengchong,China,25.23,98.5,1,1609,1609,,
+Io-Torishima,Japan,27.881,128.223,1,1664,1664,,
+Kikai,Japan,30.793,130.305,1,-4350,-4350,7,
+Esan,Japan,41.805,141.166,1,1846,1846,1,
+Shikotsu,Japan,42.688,141.38,1,1804,1804,3,
+Tseax River Cone,Canada,55.111,-128.899,1,1730,1730,,
+Michoacan-Guanajuato,Mexico,19.85,-101.75,1,1943,1943,4,103
+Mombacho,Nicaragua,11.826,-85.968,1,1570,1570,,400
+Galeras,Colombia,1.22,-77.37,1,1993,1993,2,9
+Llaima,Chile,-38.692,-71.729,1,1937,1937,2,3
+Vestmannaeyjar,Iceland,63.416,-20.266,1,1973,1973,3,1
+Asuncion,United States,19.671,145.406,1,1819,1819,,
+Aniakchak,United States,56.88,-158.17,1,-1645,-1645,6,
+"Tair, Jebel at",Yemen,15.55,41.83,1,2007,2007,3,7
+Piparo,Trinidad,10,-61,1,1911,1911,,
+Chaiten,Chile,-42.835,-72.651,1,2008,2008,4,1
+Peuet Sague,Indonesia,4.903,96.289,1,1837,1837,,
+Umboi,Papua New Guinea,-5.592,147.892,1,1857,1857,,
+Kasatochi,United States,52.177,-175.508,1,2008,2008,4,
+Bora-Bericha-Tullu Moye,Ethiopia,8.211,39.081,1,1900,1900,,
+Fentale,Ethiopia,8.985,39.906,1,1250,1250,,
+Zukur,Yemen,14.02,42.75,1,1679,1679,,
+Westdahl,United States,54.516,-164.65,1,1820,1820,2,
+Eyjafjallajokull,Iceland,63.633,-19.633,1,2010,2010,2,2
+Krysuvik-Trolladyngja,Iceland,63.917,-22.067,1,1151,1151,1,
+Zealandia Bank,United States,16.88,145.85,1,2010,2010,,
+Quilotoa,Ecuador,-0.859,-78.904,1,1280,1280,6,
+Changbaishan,North Korea,41.98,128.08,1,946,946,7,
+Ceboruco,Mexico,21.125,-104.508,1,930,930,6,
+Ksudach,Russia,51.844,157.572,1,240,240,6,
+Apoyeque,Nicaragua,12.242,-86.342,1,-50,-50,6,
+Veniaminof,United States,56.17,-159.38,1,-1750,-1750,6,
+Black Peak,United States,56.552,-158.785,1,-1900,-1900,6,
+Masaya,Nicaragua,11.984,-86.169,1,-4050,-4050,6,
+Macauley,New Zealand,-30.21,-178.475,1,-4360,-4360,6,
+Nabro,Eritrea,13.37,41.7,1,2011,2011,4,31
+Esjufjoll,Iceland,64.25,-16.583,1,1927,1927,1,1
+Tolbachik,Russia,55.832,160.326,1,2012,2012,3,
+Ubinas,Peru,-16.345,-70.897,1,2013,2013,2,
+Ararat,Turkey,39.7,44.3,1,1840,1840,3,1900
+Ruapehu,New Zealand,-39.28,175.57,1,1953,1953,,151
+Salak,Indonesia,-6.716,106.733,1,2007,2007,,6
+Kelimutu,Indonesia,-8.77,121.82,1,1995,1995,,1
+Egon,Indonesia,-8.676,122.455,1,2004,2004,1,1
+Wurlali,Indonesia,-7.125,128.675,1,1993,1993,,1
+Melebingoy,Philippines,6.113,124.892,1,1995,1995,,60
+Yakedake,Japan,36.227,137.587,1,1995,1995,1,4
+Akagisan,Japan,36.56,139.193,1,1947,1947,,699
+Naruko,Japan,38.729,140.734,1,1969,1969,,1
+Hakkodasan,Japan,40.659,140.877,1,1997,1997,,3
+Mutnovsky,Russia,52.449,158.196,1,1991,1991,,1
+Vilyuchinsky,Russia,52.7,158.28,1,1981,1981,,
+Santa Ana,El Salvador,13.853,-89.63,1,2005,2005,3,2
+San Cristobal,Nicaragua,12.702,-87.004,1,1998,1998,,1620
+Reventador,Ecuador,-0.077,-77.656,1,2002,2002,4,
+Tofua,Tonga,-19.75,-175.07,1,1892,1892,2,
+Yellowstone,United States,44.43,-110.67,1,2016,2016,,1
+Billy Mitchell,Papua New Guinea,-6.09,155.225,1,1580,1580,6,
+Sarychev Peak,Russia,48.092,153.2,1,1946,1946,4,
+Ulawun,Papua New Guinea,-5.05,151.33,1,2019,2019,4,
+"Cendres, Ile des",Vietnam,10.158,109.014,1,1923,1923,2,
+Dempo,Indonesia,-4.016,103.121,1,1770,1770,,
+Hunga Tonga-Hunga Ha'apai,Tonga,-20.553,-175.384,1,2022,2022,6,6
+Reykjanes,Iceland,63.817,-22.717,1,2023,2023,,1
+Agua,Guatemala,14.465,-90.743,1,1541,1541,,1300
+Hayli Gubbi,Ethiopia,13.51,40.722,1,2025,2025,,
+Sofugan,Japan,29.794,140.342,1,2023,2023,,
+Altar,Ecuador,-1.67,-78.42,1,2000,2000,,13

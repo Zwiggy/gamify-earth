@@ -1,0 +1,38 @@
+{
+ "quakes in the files": 1214775,
+ "of magnitude 1 or more, earthquakes, since 1992": 427004,
+ "days": 12783,
+ "eruptions": 20,
+ "7 days before": {
+  "average rank": 80.9,
+  "chance_percent": 0.01,
+  "eruptions": 20
+ },
+ "1 day before": {
+  "average rank": 77.1,
+  "chance_percent": 0.01,
+  "eruptions": 20
+ },
+ "30 days before": {
+  "average rank": 78.7,
+  "chance_percent": 0.01,
+  "eruptions": 20
+ },
+ "7 days before, after a year of quiet": {
+  "average rank": 91.7,
+  "chance_percent": 0.01,
+  "eruptions": 10
+ },
+ "7 days before, without Reykjanes": {
+  "average rank": 91.8,
+  "chance_percent": 0.01,
+  "eruptions": 8
+ },
+ "false alarms": {
+  "rank of the middle eruption week": 83.65,
+  "separate weeks at least that busy": 1636,
+  "followed by an eruption within 7 days": 6
+ },
+ "made up, no link: passes, percent": 5.0,
+ "made up, three times the usual quakes: passes, percent": 100.0
+}

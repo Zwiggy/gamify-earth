@@ -1,0 +1,13 @@
+{
+  "country": "IS",
+  "source": "Icelandic Meteorological Office (Veðurstofa Íslands): volcano alerts, Catalogue of Icelandic Volcanoes, earthquake catalogue",
+  "url": "https://api.vedur.is/",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Icelandic Meteorological Office, CC BY 4.0; eight older eruptions from NOAA National Centers for Environmental Information, doi 10.7289/V5JW8BSH; processed",
+  "access": "Open, no key: https://api.vedur.is/volcanoes/, /quakes/ and /epos/. Web pages may read it directly. It answers 429 (too many requests) if hurried. The licence is stated in the openapi.json of each service.",
+  "period": "5100 BC-2026",
+  "measures": "33 volcanoes with today's alert level and aviation colour, 119 eruptions with year and size, and every earthquake the network has located since 1991.",
+  "found_how": "Looked for NOAA's list first. The Institute's own web page named its open services.",
+  "finding": "Earthquakes near a volcano are more frequent in the week before it erupts. But only 1 in 270 weeks as busy as that was followed by an eruption."
+}

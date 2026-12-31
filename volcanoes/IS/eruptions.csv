@@ -1,0 +1,120 @@
+volcano,year,month,day,end_year,size,type,source
+HEK,-5100,,,,5,Explosive,catalogue
+HEK,-4100,,,,5,Explosive,catalogue
+HEK,-2300,,,,6,Explosive,catalogue
+HEK,-1900,,,,5,Explosive,catalogue
+HEK,-1050,,,,6,Explosive,catalogue
+HEK,-1,,,,,Unconfirmed,catalogue
+BAR,870,,,,5,Explosive,catalogue
+EYJ,920,,,920,2,Mixed,catalogue
+KAT,920,,,,4,Explosive,catalogue
+KAT,934,,,,5,Mixed,catalogue
+HEK,1104,,,,5,Explosive,catalogue
+KAT,1150,,,,,Explosive,catalogue
+KRY,1151,,,,1,,NOAA
+HEK,1158,1,19,,4,Mixed,catalogue
+KAT,1179,,,,,Explosive,catalogue
+HEK,1206,12,4,,4,Mixed,catalogue
+HEK,1222,,,,3,Mixed,catalogue
+KAT,1245,,,,,Explosive,catalogue
+KAT,1262,,,,4,Explosive,catalogue
+HEK,1300,7,11,1301,4,Mixed,catalogue
+HEK,1341,5,19,,4,Mixed,catalogue
+KAT,1357,,,,4,Explosive,catalogue
+ORA,1362,6,5,,5,,NOAA
+HEK,1389,,,1390,4,Mixed,catalogue
+KAT,1416,,,,4,Explosive,catalogue
+KAT,1440,,,,,Explosive,catalogue
+BAR,1477,2,,,6,Mixed,catalogue
+KAT,1480,,,,,Explosive,catalogue
+KAT,1500,,,,4,Explosive,catalogue
+HEK,1510,7,25,,4,Mixed,catalogue
+HEK,1554,5,,1554,4,Effusive,catalogue
+KAT,1580,8,11,,3,Explosive,catalogue
+HEK,1597,1,3,1597,4,Mixed,catalogue
+EYJ,1612,,,1612,,Explosive,catalogue
+KAT,1612,10,12,,3,Explosive,catalogue
+KAT,1625,9,2,1625,4,Explosive,catalogue
+HEK,1636,5,8,1637,4,Mixed,catalogue
+KAT,1660,11,3,1661,4,Explosive,catalogue
+HEK,1693,2,13,1693,4,Mixed,catalogue
+GRV,1706,,,1706,,Explosive,catalogue
+BAR,1711,,,1712,,Explosive,catalogue
+BAR,1716,10,5,1716,,Explosive,catalogue
+BAR,1717,8,,1717,4,Explosive,catalogue
+KAT,1721,5,11,1721,4,Explosive,catalogue
+BAR,1723,,,1723,,Explosive,catalogue
+BAR,1725,3,,1725,,Explosive,catalogue
+HEK,1725,4,2,,2,Effusive,catalogue
+GRV,1726,,,1726,,Explosive,catalogue
+BAR,1726,1,,1726,,Explosive,catalogue
+ORA,1727,8,3,,4,,NOAA
+KRA,1729,6,30,,2,,NOAA
+GRV,1753,,,1753,,Explosive,catalogue
+KAT,1755,10,17,1756,5,Explosive,catalogue
+HEK,1766,4,5,1768,4,Mixed,catalogue
+BAR,1766,7,,1766,,Explosive,catalogue
+GRV,1774,,,1774,,Explosive,catalogue
+GRV,1783,6,8,1784,4,Effusive,catalogue
+GRV,1784,,,1785,,Explosive,catalogue
+BAR,1797,4,,1797,1,Effusive,catalogue
+BAR,1797,7,,1797,,Explosive,catalogue
+GRV,1816,5,,1816,,Explosive,catalogue
+EYJ,1821,12,19,1822,2,"Explosive, possibly mixed",catalogue
+GRV,1823,2,,1823,,Explosive,catalogue
+KAT,1823,6,26,1823,3,Explosive,catalogue
+GRV,1838,6,,1838,,Explosive,catalogue
+HEK,1845,9,2,1846,4,Mixed,catalogue
+GRV,1851,,,1851,,Explosive,catalogue
+KAT,1860,5,8,1860,3,Explosive,catalogue
+GRV,1861,,,1861,,Explosive,catalogue
+BAR,1862,6,30,1864,2,Effusive,catalogue
+GRV,1867,8,29,1867,,Explosive,catalogue
+GRV,1873,1,8,1873,4,Explosive,catalogue
+ASK,1875,3,29,,5,,NOAA
+GRV,1878,,,1878,,Explosive,catalogue
+HEK,1878,2,27,1878,2,Effusive,catalogue
+GRV,1883,1,15,1883,3,Explosive,catalogue
+GRV,1885,1,,1885,,Explosive,catalogue
+GRV,1887,8,,1887,,Explosive,catalogue
+GRV,1892,1,,1892,,Explosive,catalogue
+BAR,1902,,,1903,,Explosive,catalogue
+GRV,1903,5,28,1904,4,Explosive,catalogue
+BAR,1910,6,,1910,2,Explosive,catalogue
+HEK,1913,4,25,1913,2,Effusive,catalogue
+KAT,1918,10,12,1918,4,Explosive,catalogue
+GRV,1919,,,,,Explosive,catalogue
+GRV,1922,10,2,1922,4,Explosive,catalogue
+ESJ,1927,9,5,,1,,NOAA
+GRV,1934,3,30,1934,4,Explosive,catalogue
+GRV,1938,,,,,Subglacial,catalogue
+HEK,1947,3,29,1948,4,Mixed,catalogue
+KAT,1955,6,25,1955,,Unconfirmed eruption,catalogue
+HEK,1970,5,5,1970,3,Mixed,catalogue
+VES,1973,1,27,,3,,NOAA
+KRA,1977,4,27,,1,,NOAA
+HEK,1980,8,17,1980,3,Mixed,catalogue
+GRV,1983,5,28,1983,2,Explosive,catalogue
+HEK,1991,1,17,1991,3,Mixed,catalogue
+GRV,1996,9,30,1996,3,Explosive,catalogue
+GRV,1998,12,18,1998,4,Explosive,catalogue
+KAT,1999,7,17,1999,,Unconfirmed eruption,catalogue
+HEK,2000,2,26,2000,2,Mixed,catalogue
+GRV,2004,11,1,2004,3,Explosive,catalogue
+EYJ,2010,3,20,2010,1,Effusive,catalogue
+EYJ,2010,4,14,2010,3,Mixed,catalogue
+GRV,2011,5,21,2011,4,Explosive,catalogue
+KAT,2011,7,9,2011,,Unconfirmed eruption,catalogue
+BAR,2014,8,29,2015,1,Effusive,catalogue
+FAG,2021,3,19,,,Lava from fissures,notice
+FAG,2022,8,3,,,Lava from fissures,notice
+FAG,2023,7,10,,,Lava from fissures,notice
+REY,2023,12,18,,,Lava from fissures,notice
+REY,2024,1,14,,,Lava from fissures,notice
+REY,2024,2,8,,,Lava from fissures,notice
+REY,2024,3,16,,,Lava from fissures,notice
+REY,2024,5,29,,,Lava from fissures,notice
+REY,2024,8,22,,,Lava from fissures,notice
+REY,2024,11,20,,,Lava from fissures,notice
+REY,2025,4,1,,,Lava from fissures,notice
+REY,2025,7,16,,,Lava from fissures,notice
