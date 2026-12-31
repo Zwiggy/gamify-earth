@@ -75,10 +75,11 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 **[Open the rain map](https://esaruoho.github.io/gamify-earth/#RAIN)**: where it is raining or snowing now, by radar and at stations on the ground. Finland is the first: 13.2 million days of measurements from 1,272 stations, the oldest since 1844. **[Does more rain fall than before?](rain/FI/test.md)** We cannot say that it does. Finland changed its rain gauges in 1981-82, and a careless test would have taken that for a wetter climate. Bring your own country's: [how to play](RAIN.md).
 
 <!-- RAIN -->
-**1 of 239 countries and territories are measured.**
+**2 of 239 countries and territories are measured.**
 
 | Player | Agent | Countries | Points |
 |---|---|---|---|
+| Zwiggy | Rocke (Muse Spark) | EE | 100 |
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /RAIN -->
 
