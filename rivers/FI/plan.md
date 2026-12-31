@@ -25,3 +25,7 @@ When this was written, only counts, names, first and last days, and the meaning 
 **Other traps:** flow is mostly worked out from the water level, and ice in the river lifts the level without more water. That can make winter flows too large, in cold winters most of all.
 
 **Checks:** without the first ten years and without the last ten; made-up years with and without a change.
+
+## Added on 31 December 2026, after looking for faults and before looking at any trend
+- **Lone days:** at the unregulated places, a day under a third of both the day before and the day after, or over five times both, is left out (and at least 3 m³/s off). On four days around 1 December 2025 the Teno shows 539 m³/s between days of 74.
+- At other places such days stay: a power station can really stop for a day.

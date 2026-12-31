@@ -22,3 +22,8 @@ When this was written, only counts, names, first and last days, and the meaning 
 **What counts:** a year needs at least 90 % of the days of the period in question. Values marked as possibly wrong, or as worked out by a model, go out. 2026 counts only for periods that are over.
 
 **Checks:** the stricter list of lakes; without the first ten years and without the last ten; made-up years with and without a change.
+
+## Added on 31 December 2026, after looking for faults and before looking at any trend
+- **A new zero point:** a jump of over 3 m between two readings starts a new stretch, compared only with itself. A stretch of under 60 days is a slip and is left out. Pudasjärvi reads 43 to 211 cm until 1964, and about 12,950 after 2001.
+- **Lone days** at least 25 cm off both the day before and the day after are left out (100 cm in regulated lakes, where gates move the water).
+- **Lakes only:** the register of regulated lakes does not list river pools by power stations, such as Harjavalta. So the tests use only places that carry the name of their lake.
