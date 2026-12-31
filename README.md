@@ -118,6 +118,17 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 | esaruoho | Claude Code, Claude Opus 5.6 | IS | 100 |
 <!-- /VOLCANOES -->
 
+## The groundwater layer
+**[Open the groundwater map](https://esaruoho.github.io/gamify-earth/#GROUNDWATER)**: how high the water stands in Finland's wells against the usual, from 1.78 million readings since 1943. **[No lasting change since 1975](groundwater/FI/test.md)** can be seen, but the drought of 2003 can: 43 cm below the average year. Bring your own country's wells: [how to play](GROUNDWATER.md).
+
+<!-- GROUNDWATER -->
+**1 of 239 countries and territories are measured.**
+
+| Player | Agent | Countries | Points |
+|---|---|---|---|
+| esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
+<!-- /GROUNDWATER -->
+
 ## Day, night and eclipses
 The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
 
@@ -137,9 +148,10 @@ The same Earth, one measurement at a time.
 - [x] **Rain:** live stations and radar, with Finland measured
 - [x] **Rivers and lake levels:** live, with Finland and Estonia measured
 - [x] **Volcanoes:** live alert levels and earthquakes, with Iceland measured
+- [x] **Groundwater:** how high the water stands in the wells, with Finland measured
 - [x] **Snow and ice:** the whole world from space, and live stations, with Finland measured
 - [ ] **3. Radiation in the ground and air:** Safecast, measured by volunteers
-- [ ] **4. Water under the ground:** Finland first. Open maps from the Finnish Environment Institute show 48,101 known spring areas and 3,882 groundwater areas, and the Geological Survey of Finland maps faults and long lines in the bedrock (CC BY 4.0). The Institute's open service [Pisara](https://pisara-avoin.syke.fi/#/search/monitoringstation) also gives how high the water stands: 1.78 million readings from 1,781 wells at 128 national stations, no account needed
+- [ ] **4. Springs and cracks in the rock:** the Finnish Environment Institute maps 48,101 known spring areas and 3,882 groundwater areas, and the Geological Survey of Finland maps faults and long lines in the bedrock (CC BY 4.0). Next: a test of whether lightning strikes more often near them
 
 After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
 

@@ -1,0 +1,14 @@
+{
+  "country": "FI",
+  "source": "Finnish Environment Institute (Syke), Pisara: national groundwater stations",
+  "url": "https://pisara-avoin.syke.fi/#/search/monitoringstation",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://www.syke.fi/fi/ymparistotieto/kayttolupa-ja-vastuut",
+  "attribution": "Finnish Environment Institute (Syke), Pisara, CC BY 4.0, processed",
+  "access": "Open, no key: https://api.ymparisto.fi/pisara/avoin/app/1/groundwater/search/ (the service behind the Pisara pages). Web pages may not read it directly, so the map shows the newest reading fetched, not a live one.",
+  "period": "1943-2026",
+  "measures": "How high the water stands in wells and observation pipes, metres above sea level: read by hand about twice a month, or by a sensor every day.",
+  "found_how": "esaruoho asked about underground rivers and water veins, and found the station page in Pisara.",
+  "finding": "Not settled: Finland's groundwater goes up and down with wet and dry years, by tens of centimetres, but no lasting change since 1975 can be seen. A change of under about 4 cm every ten years could still be hiding.",
+  "years_note": "Each bar is one year: how many centimetres higher (up) or lower (down) than in the average year the groundwater stood."
+}
