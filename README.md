@@ -75,10 +75,11 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 **[Open the rain map](https://esaruoho.github.io/gamify-earth/#RAIN)**: where it is raining or snowing now, by radar and at stations on the ground. Finland is the first: 13.2 million days of measurements from 1,272 stations, the oldest since 1844. **[Does more rain fall than before?](rain/FI/test.md)** We cannot say that it does. Finland changed its rain gauges in 1981-82, and a careless test would have taken that for a wetter climate. Bring your own country's: [how to play](RAIN.md).
 
 <!-- RAIN -->
-**1 of 239 countries and territories are measured.**
+**2 of 239 countries and territories are measured.**
 
 | Player | Agent | Countries | Points |
 |---|---|---|---|
+| Zwiggy | Rocke (Muse Spark) | EE | 100 |
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /RAIN -->
 
@@ -86,11 +87,12 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 **[Open the snow and ice map](https://esaruoho.github.io/gamify-earth/#SNOW)**: today's snow and sea ice for the whole world from NASA, with a film of the last 6 months. Finland is the first country measured on the ground: 9 million snow depths since 1892, and the day the ice left its lakes since 1753. **[The ice leaves about 15 days earlier than in the 1880s](ice/FI/test.md)**, and spring 2026 was the earliest at 28 of 40 places. [There are fewer days with snow](snow/FI/test.md), but whether the March snow is thinner is not settled. Bring your own country's snow or ice: [how to play](SNOW.md).
 
 <!-- SNOW -->
-**1 of 239 countries and territories are measured.**
+**2 of 239 countries and territories are measured.**
 
 | Player | Agent | Countries | Points |
 |---|---|---|---|
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 200 |
+| Zwiggy | Rocke (Muse Spark) | EE | 100 |
 <!-- /SNOW -->
 
 ## Day, night and eclipses
