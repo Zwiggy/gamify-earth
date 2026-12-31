@@ -3,8 +3,8 @@
 **In short: nothing here is settled.** Mid-March snow depth changed by -0.2 cm every ten
 years between 1991 and 2026 (shuffle range -1.7 to 1.6, chance does as well 76 % of the
 time), and days with at least 1 cm of snow by -4.5 days every ten years (range -9.1 to 9.1,
-chance 43 %). Both lean the way Finland's settled result leans, but neither passes its
-limit, and the deeper-snow counts lean the other way. The rules were
+chance 43 %). Both lean the way Finland's results lean (there the loss of snow days is settled, the March
+depth is not), but neither passes its limit, and the deeper-snow counts lean the other way. The rules were
 [written down](plan.md) before any yearly figure was looked at.
 
 ![Snow depth in the middle of March, each year](march.png)
@@ -25,9 +25,9 @@ stations and March 2015 and 2020 averaged nothing. Made-up years with the real u
 downs pass the main test 6.5 % of the time with no change, 14 % of the time with a real
 loss of 2 cm every ten years — about Finland's size — and only 29 % of the time with a
 loss of 4 cm. **This record cannot settle a change of the size its neighbour found.**
-What it rules out is only a very large change: the shuffle range says a steady loss or
-gain beyond about 1.7 cm every ten years would already look unlike these years, and even
-that is the range of chance, not a measurement.
+It does not rule one out either: "not settled" here does not mean "no change". A second check
+in review, with the real years reordered in blocks of five and a loss that cannot go below bare
+ground, says the same: 4.5 % pass with no change, 10 % with a loss of 2 cm and 26 % with 4 cm.
 
 **Described, not tested on its own**
 - West of 25.5°E (11 stations, usual 6.9 cm) -0.1 cm every ten years; east of it

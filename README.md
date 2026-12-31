@@ -83,7 +83,7 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 <!-- /RAIN -->
 
 ## The snow and ice layer
-**[Open the snow and ice map](https://esaruoho.github.io/gamify-earth/#SNOW)**: today's snow and sea ice for the whole world from NASA, with a film of the last 6 months. Finland is the first country measured on the ground: 9 million snow depths since 1892, and the day the ice left its lakes since 1753. **[The ice leaves about 15 days earlier than in the 1880s](ice/FI/test.md)**, and spring 2026 was the earliest at 28 of 40 places. [There are fewer days with snow](snow/FI/test.md), but whether the March snow is thinner is not settled. Bring your own country's snow or ice: [how to play](SNOW.md).
+**[Open the snow and ice map](https://esaruoho.github.io/gamify-earth/#SNOW)**: today's snow and sea ice for the whole world from NASA, with a film of the last 6 months. Finland is the first country measured on the ground: 9 million snow depths since 1892, and the day the ice left its lakes since 1753. **[The ice leaves about 15 days earlier than in the 1880s](ice/FI/test.md)**, and spring 2026 was the earliest at 28 of 40 places. [There are fewer days with snow](snow/FI/test.md), but whether the March snow is thinner is not settled. **Estonia** is the second country, with 21 stations since 1991: [36 winters are too few to tell](snow/EE/test.md). Bring your own country's snow or ice: [how to play](SNOW.md).
 
 <!-- SNOW -->
 **2 of 239 countries and territories are measured.**
