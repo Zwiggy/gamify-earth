@@ -1,0 +1,221 @@
+{
+ "station_days": 316030,
+ "first": "1991-01-01",
+ "last": "2026-12-30",
+ "stations": 25,
+ "summer": {
+  "years": "1991-2026",
+  "n_years": 27,
+  "stations": 25,
+  "usual": 211.29,
+  "change_per_decade": 32.863,
+  "percent_per_decade": 15.55,
+  "chance_range_per_decade": [
+   -21.417,
+   54.56
+  ],
+  "chance_percent": 38.63
+ },
+ "winter": {
+  "years": "1992-2026",
+  "n_years": 26,
+  "stations": 25,
+  "usual": 140.82,
+  "change_per_decade": -8.529,
+  "percent_per_decade": -6.06,
+  "chance_range_per_decade": [
+   -36.51,
+   33.53
+  ],
+  "chance_percent": 74.85
+ },
+ "spring": {
+  "years": "1991-2026",
+  "n_years": 27,
+  "stations": 25,
+  "usual": 107.68,
+  "change_per_decade": -29.554,
+  "percent_per_decade": -27.45,
+  "chance_range_per_decade": [
+   -29.554,
+   31.933
+  ],
+  "chance_percent": 8.36
+ },
+ "autumn": {
+  "years": "1991-2026",
+  "n_years": 27,
+  "stations": 25,
+  "usual": 185.97,
+  "change_per_decade": -10.811,
+  "percent_per_decade": -5.81,
+  "chance_range_per_decade": [
+   -45.234,
+   18.493
+  ],
+  "chance_percent": 80.65
+ },
+ "year": {
+  "years": "1992-2025",
+  "n_years": 25,
+  "stations": 25,
+  "usual": 645.79,
+  "change_per_decade": 34.793,
+  "percent_per_decade": 5.39,
+  "chance_range_per_decade": [
+   -47.602,
+   78.376
+  ],
+  "chance_percent": 60.9
+ },
+ "summer days with 1 mm or more": {
+  "years": "1991-2026",
+  "n_years": 27,
+  "stations": 25,
+  "usual": 28.55,
+  "change_per_decade": 1.546,
+  "percent_per_decade": 5.41,
+  "chance_range_per_decade": [
+   -1.798,
+   5.505
+  ],
+  "chance_percent": 53.2
+ },
+ "summer days with 20 mm or more": {
+  "years": "1991-2026",
+  "n_years": 27,
+  "stations": 25,
+  "usual": 1.87,
+  "change_per_decade": 0.311,
+  "percent_per_decade": 16.59,
+  "chance_range_per_decade": [
+   -0.358,
+   0.638
+  ],
+  "chance_percent": 30.4
+ },
+ "summer, 1991-2002 alone": {
+  "years": "1991-2002",
+  "n_years": 12,
+  "stations": 25,
+  "usual": 211.29,
+  "change_per_decade": 28.751,
+  "percent_per_decade": 13.61,
+  "chance_range_per_decade": [
+   -24.269,
+   28.751
+  ],
+  "chance_percent": 17.28
+ },
+ "summer, 2012 on alone": {
+  "years": "2012-2026",
+  "n_years": 15,
+  "stations": 25,
+  "usual": 211.29,
+  "change_per_decade": 42.371,
+  "percent_per_decade": 20.05,
+  "chance_range_per_decade": [
+   -15.81,
+   63.065
+  ],
+  "chance_percent": 49.81
+ },
+ "summer, careless, gauge change ignored": {
+  "years": "1991-2026",
+  "n_years": 36,
+  "stations": 25,
+  "usual": 218.44,
+  "change_per_decade": 8.093,
+  "percent_per_decade": 3.7,
+  "chance_range_per_decade": [
+   -12.189,
+   15.581
+  ],
+  "chance_percent": 30.5
+ },
+ "winter, careless, gauge change ignored": {
+  "years": "1992-2026",
+  "n_years": 35,
+  "stations": 25,
+  "usual": 138.36,
+  "change_per_decade": -1.633,
+  "percent_per_decade": -1.18,
+  "chance_range_per_decade": [
+   -10.675,
+   9.165
+  ],
+  "chance_percent": 73.33
+ },
+ "summer, without Tallinn-Harku and Tartu-Tõravere": {
+  "years": "1991-2026",
+  "n_years": 27,
+  "stations": 23,
+  "usual": 209.67,
+  "change_per_decade": 31.373,
+  "percent_per_decade": 14.96,
+  "chance_range_per_decade": [
+   -15.763,
+   52.641
+  ],
+  "chance_percent": 38.63
+ },
+ "summer, west of 25.5E": {
+  "years": "1991-2026",
+  "n_years": 27,
+  "stations": 14,
+  "usual": 196.04,
+  "change_per_decade": 35.343,
+  "percent_per_decade": 18.03,
+  "chance_range_per_decade": [
+   -23.982,
+   51.929
+  ],
+  "chance_percent": 21.84
+ },
+ "summer, east of 25.5E": {
+  "years": "1991-2026",
+  "n_years": 27,
+  "stations": 11,
+  "usual": 230.09,
+  "change_per_decade": 20.864,
+  "percent_per_decade": 9.07,
+  "chance_range_per_decade": [
+   -17.194,
+   43.088
+  ],
+  "chance_percent": 35.93
+ },
+ "made up, no change: passes, percent": 5.0,
+ "made up, 2 percent per decade: found, percent": 2.0,
+ "made up, 3 percent per decade: found, percent": 3.0,
+ "made up, 5 percent per decade: found, percent": 5.5,
+ "yearly summer, percent from average": {
+  "1991": 5.8,
+  "1992": -41.8,
+  "1993": 34.3,
+  "1994": -26.4,
+  "1995": -9.8,
+  "1996": -27.9,
+  "1997": -31.7,
+  "1998": 64.5,
+  "1999": -30.9,
+  "2000": 5.8,
+  "2001": 19.9,
+  "2002": -16.0,
+  "2012": 26.4,
+  "2013": -27.5,
+  "2014": 19.3,
+  "2015": -21.6,
+  "2016": 53.0,
+  "2017": -1.7,
+  "2018": -27.6,
+  "2019": -20.8,
+  "2020": 5.8,
+  "2021": -4.6,
+  "2022": -25.1,
+  "2023": 0.3,
+  "2024": 12.4,
+  "2025": 42.1,
+  "2026": 24.0
+ }
+}
