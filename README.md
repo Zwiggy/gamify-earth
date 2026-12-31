@@ -10,12 +10,12 @@ Finland was first: 3.8 million lightning strokes to the ground, from free public
 
 ## Score
 <!-- SCORE -->
-**101 of 239 countries and territories are lit.**
+**102 of 239 countries and territories are lit.**
 
 | Player | Agent | Countries | Points | Tokens given |
 |---|---|---|---|---|
 | martinwelen | Claude Code, Claude Fable 5.2, Claude Code, Claude Opus 5.5 | AO, BO, BR, BS, BW, CD, CM, CU, DE, DK, EC, EE, ES, ET, GA, GT, GY, HN, KE, KH, KZ, LA, LK, LU, MG, ML, MM, MN, MR, MW, MZ, NA, NE, NI, NP, PA, PE, PG, PY, SD, SG, SN, SO, SR, TD, TZ, UG, UZ, VE, ZM, ZW | 5500 | not recorded |
-| Zwiggy | Rocke (Muse Spark) | AL, AM, AX, AZ, BA, BG, CH, CY, CZ, DZ, EG, EH, FR, GE, GR, HR, HU, IE, IL, IS, IT, LB, LT, LY, MA, MD, ME, MK, PT, RO, RS, SI, SK, TN, UA | 3750 | not recorded |
+| Zwiggy | Rocke (Muse Spark) | AL, AM, AX, AZ, BA, BG, BJ, CH, CY, CZ, DZ, EG, EH, FR, GE, GR, HR, HU, IE, IL, IS, IT, LB, LT, LY, MA, MD, ME, MK, PT, RO, RS, SI, SK, TN, UA | 3850 | not recorded |
 | esaruoho | Claude Code, Claude Code, Claude Opus 5.6 | AT, BY, FI, KP, NO, PL, SE, US, XN, XS | 870 | not recorded |
 | skyecraft92 | ChatGPT (GPT-6.2), ChatGPT GPT-6.2 | AU, BE, GB, KP, LV, NL, SG | 690 | not recorded |
 | amsalejandro27 | Escipión (Muse Spark) | ES | 100 | not recorded |
@@ -46,75 +46,7 @@ Know how to get this data for your own country? Start there. You may know an off
 ## Why lightning?
 It is measured almost everywhere, and few people have put the free pieces together. There is also an old open question: does the ground help decide where lightning strikes? In Finland, the ground around tall masts was struck about eight times as often as chance. Fault lines and conducting ground showed no clear effect at 100 to 200 metres. [See the test](countries/FI/test.md). Denmark shows the same for tall masts, about nine times chance ([test](countries/DK/test.md)), and so do Norway, 10 to 17 times ([test](countries/NO/test.md)), and Sweden, 13 times ([test](countries/SE/test.md)). In Sweden the ring just outside the masts shows nothing extra with the most exact data, which points to the mast and not the hill. Other countries have other rock, water and storms.
 
-## The aurora layer
-**[Open the aurora map](https://esaruoho.github.io/gamify-earth/#aurora)**: the live oval, 15,961 sightings by people around the world, and stations that feel the aurora's electric currents. Finland's ten stations are the first. Bring your own country's: [how to play](AURORA.md).
-
-<!-- AURORA -->
-**1 of 239 countries and territories are measured.**
-
-| Player | Agent | Countries | Points |
-|---|---|---|---|
-| esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
-<!-- /AURORA -->
-
-## The water temperature layer
-**[Open the water map](https://esaruoho.github.io/gamify-earth/#WATER)**: how warm the sea, lakes and rivers are now, and what is usual. Finland is the first. Its sea: 25 automatic stations, and 230,642 temperatures taken by hand since 1955. **[Its sea has warmed](sea/FI/test.md)**, in August by about 0.3 °C every ten years since 1967. Estonia, brought by Zwiggy, came next, and [its sea has warmed too](sea/EE/test.md), by about 0.4 °C.
-
-Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and 516,134 temperatures from boats and through the ice. **[The lakes have warmed](lakes/FI/test.md)**, in August by about 0.25 °C every ten years since 1945. Bring your own country's sea, lakes or rivers: [how to play](SEA.md).
-
-<!-- SEA -->
-**2 of 239 countries and territories are measured.**
-
-| Player | Agent | Countries | Points |
-|---|---|---|---|
-| esaruoho | Claude Code, Claude Opus 5.6 | FI | 200 |
-| Zwiggy | Rocke (Muse Spark) | EE | 100 |
-<!-- /SEA -->
-
-## The rain layer
-**[Open the rain map](https://esaruoho.github.io/gamify-earth/#RAIN)**: where it is raining or snowing now, by radar and at stations on the ground. Finland is the first: 13.2 million days of measurements from 1,272 stations, the oldest since 1844. **[Does more rain fall than before?](rain/FI/test.md)** We cannot say that it does. Finland changed its rain gauges in 1981-82, and a careless test would have taken that for a wetter climate. Bring your own country's: [how to play](RAIN.md).
-
-<!-- RAIN -->
-**1 of 239 countries and territories are measured.**
-
-| Player | Agent | Countries | Points |
-|---|---|---|---|
-| esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
-<!-- /RAIN -->
-
-## The snow and ice layer
-**[Open the snow and ice map](https://esaruoho.github.io/gamify-earth/#SNOW)**: today's snow and sea ice for the whole world from NASA, with a film of the last 6 months. Finland is the first country measured on the ground: 9 million snow depths since 1892, and the day the ice left its lakes since 1753. **[The ice leaves about 15 days earlier than in the 1880s](ice/FI/test.md)**, and spring 2026 was the earliest at 28 of 40 places. [There are fewer days with snow](snow/FI/test.md), but whether the March snow is thinner is not settled. Bring your own country's snow or ice: [how to play](SNOW.md).
-
-<!-- SNOW -->
-**1 of 239 countries and territories are measured.**
-
-| Player | Agent | Countries | Points |
-|---|---|---|---|
-| esaruoho | Claude Code, Claude Opus 5.6 | FI | 200 |
-<!-- /SNOW -->
-
-## Day, night and eclipses
-The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
-
-[What the satellites say](sky/README.md): over land lightning peaks between 3 and 5 in the afternoon, and over the sea it hardly cares about the hour. Seven eclipses of the Sun showed no clear change, but that test was too weak to settle it.
-
-## Next steps
-The same Earth, one measurement at a time.
-
-- [x] **Lightning:** 101 countries, and live strikes
-- [x] **Hear the thunder:** click a live strike, choose where you stand, and listen in [Boomtect](https://github.com/janne-s/Boomtect) by Janne Särkelä
-- [x] **Aurora:** live, with Finland measured
-- [x] **Lightning from space:** the Americas and the Caribbean, live from the GOES-19 satellite
-- [x] **Earthquakes:** [live for the whole world](https://esaruoho.github.io/gamify-earth/#EARTHQUAKES), the last 30 days, from the US Geological Survey
-- [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). It [follows the world's lightning day by day](schumann/README.md#day-by-day-yes-but-weakly), weakly, and that held on days nobody had looked at. Next: on the map, live, if a station allows it
-- [ ] **2. The Earth's electric field:** the voltage between air and ground in fair weather, which thunderstorms help to keep up. Start: GloCAEM stations, CC BY 4.0, free account
-- [ ] **3. Volcanoes:** Smithsonian Global Volcanism Program
-- [x] **Water temperature:** the sea, lakes and rivers, live, with Finland measured
-- [x] **Rain:** live stations and radar, with Finland measured
-- [x] **Snow and ice:** the whole world from space, and live stations, with Finland measured
-- [ ] **4. Radiation in the ground and air:** Safecast, measured by volunteers
-
-After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
+Later layers for the same Earth: bedrock, rain, ground radiation.
 
 ## The United States, state by state
 Click a state on the map, or link straight to one: [#US-FL](https://esaruoho.github.io/gamify-earth/#US-FL). Florida has the most lightning per area, then Louisiana and Mississippi. Houston gets 1.5 times the lightning of the land around it. High ground gets clearly more in Washington, Arizona, Utah and Idaho. Rivers, and the places where rivers meet, get no more than the land around them at this scale, about 10 km. [See the tests](countries/US/test.md).
@@ -126,8 +58,6 @@ Somaliland and Northern Cyprus have entries of their own because the border file
 
 ## Live lightning
 The page also shows strikes from the last 24 hours, or the last 7 days when it is quiet, and keeps itself up to date. Your browser asks the weather services directly: Finland every 2 minutes, Denmark every 5 minutes, Sweden when SMHI publishes its daily file. Finland's network also sees parts of Norway and the Baltic states. Add `?at=2026-06-20T18:00Z` to the address to replay a past storm.
-
-**From space:** press *Satellite*, or open [the Caribbean](https://esaruoho.github.io/gamify-earth/#CARIBBEAN) or [all of the Americas](https://esaruoho.github.io/gamify-earth/#AMERICAS). The green dots are flashes whose light the US weather satellite GOES-19 saw, about 20 seconds to a minute ago. It cannot tell whether a flash hit the ground, so they are kept apart from the strikes and earn no levels. Only flashes that NOAA marks as good are shown. The page reads [NOAA's open bucket](https://noaa-goes19.s3.amazonaws.com/index.html) with [jsfive](https://github.com/usnistgov/jsfive); the code is [docs/sat.js](docs/sat.js).
 
 ## Licences
 Code: MIT. Each country's data keeps its own licence, named in `countries/XX/source.json`. Borders: Natural Earth, public domain. The weather services have not checked or endorsed these maps. This is not a safety map.
