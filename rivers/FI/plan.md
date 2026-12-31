@@ -32,3 +32,12 @@ When this was written, only counts, names, first and last days, and the meaning 
 
 ## Added on 31 December 2026, after the first results
 - **Filled-in stretches:** over long gaps the service draws a straight line (its mark 1). Such stretches of more than 30 days are now left out. The main result did not change: 1.59 days earlier every ten years, before and after.
+
+## Added on 31 December 2026: the same question in the brooks, written before looking at them
+The service also has 99 small brooks and streams with at least one day of runoff (litres a second from each square kilometre of land), from 1931. No trend in them had been looked at when this was written, only names and first and last days.
+
+**Why:** the main test hangs on 36 places chosen by others, and without its last ten years it falls just short. The brooks are a second set of waters. Power stations do not steer waters this small. But forest and field ditches do change them, so they are not untouched either.
+
+**One test:** the middle of the half-year's water, exactly as in the main test: places with at least 20 years, years with at least 8 places, two-sided, 5 %. Two places that also have a flow series, Heinäjoki and Iso Hietajärvi, stay out. It cannot rescue or sink the main result: both are reported side by side.
+
+**Only described:** the years that both sets share, in both sets; without the first ten and the last ten years.
