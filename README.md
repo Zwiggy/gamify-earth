@@ -139,7 +139,7 @@ The same Earth, one measurement at a time.
 - [x] **Volcanoes:** live alert levels and earthquakes, with Iceland measured
 - [x] **Snow and ice:** the whole world from space, and live stations, with Finland measured
 - [ ] **3. Radiation in the ground and air:** Safecast, measured by volunteers
-- [ ] **4. Water under the ground:** Finland first. Open maps from the Finnish Environment Institute show 48,101 known spring areas and 3,882 groundwater areas, and the Geological Survey of Finland maps faults and long lines in the bedrock (CC BY 4.0). Still needed: how high the water stands in the wells, year by year. The national groundwater stations have measured since the 1970s, but the readings sit behind a free account
+- [ ] **4. Water under the ground:** Finland first. Open maps from the Finnish Environment Institute show 48,101 known spring areas and 3,882 groundwater areas, and the Geological Survey of Finland maps faults and long lines in the bedrock (CC BY 4.0). The Institute's open service [Pisara](https://pisara-avoin.syke.fi/#/search/monitoringstation) also gives how high the water stands: 1.78 million readings from 1,781 wells at 128 national stations, no account needed
 
 After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
 
