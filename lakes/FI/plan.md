@@ -18,3 +18,5 @@ When this was written, only the number of rows, the list of places and the first
 **Third, only described:** the same August for lakes alone and rivers alone, and for the south and the north (split at 64 degrees).
 
 **Checks:** without the first ten years and without the last ten; made-up years with and without warming; and the two sets against each other, year by year.
+
+**Added after looking for faults, still before any trend:** a single day that stands 6 °C or more above both the day before and the day after, or 6 °C or more below both, goes out (for example 15.2 °C at Kilpisjärvi on 22 November 2026, among days near zero).
