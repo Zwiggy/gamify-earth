@@ -95,6 +95,17 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 | Zwiggy | Rocke (Muse Spark) | EE | 100 |
 <!-- /SNOW -->
 
+## The rivers and lake levels layer
+**[Open the rivers map](https://esaruoho.github.io/gamify-earth/#RIVERS)**: how much water runs in the rivers and how high the lakes stand today, against what is usual. The idea came from [Zwiggy](https://github.com/esaruoho/gamify-earth/issues/102). Finland is the first: about 390 river places and 385 lake places every day, the oldest since 1847. **[The spring water comes about 11 days earlier than in 1959](rivers/FI/test.md)** in rivers no dam steers, and **[the lakes of the south rise less in spring](levels/FI/test.md)**. Bring your own country's rivers and lakes: [how to play](RIVERS.md).
+
+<!-- RIVERS -->
+**1 of 239 countries and territories are measured.**
+
+| Player | Agent | Countries | Points |
+|---|---|---|---|
+| esaruoho | Claude Code, Claude Opus 5.6 | FI | 200 |
+<!-- /RIVERS -->
+
 ## Day, night and eclipses
 The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
 
@@ -103,16 +114,17 @@ The map shades the night, marks the Sun and the Moon, and tells every strike apa
 ## Next steps
 The same Earth, one measurement at a time.
 
-- [x] **Lightning:** 107 countries, and live strikes
+- [x] **Lightning:** 109 countries, and live strikes
 - [x] **Hear the thunder:** click a live strike, choose where you stand, and listen in [Boomtect](https://github.com/janne-s/Boomtect) by Janne Särkelä
 - [x] **Aurora:** live, with Finland measured
 - [x] **Lightning from space:** the Americas and the Caribbean, live from the GOES-19 satellite
 - [x] **Earthquakes:** [live for the whole world](https://esaruoho.github.io/gamify-earth/#EARTHQUAKES), the last 30 days, from the US Geological Survey
 - [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). It [follows the world's lightning day by day](schumann/README.md#day-by-day-yes-but-weakly), weakly, and that held on days nobody had looked at. Next: on the map, live, if a station allows it
 - [ ] **2. The Earth's electric field:** the voltage between air and ground in fair weather, which thunderstorms help to keep up. Start: GloCAEM stations, CC BY 4.0, free account
-- [ ] **3. Volcanoes:** Smithsonian Global Volcanism Program
+- [ ] **3. Volcanoes:** Iceland first. Start: NOAA's list of significant eruptions, free to use
 - [x] **Water temperature:** the sea, lakes and rivers, live, with Finland measured
 - [x] **Rain:** live stations and radar, with Finland measured
+- [x] **Rivers and lake levels:** live, with Finland measured
 - [x] **Snow and ice:** the whole world from space, and live stations, with Finland measured
 - [ ] **4. Radiation in the ground and air:** Safecast, measured by volunteers
 

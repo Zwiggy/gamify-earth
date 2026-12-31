@@ -1,5 +1,6 @@
 """Finland's flows or lake levels, joined and cleaned. usage: python3 rivers/FI/clean.py flow|level OUT.csv RAW.csv [RAW2.csv ...]     needs pandas
-Out go values the service marks as possibly wrong (4) or worked out by a model (101-107, 110, 117), and lone days that cannot be right (see lone).
+Out go values the service marks as possibly wrong (4) or worked out by a model (101-107, 110, 117), lone days that cannot be right (see lone),
+and filled-in values (mark 1) for more than 30 days in a row: over long gaps the service draws a straight line.
 Levels: a jump of over 3 m from one reading to the next is a new zero point. Such a stretch is kept apart (column part: 0 is the newest), or left out if it has under 60 days.
 The column regulated: rivers, "no" for the 36 places Lintunen and others (2024) chose as unregulated, else empty. Lakes: the year or "yes" if the lake is in regulated.csv, "no" if it is not. Empty if the place has another name than its lake: often a river or a power station."""
 import importlib.util, json, os, re, sys
@@ -27,6 +28,7 @@ def same(p): w = lambda s: re.split(r'[ ,-]', (s or '').lower().strip())[0][:6];
 def read(kind, files):
     P = [p for f in files for p in json.load(open(f + '.places.json', encoding='utf-8'))]
     d = pd.concat([pd.read_csv(f) for f in files]).drop_duplicates(['id', 'day']).sort_values(['id', 'day']); n = len(d); m = d.flag.isin(OUT); k = {'rows': n, 'marked': int(m.sum())}; d = d[~m & d.value.notna()]
+    f = d.flag == 1; q = ((f != f.shift()) | (d.id != d.id.shift())).cumsum(); x = f & (q.map(q.value_counts()) > 30); k['filled in for over 30 days'] = int(x.sum()); d = d[~x]
     G = pd.read_csv(H + '/../../levels/FI/regulated.csv').groupby('lake_id').from_year.min(); r = lambda j: 'no' if j not in G.index else str(int(G[j])) if G[j] == G[j] else 'yes'
     A = pd.DataFrame([dict(id=p['Paikka_Id'], name=tidy(p['Nimi']), lat=L.dms(p['KoordLat']), lon=L.dms(p['KoordLong']), water=re.sub(r'\s*\(.*?\)\s*(x\d+)?|\s*x\d+$', '', p['JarviNimi'] or '').strip(), basin=p['PaaVesalNimi'].strip(), number=p['JarviNro'] or '', regulated=('no' if p['Paikka_Id'] in FREE else '') if kind == 'flow' else '' if r(p['Jarvi_Id']) == 'no' and not same(p) else r(p['Jarvi_Id'])) for p in P]).drop_duplicates('id'); d['part'] = 0
     if kind == 'level': q = stretches(d); short = q.map(q.value_counts()) < 60; k['short stretches'] = int(short.sum()); d = d[~short].copy(); q = stretches(d); d['part'] = q.groupby(d.id).transform('max') - q; k['places with a new zero'] = int(d[d.part > 0].id.nunique())

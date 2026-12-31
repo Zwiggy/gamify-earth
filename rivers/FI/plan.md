@@ -29,3 +29,6 @@ When this was written, only counts, names, first and last days, and the meaning 
 ## Added on 31 December 2026, after looking for faults and before looking at any trend
 - **Lone days:** at the unregulated places, a day under a third of both the day before and the day after, or over five times both, is left out (and at least 3 m³/s off). On four days around 1 December 2025 the Teno shows 539 m³/s between days of 74.
 - At other places such days stay: a power station can really stop for a day.
+
+## Added on 31 December 2026, after the first results
+- **Filled-in stretches:** over long gaps the service draws a straight line (its mark 1). Such stretches of more than 30 days are now left out. The main result did not change: 1.59 days earlier every ten years, before and after.

@@ -1,0 +1,14 @@
+{
+  "country": "FI",
+  "source": "Finnish Environment Institute (Syke), hydrology service and lake register: water level",
+  "url": "https://www.syke.fi/en/environmental-data/downloadable-spatial-datasets",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://www.syke.fi/en/environmental-data/use-license-and-responsibilities",
+  "attribution": "Finnish Environment Institute (Syke) and the owners of the stations, CC BY 4.0, processed",
+  "access": "Open, no key: https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.1/odata/ (tables Paikka and Vedenkorkeus) and https://rajapinnat.ymparisto.fi/api/jarvirajapinta/1.0/odata/ (which lakes are regulated). Web pages may read them directly.",
+  "period": "1847-2026",
+  "measures": "Level of lakes and of river pools counted as lakes, in centimetres above the place's own zero, one value a day.",
+  "found_how": "In the same service as the river flows.",
+  "finding": "In lakes outside the register of regulated lakes, the spring rise has shrunk by about 22 cm since 1909, from a usual 78 cm. The change is in the south; north of 64 degrees there is none to see.",
+  "years_note": "Each bar is one year in lakes outside the register of regulated lakes: how many centimetres more (up) or less (down) than usual the water rose in spring."
+}

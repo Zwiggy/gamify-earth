@@ -1,0 +1,14 @@
+{
+  "country": "FI",
+  "source": "Finnish Environment Institute (Syke), hydrology service: water flow",
+  "url": "https://www.syke.fi/en/environmental-data/downloadable-spatial-datasets",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://www.syke.fi/en/environmental-data/use-license-and-responsibilities",
+  "attribution": "Finnish Environment Institute (Syke) and the owners of the stations, CC BY 4.0, processed",
+  "access": "Open, no key: https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.1/odata/ (tables Paikka and Virtaama), 500 rows a page. Web pages may read it directly.",
+  "period": "1847-2026",
+  "measures": "Water flow in rivers, cubic metres a second, one value a day: worked out from the measured level with a table made for each place, or from the turbines and gates of a power station.",
+  "found_how": "Zwiggy suggested a layer for rivers. The same service had already given Finland's lake temperatures and ice.",
+  "finding": "In Finland's unregulated rivers, the middle of the first half-year's water comes about 11 days earlier than in 1959. Without the last ten years the test falls just short.",
+  "years_note": "Each bar is one year at the unregulated places: how many days later (up) or earlier (down) than usual half of the water of January to June had gone by."
+}

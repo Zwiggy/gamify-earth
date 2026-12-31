@@ -6,7 +6,8 @@ H = os.path.dirname(os.path.abspath(__file__)); D = sys.argv[1].strip('/'); flow
 R = lambda f: list(csv.DictReader(open(C + f, encoding='utf-8'))); s = json.load(open(C + 'source.json', encoding='utf-8')); N = {}
 for r in R('normals.csv'): N.setdefault(r['station'], [np.nan] * 36)[int(r['stretch']) - 1] = float(r['middle'])
 A = R('stations.csv'); S = [r for r in A if r['id'] in N]; X, Y = (np.array([float(r[k]) for r in S]) for k in ('lon', 'lat')); V = np.array([N[r['id']] for r in S]); m = np.nanmean(V, 1)
-P = 100 * V / m[:, None] if flow else V - m[:, None]; T = np.nanmean(100 * V / m[:, None], 1) * 0 + m if flow else np.nanmax(V, 1) - np.nanmin(V, 1)
+if flow: k = m > .01; X, Y, V, m = X[k], Y[k], V[k], m[k]; S = [q for q, z in zip(S, k) if z]      # a dry channel has no usual flow to compare with
+P = 100 * V / m[:, None] if flow else V - m[:, None]; T = m if flow else np.nanmax(V, 1) - np.nanmin(V, 1)
 plt.rcParams.update({'text.color': '#e6edf3', 'axes.labelcolor': '#e6edf3', 'xtick.color': '#b8c3ce', 'ytick.color': '#b8c3ce', 'axes.edgecolor': '#2b3442', 'font.size': 11})
 f, (a, b) = plt.subplots(1, 2, figsize=(13, 8), facecolor='#0d1117', gridspec_kw=dict(width_ratios=[1, 1.2]))
 for q in (a, b): q.set_facecolor('#0d1117')
