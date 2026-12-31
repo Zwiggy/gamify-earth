@@ -13,3 +13,8 @@
 **Second,** each needing under 1 %: the same for winter (December to February), spring (March to May), autumn (September to November); and for summer, the number of days with 1 mm or more, and the number of days with 20 mm or more.
 
 **Checks:** made-up years without a trend should pass about 5 % of the time; the largest single days are looked at one by one; and each gauge period is described on its own.
+
+**Added after looking for faults, still before any trend:**
+- Some stations share their exact coordinates with another one, and the service's answer does not say which is which. Days where such a pair disagrees go out.
+- A single day goes out if at least 5 stations within 60 km measured that day and none of them got a tenth of its amount: from May to September for days of 80 mm or more, in other months for days of 30 mm or more. Real cloudbursts are small, so the summer limit is high on purpose.
+- A station's whole year goes out if its total is under half or over double the middle one of the stations within 150 km (at least 3 of them).
