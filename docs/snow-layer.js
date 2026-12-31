@@ -11,6 +11,14 @@ const NETS = {FI: {days: .3, async get(a, b) {
   const cut = m => { const i = s.indexOf(m); return i < 0 ? [] : s.slice(s.indexOf('>', i) + 1, s.indexOf('</', i)).split('\n').map(l => l.trim()).filter(Boolean).map(l => l.split(/\s+/).map(Number)) }, pos = cut('<gmlcov:positions'), v = cut('doubleOrNilReasonTupleList'); if (pos.length !== v.length) throw Error('unexpected answer');
   const at = {}; for (const m of s.matchAll(/<gml:Point gml:id="point-(\d+)"[\s\S]*?<gml:name>([^<]*)<\/gml:name>\s*<gml:pos>\s*([\d.]+)\s+([\d.]+)/g)) at[+m[3] + ',' + +m[4]] = [m[1], m[2]];
   return pos.map((q, i) => { const p = at[q[0] + ',' + q[1]] || ['', '']; return {t: q[2] * 1000, i: p[0], n: p[1], y: q[0], x: q[1], v: v[i][0] < 0 ? 0 : v[i][0]} }) }},
+EE: {days: 3, async get(a, b) {      /* published the next day, so ask for the newest three days and keep each station's newest */
+  const at = Object.fromEntries((SNOW.c.EE.st || []).map(s => [s.i, s]));
+  const r = await fetch('https://keskkonnaandmed.envir.ee/f_kliima_paev?element_kood=eq.DSND&select=jaam_kood,jaam_nimi,aasta,kuu,paev,vaartus&order=aasta.desc,kuu.desc,paev.desc&limit=500', {headers: {Accept: 'application/json'}, signal: AbortSignal.timeout(60000)});
+  if (!r.ok) throw Error('HTTP ' + r.status);
+  const L = [];
+  for (const q of await r.json()) { const s = at[q.jaam_kood]; if (!s || q.vaartus === null) continue;
+    L.push({t: Date.UTC(q.aasta, q.kuu - 1, q.paev, 6), i: s.i, n: s.n, y: s.y, x: s.x, v: Math.max(0, q.vaartus)}) }
+  return L }},
 'FI.l': {days: 30, async get(a, b) {      /* 41 thickness, 37 snow on the ice, 43 too weak to measure; 28 ice gone, 30 frozen for the winter */
   const at = Object.fromEntries((SNOW.ice.FI.st || []).map(s => [s.i, s])), y = new Date(b), w = `${y.getMonth() < 7 ? y.getFullYear() - 1 : y.getFullYear()}-08-01`, [T, Z] = await Promise.all([odata('Jaanpaksuus', `Aika ge datetime'${ymd(a)}T00:00:00' and (Lippu_Id eq 41 or Lippu_Id eq 43 or Lippu_Id eq 37)`), odata('JaatJaanlahto', `Arvo ge datetime'${w}T00:00:00'`)]), o = {};
   for (const r of T) { const s = at[r.Paikka_Id]; if (!s) continue; const t = Date.parse(r.Aika + 'Z') + 9 * HOUR, p = o[s.i + t] = o[s.i + t] || {t, i: s.i, n: s.n, y: s.y, x: s.x}; if (r.Lippu_Id === 41) { p.v = r.Arvo; if (!p.k && !r.Arvo) p.k = 'open' } else if (r.Lippu_Id === 43) p.k = 'weak'; else p.s = r.Arvo }
