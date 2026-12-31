@@ -72,7 +72,7 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 <!-- /SEA -->
 
 ## The rain layer
-**[Open the rain map](https://esaruoho.github.io/gamify-earth/#RAIN)**: where it is raining or snowing now, by radar and at stations on the ground. Finland is the first: 13.2 million days of measurements from 1,272 stations, the oldest since 1844. **[Does more rain fall than before?](rain/FI/test.md)** We cannot say that it does. Finland changed its rain gauges in 1981-82, and a careless test would have taken that for a wetter climate. Bring your own country's: [how to play](RAIN.md).
+**[Open the rain map](https://esaruoho.github.io/gamify-earth/#RAIN)**: where it is raining or snowing now, by radar and at stations on the ground. Finland is the first: 13.2 million days of measurements from 1,272 stations, the oldest since 1844. **[Does more rain fall than before?](rain/FI/test.md)** We cannot say that it does. Finland changed its rain gauges in 1981-82, and a careless test would have taken that for a wetter climate. **Estonia** is the second country, with 25 stations since 1991: [too few summers to tell](rain/EE/test.md). Bring your own country's: [how to play](RAIN.md).
 
 <!-- RAIN -->
 **2 of 239 countries and territories are measured.**
