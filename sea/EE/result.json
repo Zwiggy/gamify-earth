@@ -37,11 +37,11 @@
    "places": 39,
    "years": "1963-2025",
    "n_years": 44,
-   "degrees_per_decade": 0.477,
-   "chance_percent": 4.04,
+   "degrees_per_decade": 0.449,
+   "chance_percent": 5.08,
    "boot95": [
-    0.12,
-    0.62
+    0.14,
+    0.63
    ]
   },
   "9": {
@@ -162,10 +162,10 @@
    "places": 54,
    "years": "1963-2026",
    "n_years": 47,
-   "degrees_per_decade": 0.43,
-   "chance_percent": 3.83,
+   "degrees_per_decade": 0.442,
+   "chance_percent": 2.52,
    "boot95": [
-    0.12,
+    0.14,
     0.61
    ]
   },
@@ -195,30 +195,30 @@
  "august_qc1_profiles_plus_coastal": {
   "places": 30,
   "n_years": 38,
-  "degrees_per_decade": 0.29,
-  "chance_percent": 4.36
+  "degrees_per_decade": 0.237,
+  "chance_percent": 8.71
  },
  "august_places_ge3": {
-  "places": 83,
+  "places": 81,
   "n_years": 49,
-  "degrees_per_decade": 0.513,
-  "chance_percent": 0.06
+  "degrees_per_decade": 0.472,
+  "chance_percent": 0.03
  },
  "august_places_ge8": {
   "places": 32,
   "n_years": 46,
-  "degrees_per_decade": 0.44,
-  "chance_percent": 2.64
+  "degrees_per_decade": 0.406,
+  "chance_percent": 1.92
  },
  "august_without_first_10": {
   "n_years": 44,
-  "degrees_per_decade": 0.558,
-  "chance_percent": 0.12
+  "degrees_per_decade": 0.554,
+  "chance_percent": 0.07
  },
  "august_without_last_10": {
   "n_years": 37,
-  "degrees_per_decade": 0.494,
-  "chance_percent": 8.92
+  "degrees_per_decade": 0.501,
+  "chance_percent": 8.22
  },
  "region_august_profiles": {
   "gulf_of_riga_minus_finland_c": 0.87,
@@ -227,11 +227,11 @@
    1.43
   ],
   "n": {
-   "Gulf of Finland": 962,
+   "Gulf of Finland": 957,
    "Gulf of Riga": 147
   },
   "raw_mean": {
-   "Gulf of Finland": 17.09,
+   "Gulf of Finland": 17.18,
    "Gulf of Riga": 18.35
   }
  },
@@ -243,7 +243,7 @@
   "emodnet_ee_water": 4067,
   "emodnet_after_dedup": 3612,
   "emodnet_new": 1471,
-  "profiles_dedup": 9164,
+  "profiles_dedup": 9155,
   "coastal_station_days": 76329,
   "coastal_stations": 15
  }

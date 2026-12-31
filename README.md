@@ -58,7 +58,7 @@ It is measured almost everywhere, and few people have put the free pieces togeth
 <!-- /AURORA -->
 
 ## The sea temperature layer
-**[Open the sea map](https://esaruoho.github.io/gamify-earth/#SEA)**: how warm the sea is now, and what is usual. Finland is the first: 25 automatic stations, and 230,642 temperatures taken by hand since 1955. **[Its sea has warmed](sea/FI/test.md)**, in August by about 0.3 °C every ten years since 1967. Bring your own country's: [how to play](SEA.md).
+**[Open the sea map](https://esaruoho.github.io/gamify-earth/#SEA)**: how warm the sea is now, and what is usual. Finland is the first: 25 automatic stations, and 230,642 temperatures taken by hand since 1955. **[Its sea has warmed](sea/FI/test.md)**, in August by about 0.3 °C every ten years since 1967. Estonia, brought by Zwiggy, came next, and [its sea has warmed too](sea/EE/test.md), by about 0.4 °C. Bring your own country's: [how to play](SEA.md).
 
 <!-- SEA -->
 **2 of 239 countries and territories are measured.**

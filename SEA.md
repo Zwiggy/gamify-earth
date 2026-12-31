@@ -21,7 +21,7 @@ python3 sea/make_normals.py XX days.csv
 python3 sea/draw.py XX             # needs matplotlib
 python3 tools/sea.py               # checks everything and rebuilds the map
 ```
-4. **Check it.** A buoy lying on the shore measures air: look for values below freezing and sudden jumps.
+4. **Check it.** A buoy lying on the shore measures air: look for values below freezing and sudden jumps. In ship data, look for winter values in summer: Estonia's had nine, and quality flags did not catch them all.
 5. **Test it.** `sea/FI/test.py` asks whether the sea has warmed, comparing each place only with itself. Write your rules down before you look. Say plainly if there are too few years. If you have a result, put one sentence in `source.json` as `finding`.
 6. **Get credited.** `sea/credits/DATE-XX-name.json`, same fields as in AGENTS.md. Then open a pull request.
 
