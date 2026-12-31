@@ -23,3 +23,8 @@ When this was written, only counts, names, first and last days, the meaning of t
 **The biggest trap** is people: pumping, ditches and gravel pits lower the water. The national stations were placed to be away from that, but we cannot check each one.
 
 **Checks:** without the first ten years and without the last ten; only stations that have measured the whole time since 1980; made-up years with and without a change.
+
+## Added on 31 December 2026, after looking for faults and before looking at any trend
+- **A thaw is not a moved gauge.** At Nellim in Lapland the water can rise 3 metres in a few weeks of May. So a jump starts a new stretch only if the middle of the year after it is over 3 metres off the year before.
+- **Slips of a sensor:** one reads 119 metres below the sea for days. Readings over 10 metres off the middle of their stretch go out.
+- **Seasons with a missing month:** winter and late summer need at least two of their three months.
