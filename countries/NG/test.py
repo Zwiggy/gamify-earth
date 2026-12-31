@@ -10,7 +10,7 @@ nothing here can see a mast, a peak, a town or a single delta creek, and the
 minimum feature these cells can show is a region tens of kilometres wide. A cell
 counts as Nigeria if its centre is inside the repo border outline, taken exactly
 as drawn (two rings, 357 and 7 points, 4.28 to 13.87 N, 2.69 to 14.63 E; the
-small ring is the Bakassi-side coast as drawn); no cell was added by hand. Its
+small ring is the island by Bonny on the delta coast); no cell was added by hand. Its
 height is the mean of the 0.1 degree cells of elevation.csv whose centres lie
 in it (cells with fewer than three such cells are left out of height groups).
 Questions, all picked from the geography before any Nigeria group figures were

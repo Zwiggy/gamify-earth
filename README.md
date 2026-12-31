@@ -101,7 +101,7 @@ The map shades the night, marks the Sun and the Moon, and tells every strike apa
 ## Next steps
 The same Earth, one measurement at a time.
 
-- [x] **Lightning:** 101 countries, and live strikes
+- [x] **Lightning:** 104 countries, and live strikes
 - [x] **Hear the thunder:** click a live strike, choose where you stand, and listen in [Boomtect](https://github.com/janne-s/Boomtect) by Janne Särkelä
 - [x] **Aurora:** live, with Finland measured
 - [x] **Lightning from space:** the Americas and the Caribbean, live from the GOES-19 satellite
