@@ -66,9 +66,9 @@ checking below.
 - **The border as drawn.** One ring of 213 points, 4.76 to 11.17 N, 3.24 W to 1.19 E, taken exactly as drawn, no
   cell added by hand, and no cell is shared with a neighbour's outline in the same file. Burkina Faso to the north
   is lit from the same FLASHMAP file and its southern bands continue Ghana's north (see `test.md`); Cote d'Ivoire
-  to the west and Togo to the east are still dark on main, so those edges cannot be checked against a lit
-  neighbour yet, though both read in kind from the same file (5.052 and 6.577 per km2 a year). The straight edges
-  of the map in the north-east and east are Ghana's real straight borders.
+  to the west is still dark, so that edge has no lit neighbour to check against yet (it reads 5.052 per km2 a year
+  from the same file). Togo to the east is lit and agrees in kind (6.577). The straight northern edge, along 11 degrees north, is
+  Ghana's real border with Burkina Faso.
 - **Seven years.** One day can hold 76,617 strokes, but no cell is empty and the odd-years against even-years
   rank correlation over the 312 cells is 0.80 - the pattern repeats, cell by cell as well as region by region.
 - **No positions, no times of day, no currents** are used. The file also holds mean peak currents per cell, not

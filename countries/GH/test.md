@@ -14,7 +14,7 @@ longer 1.17; 7 of 7 years). High ground is quiet, not busy: at least 300 m gets 
 (0.86-0.93; WGLC 0.89, longer 0.90; 0 of 7 years above 1), and the bands against under 100 m do not rise
 (100-200 m 1.11, 200-300 m 0.95, at least 300 m 0.93), so no height lead is hiding in a tall subset. The Accra
 plains country is the quietest named ground (0.54; WGLC 0.61; moved to 264 other places, none as low) and Kumasi
-country is quiet too (0.74; WGLC 0.83), while the busiest cell is in the south-west, centre 5.375 N, 2.125 W,
+country leans quiet (0.74; WGLC 0.83; but 18 of the 232 places its outline can be moved to are as quiet, 8 %), while the busiest cell is in the south-west, centre 5.375 N, 2.125 W,
 11.077 strokes per km2 a year, with WGLC's busiest cell next door west at the same latitude. May holds 19.2 % of
 the year's strokes, June 15.0 %, April 14.3 %, October 11.0 % and March 10.5 %, with the July-August dip at
 6.9 % and 4.7 % - the south's bimodal rains and the north's single season added together.
@@ -75,8 +75,7 @@ on WGLC's longer 2010-2025 record. The two networks rank the 312 cells alike (ra
 busiest cells side by side in the south-west (centre 5.375 N, 2.125 W here, 11.077 strokes per km2 a year; WGLC
 5.375 N, 2.375 W, 2.383). Neighbours from the same file agree in kind: Burkina Faso, lit to the north, has 7.143
 per km2 a year south of 11.0 N against Ghana's 6.209 at least 10.0 N, and its latitude bands continue Ghana's
-north (10-11 N: Burkina Faso 7.251, Ghana 6.217; 9-10 N: 6.511 against 6.173); Cote d'Ivoire and Togo, still dark
-on main, read from the same file at 5.052 and 6.577 per km2 a year overall, Togo's bands running with Ghana's
+north (10-11 N: Burkina Faso 7.251, Ghana 6.217; 9-10 N: 6.511 against 6.173); Togo, lit to the east, has 6.577 per km2 a year and Cote d'Ivoire, still dark, reads 5.052 from the same file, Togo's bands running with Ghana's
 busy east (8-9 N: Togo 6.387, Ghana east 8.383; 9-10 N: 7.861 against 7.345). Elevation is Copernicus DEM GLO-90
 (ESA); its highest sampled point in the grid cells is 853 m, near Afadjato's 885 m.
 
