@@ -6,7 +6,10 @@ const MIN = 6e4, HOUR = 36e5, DAY = 24 * HOUR, D = {...RIVERS.c, ...Object.fromE
 /* Finland: one row per day, 500 rows at a time. Marks 4 (possibly wrong) and 101-107 (worked out by a model) are left out */
 const syke = async (table, a) => { const L = []; for (let n = 0; n < 12; n++) { const r = await fetch(`https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.1/odata/${table}?$filter=${encodeURIComponent(`Aika ge datetime'${new Date(a).toISOString().slice(0, 10)}T00:00:00'`)}&$orderby=Paikka_Id,Aika&$select=Paikka_Id,Aika,Arvo,Lippu_id&$skip=${n * 500}`, {headers: {Accept: 'application/json'}, signal: AbortSignal.timeout(60000)}); if (!r.ok) throw Error('HTTP ' + r.status);
   const V = (await r.json()).value; for (const q of V) if (q.Arvo !== null && q.Lippu_id !== 4 && !(q.Lippu_id > 100 && q.Lippu_id < 108)) L.push([Date.parse(q.Aika + 'Z') + 10 * HOUR, String(q.Paikka_Id), +q.Arvo]); if (V.length < 500) break } return L };
-const NETS = {FI: {days: 3, get: a => syke('Virtaama', a)}, 'FI.l': {days: 3, get: a => syke('Vedenkorkeus', a)}};
+/* Estonia: hourly operational flow/level, daily-batch publish, newest of 3 days counts */
+const ee = async (el, a) => { const r = await fetch(`https://keskkonnaandmed.envir.ee/f_hydroseire?aegrida_nimi=eq.${encodeURIComponent(el)}&timeline_ts_utc=gte.${new Date(a).toISOString().slice(0, 19)}&select=jaam_kood,timeline_ts_utc,vaartus&limit=10000`, {headers: {Accept: 'application/json'}, signal: AbortSignal.timeout(60000)}); if (!r.ok) throw Error('HTTP ' + r.status);
+  return (await r.json()).filter(q => q.vaartus !== null).map(q => [Date.parse(q.timeline_ts_utc + 'Z'), String(q.jaam_kood), +q.vaartus]) };
+const NETS = {EE: {days: 3, get: a => ee('Äravool avg', a)}, 'EE.l': {days: 3, get: a => ee('WL avg', a)}, FI: {days: 3, get: a => syke('Virtaama', a)}, 'FI.l': {days: 3, get: a => syke('Vedenkorkeus', a)}};
 let now = {}, last = 0, next = 0, fails = 0, busy = false, hit = null;
 const stretch = t => { const d = new Date(t); return d.getMonth() * 3 + Math.min(2, (d.getDate() - 1) / 10 | 0) }, um = (s, t = Date.now()) => s.m[stretch(t)] || null;
 const LIST = Object.keys(D).flatMap(k => (D[k].st || []).map(s => ({...s, k}))), all = () => LIST.map(s => { const n = (now[s.k] || {})[s.i]; return n ? {...s, now: n} : s });

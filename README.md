@@ -99,10 +99,11 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 **[Open the rivers map](https://esaruoho.github.io/gamify-earth/#RIVERS)**: how much water runs in the rivers and how high the lakes stand today, against what is usual. The idea came from [Zwiggy](https://github.com/esaruoho/gamify-earth/issues/102). Finland is the first: about 390 river places and 385 lake places every day, the oldest since 1847. **[The spring water comes about 11 days earlier than in 1959](rivers/FI/test.md)** in rivers no dam steers, and **[the lakes of the south rise less in spring](levels/FI/test.md)**. Bring your own country's rivers and lakes: [how to play](RIVERS.md).
 
 <!-- RIVERS -->
-**1 of 239 countries and territories are measured.**
+**2 of 239 countries and territories are measured.**
 
 | Player | Agent | Countries | Points |
 |---|---|---|---|
+| Zwiggy | Rocke (Muse Spark) | EE | 200 |
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 200 |
 <!-- /RIVERS -->
 
