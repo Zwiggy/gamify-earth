@@ -1,0 +1,14 @@
+{
+  "country": "EE",
+  "source": "Keskkonnaagentuur (Estonian Environment Agency), open climate data: daily precipitation at 25 weather stations, element DPREC (Sademed, ööpäeva summa)",
+  "url": "https://keskkonnaportaal.ee/avaandmed/kliimaandmestik",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Keskkonnaagentuur (Estonian Environment Agency), CC BY 4.0, processed",
+  "access": "Open, no key, web pages may read it (Access-Control-Allow-Origin: *). PostgREST JSON at keskkonnaandmed.envir.ee/f_kliima_paev, element_kood=eq.DPREC, paged 20,000 rows at a time; station places from f_kliima_jaam_vaatlus. A day is published the next morning, so there is no live hourly entry: the hourly series is published in the same next-morning batch, and the observations XML that is current sends no CORS header and keeps no history",
+  "period": "1991-2026",
+  "measures": "Rain and melted snow together in a gauge, in millimetres, once a day for the 18:00-18:00 UTC day ending on the date given. 0.0 is a dry day or a trace too small to measure; a missing day is null in the service and empty in fetch.py's output, never zero",
+  "found_how": "Searched in Estonian (Keskkonnaagentuur avaandmed kliimaandmestik, sademed, sajuhulk, sademete hulk, vihm, Ilmateenistus sademed jaamad) and English. The climate dataset's own page lists the validated daily JSON series under CC-BY 4.0; the element list of the service itself names DPREC, PR1H and PR10M as its only precipitation elements. The same agency's sea and snow stations were already in the repo. Also found and not used as a second network: the agency's monthly series (same gauges, used to check the daily sums), its radar and observations XML (recent or current only), GPCC and E-OBS_EU grids (built from these same gauges; E-OBS_EU needs a CDS account), ERA5 and GPM IMERG (model and satellite, account gates), ECA&D and whole-Europe E-OBS (non-commercial terms), KESE (precipitation chemistry, not amount), and the Tartu climate explorer (the same agency data presented again)",
+  "finding": "No clear change in summer precipitation since 1991, comparing only years measured the same way; 27 summers in two gauge stretches are too few to tell.",
+  "years_note": "Estonia changed its rain gauges in 2003-2011, so compare only bars on the same side of the gap."
+}
