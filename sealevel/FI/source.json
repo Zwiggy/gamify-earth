@@ -1,0 +1,13 @@
+{
+  "country": "FI",
+  "source": "Finnish Meteorological Institute, tide gauges; yearly means from the Permanent Service for Mean Sea Level (PSMSL), which gets them from the institute",
+  "url": "https://en.ilmatieteenlaitos.fi/open-data",
+  "licence": "CC BY 4.0 (Finnish Meteorological Institute). PSMSL states no licence: it is open to all and asks to be cited",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Finnish Meteorological Institute, CC BY 4.0, processed; PSMSL (retrieved 17 Dec 2026) and Holgate et al. 2013",
+  "access": "Open, no key. The map reads the live values straight from the institute.",
+  "period": "1879-2026",
+  "measures": "The height of the sea at the shore, every hour since 1971, centimetres in the height system N2000. Yearly means since 1879.",
+  "found_how": "esaruoho asked for sea level as the next layer. Claude had found the gauges in the institute's open data.",
+  "finding": "It looks as if the sea has begun to catch up with the rising land: since 1923 its sinking has slowed by about 2 mm a year. The sign is weak, and it fades if the first or last ten years are left out."
+}

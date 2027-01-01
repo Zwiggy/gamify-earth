@@ -1,0 +1,306 @@
+{
+ "hours": 6388124,
+ "gauges": 14,
+ "hours_from": "1971-01-01T00:00",
+ "hours_to": "2027-01-01T15:00",
+ "bend": {
+  "all gauges (main test)": {
+   "years": "1923-2025",
+   "n_years": 103,
+   "gauges": 13,
+   "last_half_minus_first_mm_a_year": 2.02,
+   "range_95": [
+    0.34,
+    3.7
+   ],
+   "chance_percent": 1.58,
+   "scatter_mm": 67.2,
+   "memory": 0.0
+  },
+  "without the first ten years": {
+   "years": "1933-2025",
+   "n_years": 93,
+   "gauges": 13,
+   "last_half_minus_first_mm_a_year": 1.29,
+   "range_95": [
+    -0.74,
+    3.33
+   ],
+   "chance_percent": 21.27,
+   "scatter_mm": 69.7,
+   "memory": 0.0
+  },
+  "without the last ten years": {
+   "years": "1923-2015",
+   "n_years": 93,
+   "gauges": 13,
+   "last_half_minus_first_mm_a_year": 1.58,
+   "range_95": [
+    -0.36,
+    3.53
+   ],
+   "chance_percent": 11.94,
+   "scatter_mm": 68.0,
+   "memory": 0.0
+  },
+  "south of 62 degrees": {
+   "years": "1922-2025",
+   "n_years": 104,
+   "gauges": 7,
+   "last_half_minus_first_mm_a_year": 2.0,
+   "range_95": [
+    0.38,
+    3.61
+   ],
+   "chance_percent": 1.72,
+   "scatter_mm": 66.1,
+   "memory": 0.0
+  },
+  "north of 62 degrees": {
+   "years": "1920-2025",
+   "n_years": 103,
+   "gauges": 6,
+   "last_half_minus_first_mm_a_year": 2.5,
+   "range_95": [
+    0.84,
+    4.15
+   ],
+   "chance_percent": 0.23,
+   "scatter_mm": 69.3,
+   "memory": 0.0
+  }
+ },
+ "made up, true change in mm a year: found, percent": {
+  "0": 3.3,
+  "1": 17.7,
+  "2": 63.7
+ },
+ "rate_years": "1933-2025, 37 years",
+ "sinks where the ground rises": {
+  "gauges": 10,
+  "rank_correlation": 0.927,
+  "chance_percent": 0.02
+ },
+ "the sea's own rise, rate + ground, mm a year": {
+  "middle": 2.38,
+  "lowest": 0.99,
+  "highest": 3.05
+ },
+ "highest hour of the storm year above its mean, cm": {
+  "years": "1972-2026",
+  "n_years": 53,
+  "places": 14,
+  "usual": 91.7,
+  "change_per_decade": -2.115,
+  "chance_percent": 9.02
+ },
+ "the two sources": {
+  "Helsinki": {
+   "months": 638,
+   "correlation": 0.9998,
+   "spread_cm": 0.4
+  },
+  "Vaasa": {
+   "months": 594,
+   "correlation": 0.9997,
+   "spread_cm": 0.47
+  },
+  "Hanko": {
+   "months": 566,
+   "correlation": 0.9972,
+   "spread_cm": 1.42
+  },
+  "Oulu": {
+   "months": 632,
+   "correlation": 0.9996,
+   "spread_cm": 0.62
+  },
+  "Pori": {
+   "months": 625,
+   "correlation": 0.9988,
+   "spread_cm": 0.99
+  },
+  "Pietarsaari": {
+   "months": 632,
+   "correlation": 0.9999,
+   "spread_cm": 0.37
+  },
+  "Kemi": {
+   "months": 614,
+   "correlation": 0.9989,
+   "spread_cm": 1.08
+  },
+  "Turku": {
+   "months": 629,
+   "correlation": 0.9993,
+   "spread_cm": 0.72
+  },
+  "Raahe": {
+   "months": 585,
+   "correlation": 0.9984,
+   "spread_cm": 1.26
+  },
+  "Föglö": {
+   "months": 617,
+   "correlation": 0.9987,
+   "spread_cm": 0.92
+  },
+  "Kaskinen": {
+   "months": 634,
+   "correlation": 0.9993,
+   "spread_cm": 0.79
+  },
+  "Hamina": {
+   "months": 638,
+   "correlation": 0.9998,
+   "spread_cm": 0.4
+  },
+  "Rauma": {
+   "months": 636,
+   "correlation": 1.0,
+   "spread_cm": 0.14
+  }
+ },
+ "records": {
+  "Kemi Ajos": [
+   [
+    240.0,
+    "1983-10-24T10:00"
+   ],
+   [
+    -152.1,
+    "2024-11-21T09:00"
+   ]
+  ],
+  "Raahe Lapaluoto": [
+   [
+    189.0,
+    "1984-01-14T13:00"
+   ],
+   [
+    -109.8,
+    "2024-11-21T06:00"
+   ]
+  ],
+  "Porvoo Emäsalo Vaarlahti": [
+   [
+    141.5,
+    "2015-12-06T03:00"
+   ],
+   [
+    -73.8,
+    "2026-02-06T01:00"
+   ]
+  ],
+  "Helsinki Kaivopuisto": [
+   [
+    169.4,
+    "2005-01-09T09:00"
+   ],
+   [
+    -73.0,
+    "2010-01-28T13:00"
+   ]
+  ],
+  "Vaasa Vaskiluoto": [
+   [
+    170.4,
+    "1984-01-14T06:00"
+   ],
+   [
+    -94.4,
+    "2019-01-02T09:00"
+   ]
+  ],
+  "Rauma Petäjäs": [
+   [
+    147.1,
+    "2020-02-22T18:00"
+   ],
+   [
+    -69.9,
+    "2026-02-06T17:00"
+   ]
+  ],
+  "Turku Ruissalo Saaronniemi": [
+   [
+    151.7,
+    "1975-01-09T21:00"
+   ],
+   [
+    -69.1,
+    "2026-02-06T04:00"
+   ]
+  ],
+  "Oulu Toppila": [
+   [
+    208.7,
+    "1984-01-14T15:00"
+   ],
+   [
+    -126.5,
+    "2024-11-21T08:00"
+   ]
+  ],
+  "Pietarsaari Leppäluoto": [
+   [
+    163.0,
+    "1984-01-14T12:00"
+   ],
+   [
+    -93.2,
+    "1998-01-31T04:00"
+   ]
+  ],
+  "Kaskinen Ådskär": [
+   [
+    175.1,
+    "1984-01-14T04:00"
+   ],
+   [
+    -81.1,
+    "2019-01-02T07:00"
+   ]
+  ],
+  "Föglö Degerby": [
+   [
+    119.0,
+    "1983-01-18T19:00"
+   ],
+   [
+    -66.1,
+    "2026-02-06T14:00"
+   ]
+  ],
+  "Hanko Pikku Kolalahti": [
+   [
+    146.9,
+    "2005-01-09T03:00"
+   ],
+   [
+    -62.7,
+    "2026-02-06T03:00"
+   ]
+  ],
+  "Hamina Pitäjänsaari": [
+   [
+    213.1,
+    "2005-01-09T09:00"
+   ],
+   [
+    -95.6,
+    "2013-03-20T00:00"
+   ]
+  ],
+  "Pori Mäntyluoto Kallo": [
+   [
+    158.0,
+    "1984-01-14T04:00"
+   ],
+   [
+    -72.5,
+    "2019-01-02T11:00"
+   ]
+  ]
+ }
+}

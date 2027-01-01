@@ -1,19 +1,26 @@
 """The height of the sea at Finland's 14 tide gauges, every hour from 1971, from the Finnish Meteorological Institute's open data (CC BY 4.0, no key).
 usage: python3 sealevel/FI/fetch.py FOLDER [FIRST_YEAR LAST_YEAR]
-Standard library only, 4 requests at a time. One file a year, FOLDER/YEAR.csv: id,name,lat,lon,time (UTC),cm above the height system N2000. Finished years are kept. The service gives at most 7 days at a time."""
-import csv, datetime as dt, io, os, re, sys, time, urllib.request
+Standard library only, at most 4 requests at a time and 500 in five minutes (the institute allows 1,000). One file a year, FOLDER/YEAR.csv: id,name,lat,lon,time (UTC),cm above the height system N2000. Finished years are kept. The service gives at most 7 days at a time."""
+import csv, datetime as dt, io, os, re, sys, threading, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 B = 'https://opendata.fmi.fi/wfs?service=WFS&version=2.0.0&request=getFeature&storedquery_id=fmi::observations::mareograph::multipointcoverage&parameters=WLEVN2K_PT1S_INSTANT&timestep=60'
+LOCK, NEXT = threading.Lock(), [0.]
+
+
+def turn():
+    with LOCK: t = NEXT[0] = max(time.time(), NEXT[0] + .6)
+    time.sleep(max(0, t - time.time()))
 
 
 def part(a):
     u = f'{B}&starttime={a[0]:%Y-%m-%dT%H:%M:%SZ}&endtime={a[1]:%Y-%m-%dT%H:%M:%SZ}'
     for k in range(6):
+        turn()
         try: t = urllib.request.urlopen(u, timeout=60).read().decode(); break
         except OSError as e:
             err = e
             if getattr(e, 'code', 0) == 400: raise
-            time.sleep(2 ** k)
+            time.sleep(60 if getattr(e, 'code', 0) == 429 else 2 ** k)
     else: raise RuntimeError(f'{u}: {err}')
     if '<gmlcov:positions' not in t: return []
     cut = lambda q: [l.split() for l in re.search(rf'<{q}[^>]*>([\s\S]*?)</{q}>', t)[1].strip().split('\n')]
