@@ -1,0 +1,13 @@
+{
+  "country": "FI",
+  "source": "GloCAEM project (University of Reading and partners), field mill at the Sodankylä Geophysical Observatory; stored in the British CEDA archive",
+  "url": "https://data.ceda.ac.uk/badc/glocaem/data/sodankyla",
+  "licence": "Open Government Licence (written in every file)",
+  "licence_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence",
+  "attribution": "GloCAEM project partners, NERC grant NE/N013689/1, CEDA, Open Government Licence, processed",
+  "access": "Free CEDA account, then a token that lasts three days: https://services.ceda.ac.uk/account/token/. Not live.",
+  "period": "2017-2021",
+  "measures": "The electric field between the air and the ground, volts per metre, mean of every minute, by a field mill on a 3 metre mast in a forest clearing.",
+  "found_how": "esaruoho asked for the electric charge of the Earth as a layer. Claude found the station in the archive, and esaruoho made the account.",
+  "finding": "In the dark of winter, the electric field at Sodankylä rises and falls on the same clock as it did for ships on the open oceans a century ago: lowest in the small hours, highest in the evening. The world's thunderstorms keep that clock."
+}

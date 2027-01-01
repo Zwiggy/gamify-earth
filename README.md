@@ -129,6 +129,17 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /GROUNDWATER -->
 
+## The electric field layer
+**[Open the electric field map](https://esaruoho.github.io/gamify-earth/#ELECTRIC)**: the voltage between the air and the ground at Sodankylä in Lapland, from 1.4 million minutes. **[In the dark of winter it keeps the clock of the whole Earth](efield/FI/test.md)**, almost exactly as a research ship found on the oceans in 1928-1929: the world's thunderstorms charge it. Bring your own country's: [how to play](ELECTRIC.md).
+
+<!-- EFIELD -->
+**1 of 239 countries and territories are measured.**
+
+| Player | Agent | Countries | Points |
+|---|---|---|---|
+| esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
+<!-- /EFIELD -->
+
 ## Day, night and eclipses
 The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
 
@@ -143,15 +154,15 @@ The same Earth, one measurement at a time.
 - [x] **Lightning from space:** the Americas and the Caribbean, live from the GOES-19 satellite
 - [x] **Earthquakes:** [live for the whole world](https://esaruoho.github.io/gamify-earth/#EARTHQUAKES), the last 30 days, from the US Geological Survey
 - [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). It [follows the world's lightning day by day](schumann/README.md#day-by-day-yes-but-weakly), weakly, and that held on days nobody had looked at. Next: on the map, live, if a station allows it
-- [ ] **2. The Earth's electric field:** the voltage between air and ground in fair weather, which thunderstorms help to keep up. Finland first: Sodankylä, every minute, 975 days between 2017 and 2021 (GloCAEM project, stored in the British archive CEDA, CC BY 4.0, free account)
 - [x] **Water temperature:** the sea, lakes and rivers, live, with Finland measured
 - [x] **Rain:** live stations and radar, with Finland measured
 - [x] **Rivers and lake levels:** live, with Finland and Estonia measured
 - [x] **Volcanoes:** live alert levels and earthquakes, with Iceland measured
 - [x] **Groundwater:** how high the water stands in the wells, with Finland measured
+- [x] **The Earth's electric field:** the voltage between air and ground, with Finland measured
 - [x] **Snow and ice:** the whole world from space, and live stations, with Finland measured
-- [ ] **3. Radiation in the ground and air:** Safecast, measured by volunteers
-- [ ] **4. Lightning and water veins:** in 1933 the Finnish engineer P. O. Sulin wrote that lightning strikes again and again where underground water veins cross. A first, rough test found [no more lightning near 48,101 springs](groundwater/FI/lightning/test.md), but a vein is metres wide and our strikes are placed to within 200 metres. Next: exact strike points, such as struck trees and poles, or a network that places strikes to within tens of metres
+- [ ] **2. Radiation in the ground and air:** Safecast, measured by volunteers
+- [ ] **3. Lightning and water veins:** in 1933 the Finnish engineer P. O. Sulin wrote that lightning strikes again and again where underground water veins cross. A first, rough test found [no more lightning near 48,101 springs](groundwater/FI/lightning/test.md), but a vein is metres wide and our strikes are placed to within 200 metres. Next: exact strike points, such as struck trees and poles, or a network that places strikes to within tens of metres
 
 After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
 
