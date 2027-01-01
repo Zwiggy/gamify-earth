@@ -1,6 +1,8 @@
 # United States: what does lightning prefer?
 Lower 48 states, 2003-2025, squares of 0.1 degree. The squares are too big for masts, so this tests things they can show: high ground, cities and rivers.
 
+**New:** [does lightning come back to the same spot?](repeat/test.md) Single strikes around Kennedy Space Center.
+
 ## High ground, state by state
 The highest quarter of each state's land against its lowest quarter; 1.00 means no different. Chance: the outline of the state takes its heights from up to 1,000 other places 100 to 400 km away, and the same sum is done (`test_high.py`). With 48 states, two or three would pass 0.05 by luck, so only values up to 0.001 count here.
 

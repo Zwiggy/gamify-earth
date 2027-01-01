@@ -1,0 +1,131 @@
+{
+ "merlin-land": {
+  "strikes": 245600,
+  "days": 936,
+  "pairs": 980747,
+  "ratio": 0.9925,
+  "copies_middle": 0.9854,
+  "copies_95": [
+   0.9785,
+   0.9927
+  ],
+  "chance": 0.03097
+ },
+ "merlin-sea": {
+  "strikes": 122581,
+  "days": 683,
+  "pairs": 227648,
+  "ratio": 1.0067,
+  "copies_middle": 1.009,
+  "copies_95": [
+   0.9977,
+   1.023
+  ],
+  "chance": 0.64735
+ },
+ "merlin-tall": {
+  "strikes": 3789,
+  "days": 381,
+  "pairs": 28722,
+  "ratio": 1.8457,
+  "copies_middle": 0.998,
+  "copies_95": [
+   0.9353,
+   1.0789
+  ],
+  "chance": 0.001
+ },
+ "cglss-land": {
+  "strikes": 90595,
+  "days": 560,
+  "pairs": 138478,
+  "ratio": 0.9783,
+  "copies_middle": 0.9808,
+  "copies_95": [
+   0.9717,
+   0.9904
+  ],
+  "chance": 0.70929
+ },
+ "cglss-sea": {
+  "strikes": 24638,
+  "days": 354,
+  "pairs": 14113,
+  "ratio": 1.0259,
+  "copies_middle": 1.0253,
+  "copies_95": [
+   1.0002,
+   1.0532
+  ],
+  "chance": 0.48751
+ },
+ "cglss-tall": {
+  "strikes": 1338,
+  "days": 214,
+  "pairs": 2432,
+  "ratio": 1.0375,
+  "copies_middle": 0.9607,
+  "copies_95": [
+   0.8856,
+   1.0498
+  ],
+  "chance": 0.04595
+ },
+ "made-up data": {
+  "tries": 40,
+  "said_yes": 2,
+  "middle": 0.03,
+  "spread": 1.0
+ },
+ "hidden": {
+  "1 % of strikes on spots hit 5 times": {
+   "ratio": 0.9908,
+   "found": 0.5
+  },
+  "2 % of strikes on spots hit 5 times": {
+   "ratio": 0.9963,
+   "found": 0.9
+  },
+  "3 % of strikes on spots hit 5 times": {
+   "ratio": 1.0013,
+   "found": 1.0
+  },
+  "5 % of strikes on spots hit 5 times": {
+   "ratio": 1.0112,
+   "found": 1.0
+  }
+ },
+ "across-land": {
+  "merlin": 245600,
+  "cglss": 90595,
+  "ratio": 0.9867,
+  "copies_middle": 0.9832,
+  "copies_95": [
+   0.9778,
+   0.9887
+  ],
+  "chance": 0.1029
+ },
+ "across-sea": {
+  "merlin": 122581,
+  "cglss": 24638,
+  "ratio": 1.0183,
+  "copies_middle": 1.0189,
+  "copies_95": [
+   1.0057,
+   1.0322
+  ],
+  "chance": 0.5415
+ },
+ "across-tall": {
+  "merlin": 3789,
+  "cglss": 1338,
+  "ratio": 1.103,
+  "copies_middle": 0.9597,
+  "copies_95": [
+   0.9091,
+   1.0118
+  ],
+  "chance": 0.001
+ }
+}
