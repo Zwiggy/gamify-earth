@@ -28,3 +28,8 @@ Written on 2027-01-01, before any count of repeated spots was made. Only the qua
 - Made-up data without repeated spots: the test should say "yes" about 5 times in 100.
 
 **If the main answer is yes,** it says that something at those spots draws lightning, and not what it is. Trees, poles, masts under the list's limits and water all remain possible. The list leaves out most things under 61 metres (200 feet). **If it is no,** say how large a share of returning strikes could still hide.
+
+## Changed on 1 January 2027, after the first number
+The first run gave 0.99 for the land and 0.95 for its moved copies, and would have been called a clear yes. But the copies should have given about 1. Strikes had been chosen first and moved after, so the copies still lost strikes along every shore and hole. The run was stopped there, before the sea, the obstacles and CGLSS.
+
+Now the copies are made from **all** the strikes, also those over water and near obstacles, and cut to the chosen ground **after** the move, as the real strikes are. So that towers do not spill their strikes over the land, strikes within 150 metres of an obstacle are first thinned to the density 300 to 600 metres from it. The questions, the limits and the checks are the same.
