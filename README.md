@@ -140,6 +140,17 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /EFIELD -->
 
+## The radiation layer
+**[Open the radiation map](https://esaruoho.github.io/gamify-earth/#RADIATION)**: what the ground and the sky give off, live from about 245 official stations in Finland, and along the roads from volunteers of [Safecast](https://safecast.org/). **[Snow hides the ground at every station, and rain lifts the readings for a few hours](radiation/FI/test.md)**. The volunteers' pocket counters see the same broad map as the official stations. Bring your own country's: [how to play](RADIATION.md).
+
+<!-- RADIATION -->
+**1 of 239 countries and territories are measured.**
+
+| Player | Agent | Countries | Points |
+|---|---|---|---|
+| esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
+<!-- /RADIATION -->
+
 ## Day, night and eclipses
 The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
 
@@ -160,9 +171,9 @@ The same Earth, one measurement at a time.
 - [x] **Volcanoes:** live alert levels and earthquakes, with Iceland measured
 - [x] **Groundwater:** how high the water stands in the wells, with Finland measured
 - [x] **The Earth's electric field:** the voltage between air and ground, with Finland measured
+- [x] **Radiation from the ground and the sky:** live stations and volunteers, with Finland measured
 - [x] **Snow and ice:** the whole world from space, and live stations, with Finland measured
-- [ ] **2. Radiation in the ground and air:** Safecast, measured by volunteers
-- [ ] **3. Lightning and water veins:** in 1933 the Finnish engineer P. O. Sulin wrote that lightning strikes again and again where underground water veins cross. A first, rough test found [no more lightning near 48,101 springs](groundwater/FI/lightning/test.md), but a vein is metres wide and our strikes are placed to within 200 metres. Sharper strikes from NASA in Florida [come back to tall towers, but to no spot on open ground that holds up](countries/US/repeat/test.md). Next: exact strike points, such as struck trees and poles, or a network that places strikes to within tens of metres
+- [ ] **2. Lightning and water veins:** in 1933 the Finnish engineer P. O. Sulin wrote that lightning strikes again and again where underground water veins cross. A first, rough test found [no more lightning near 48,101 springs](groundwater/FI/lightning/test.md), but a vein is metres wide and our strikes are placed to within 200 metres. Sharper strikes from NASA in Florida [come back to tall towers, but to no spot on open ground that holds up](countries/US/repeat/test.md). Next: exact strike points, such as struck trees and poles, or a network that places strikes to within tens of metres
 
 After that, bedrock can be laid under all of them. Know a good open source, or have another measurement in mind? Open an issue.
 

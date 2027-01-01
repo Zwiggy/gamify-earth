@@ -1,0 +1,13 @@
+"""The tables the map is drawn from. usage: python3 radiation/FI/tables.py OFFICIAL_FOLDER VOLUNTEERS.csv RESULT.json      needs numpy, pandas, matplotlib. Writes stations.csv, normals.csv, volunteers.csv, years.csv, snow.csv and sample.csv beside itself"""
+import json, os, sys; HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import numpy as np, pandas as pd, test as T
+
+if __name__ == '__main__':
+    d = T.official(sys.argv[1]); v = T.volunteers(sys.argv[2]); R = json.load(open(sys.argv[3])); W = lambda t, n: t.to_csv(f'{HERE}/{n}.csv', index=False, lineterminator='\n'); g = d.groupby('id'); q = lambda p: lambda s: np.percentile(s, p)
+    s = g.agg(name=('name', 'last'), lat=('lat', 'last'), lon=('lon', 'last'), first_day=('t', 'min'), last_day=('t', 'max'), readings=('usv_h', 'size'), usual=('usv_h', 'median'), low_thousandth=('usv_h', q(.1)), high_thousandth=('usv_h', q(99.9))).reset_index(); s['first_day'], s['last_day'] = (s[c].dt.strftime('%Y-%m-%d') for c in ('first_day', 'last_day')); W(s.round(3), 'stations')
+    n = d.assign(month=d.t.dt.month).groupby(['id', 'month']).usv_h.agg(hours='size', middle='median', low_tenth=q(10), high_tenth=q(90)).round(3).reset_index().rename(columns={'id': 'station'}); W(n, 'normals')
+    v = v.assign(a=np.floor(v.lat / .02).astype(int), b=np.floor(v.lon / .04).astype(int), y=v.t.str[:4]); c = v.groupby(['a', 'b']).agg(readings=('cpm', 'size'), people=('user', 'nunique'), counts_a_minute=('cpm', 'median'), first_year=('y', 'min'), last_year=('y', 'max')).reset_index(); c = c[c.readings >= 10]; c.insert(0, 'lat', (c.a * .02 + .01).round(2)); c.insert(1, 'lon', (c.b * .04 + .02).round(2)); W(c.drop(columns=['a', 'b']), 'volunteers')
+    W(pd.DataFrame([(k, x) for k, x in R['yearly percent of usual'].items()], columns=['year', 'value']), 'years')
+    W(pd.DataFrame([(k.strip('(]').split(', ')[0].replace('-2', '0'), k.strip('(]').split(', ')[1], x) for k, x in R['by snow depth, percent of bare ground'].items()], columns=['from_cm', 'to_cm', 'percent_of_bare_ground']), 'snow')
+    a = d.sample(600, random_state=1)[['name', 'lat', 'lon', 'unix', 'usv_h']].rename(columns={'name': 'place', 'usv_h': 'value'}).assign(kind='official', unit='microsievert/h'); a['time_utc'] = pd.to_datetime(a.unix, unit='s').dt.strftime('%Y-%m-%d %H:%M'); b = v.sample(400, random_state=1).assign(kind='volunteer', unit='counts/min', place='')
+    b['time_utc'], b['value'], b['lat'], b['lon'] = b.t.str[:16], b.cpm, b.lat.round(3), b.lon.round(3); W(pd.concat([a, b])[['kind', 'place', 'lat', 'lon', 'time_utc', 'value', 'unit']], 'sample'); print(len(s), 'stations,', len(c), 'volunteer squares'); print(c.sort_values('counts_a_minute').tail(12).to_string())

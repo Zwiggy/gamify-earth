@@ -1,0 +1,14 @@
+{
+  "country": "FI",
+  "source": "Official: Radiation and Nuclear Safety Authority (STUK), passed on by the Finnish Meteorological Institute. Volunteers: Safecast",
+  "url": "https://stuk.fi/en/radiation-today",
+  "licence": "Official: CC BY 4.0. Volunteers: CC0",
+  "licence_url": "https://stuk.fi/avoin-data",
+  "attribution": "STUK and Finnish Meteorological Institute, CC BY 4.0, processed; Safecast volunteers, CC0",
+  "access": "Open, no key. Official: https://opendata.fmi.fi/wfs, stored query stuk::observations::external-radiation::multipointcoverage, from January 2010; web pages may read it directly. Volunteers: https://api.safecast.org/system/mclean.tar.gz (1.9 GB, the whole world)",
+  "period": "2010-2026",
+  "measures": "Gamma radiation outdoors. Official: microsieverts an hour, every 10 minutes (here one a hour). Volunteers: counts a minute of a Geiger counter carried along.",
+  "found_how": "esaruoho put Safecast on the list. The official stations turned up among the stored queries of the same open service that gives Finland's rain and lightning.",
+  "finding": "Snow hides the ground's own radiation at all 257 stations compared: under 30 cm or more, about a quarter less reaches the instrument. Rain lifts it for a few hours. Volunteers with pocket counters see the same broad map as the official stations.",
+  "years_note": "Each bar is one summer: how many percent more (up) or less (down) than usual the stations measured. No clear change since 2010."
+}
