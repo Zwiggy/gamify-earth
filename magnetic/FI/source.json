@@ -1,0 +1,13 @@
+{
+  "country": "FI",
+  "source": "Finnish Meteorological Institute, open data: magnetometer observations",
+  "url": "https://en.ilmatieteenlaitos.fi/open-data",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://en.ilmatieteenlaitos.fi/open-data-licence",
+  "attribution": "Finnish Meteorological Institute, CC BY 4.0, processed",
+  "access": "Open, no key. WFS stored query fmi::observations::magnetometer::simple. The map reads the live values straight from the institute.",
+  "period": "June 2020 to December 2026, every 10 minutes",
+  "measures": "The north, east and down parts of the Earth's magnetic field at ten stations, one-minute averages, in nanotesla.",
+  "found_how": "esaruoho asked for the Earth's magnetic field as a layer. The aurora layer already used the north part from the same stations. The world's long observatory records were looked at too, but their terms allow scientific use only, so they were left out.",
+  "finding": "The Moon moves the compass in southern Finland: a wave of 12.42 hours, far too small to see by eye (0.002 degrees)."
+}

@@ -1,0 +1,152 @@
+{
+ "moon": {
+  "south": {
+   "nT": 0.476,
+   "noise_median": 0.138,
+   "noise_max": 0.546,
+   "stronger_percent": 0.5
+  },
+  "NUR": {
+   "nT": 0.627,
+   "noise_median": 0.146,
+   "noise_max": 0.549,
+   "stronger_percent": 0.0
+  },
+  "HAN": {
+   "nT": 0.396,
+   "noise_median": 0.152,
+   "noise_max": 0.497,
+   "stronger_percent": 1.0
+  },
+  "MEK": {
+   "nT": 0.518,
+   "noise_median": 0.156,
+   "noise_max": 0.59,
+   "stronger_percent": 0.5
+  },
+  "OUJ": {
+   "nT": 0.448,
+   "noise_median": 0.15,
+   "noise_max": 0.603,
+   "stronger_percent": 0.5
+  },
+  "first_half": {
+   "nT": 0.631,
+   "noise_median": 0.183,
+   "noise_max": 0.644,
+   "stronger_percent": 0.25
+  },
+  "second_half": {
+   "nT": 0.331,
+   "noise_median": 0.205,
+   "noise_max": 0.511,
+   "stronger_percent": 11.75
+  },
+  "readings": 1134574,
+  "peak_hour": {
+   "south": 0.5,
+   "NUR": 0.8,
+   "HAN": 0.5,
+   "MEK": 0.0,
+   "OUJ": 12.2,
+   "first_half": 0.2,
+   "second_half": 1.0,
+   "year_2020": 0.1,
+   "year_2021": 11.9,
+   "year_2022": 0.7,
+   "year_2023": 0.3,
+   "year_2024": 1.5,
+   "year_2025": 4.0
+  },
+  "stronger_noise_periods_h": [
+   12.403,
+   12.402
+  ],
+  "found_percent": [
+   [
+    0.25,
+    52
+   ],
+   [
+    0.5,
+    100
+   ],
+   [
+    1,
+    100
+   ]
+  ]
+ },
+ "sun": {
+  "days": 1341,
+  "rank_correlation": 0.146,
+  "chance_percent": 0.044,
+  "shifts": 2285,
+  "biggest_by_shift": 0.112,
+  "nT_per_10_flux": 0.65,
+  "lags": {
+   "-3": 0.085,
+   "-2": 0.105,
+   "-1": 0.14,
+   "0": 0.146,
+   "1": 0.145,
+   "2": 0.11,
+   "3": 0.083,
+   "4": 0.049
+  },
+  "swing_by_year_Jun_Aug": {
+   "2020": 40.6,
+   "2021": 46.5,
+   "2022": 55.3,
+   "2023": 61.3,
+   "2024": 59.9,
+   "2025": 56.3,
+   "2026": 51.7
+  },
+  "flux_by_year_Jun_Aug": {
+   "2020": 70,
+   "2021": 79,
+   "2022": 119,
+   "2023": 164,
+   "2024": 209,
+   "2025": 142,
+   "2026": 130
+  },
+  "swing_by_month": [
+   11.5,
+   20.1,
+   36.4,
+   44.8,
+   50.3,
+   54.5,
+   50.9,
+   51.4,
+   36.8,
+   26.6,
+   15.9,
+   10.7
+  ]
+ },
+ "seasons": {
+  "years": 95,
+  "spring_autumn": 6.61,
+  "midsummer_midwinter": 3.22,
+  "years_won": 89,
+  "years_lost": 6,
+  "chance_percent": 0.01,
+  "by_month": [
+   3.01,
+   4.76,
+   6.65,
+   6.7,
+   5.08,
+   3.71,
+   3.76,
+   4.69,
+   6.75,
+   6.36,
+   4.36,
+   2.4
+  ]
+ }
+}
