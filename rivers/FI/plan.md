@@ -41,3 +41,14 @@ The service also has 99 small brooks and streams with at least one day of runoff
 **One test:** the middle of the half-year's water, exactly as in the main test: places with at least 20 years, years with at least 8 places, two-sided, 5 %. Two places that also have a flow series, Heinäjoki and Iso Hietajärvi, stay out. It cannot rescue or sink the main result: both are reported side by side.
 
 **Only described:** the years that both sets share, in both sets; without the first ten and the last ten years.
+
+## Added on 1 January 2027: a longer list of unregulated rivers, written before the list had been opened
+The main test hangs on 36 places. [CAMELS-FI](https://doi.org/10.5281/zenodo.15853357) ([Seppä and others 2026](https://doi.org/10.5194/essd-18-4745-2026), section 4.7) has since sorted 320 gauges into three classes: 131 with no active regulation, 26 with minor and 163 with major. Only these counts, and that gauge 3536 went from major to minor in 2013, were known when this was written. esaruoho found the list.
+
+**This is no new proof.** The flows in CAMELS-FI come from Syke, as ours do. Only the sorting is new. We take `regulation_level` alone, join it by the gauge's number, and keep our own flows. Places that are not in the list stay a group of their own, "not known". They are not called regulated or free.
+
+**One test:** the middle of the half-year's water, exactly as in the main test, at the places with no active regulation. Two-sided, 5 %. It cannot rescue or sink the main result: both are reported side by side.
+
+**The class is one word for the whole record, but dams come and go.** Nature knows no Sundays, and a power station does. So for every place and every ten years we ask whether Sundays carry less water than the Wednesdays on either side of them (at least 200 Sundays; a sign test, chance under 0.1 %, and at least 2 % less water). A place that shows this in any ten years goes out of a **stricter list**, and the same test is run on that too. The check sees weekly steering only. A lake emptied slowly before the flood would pass it.
+
+**Only described:** the minor and the major class, the places not known, the stricter list, the new places without the first 36, and the years without the first ten and the last ten.
