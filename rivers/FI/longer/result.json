@@ -1,0 +1,98 @@
+{
+ "places with each class": {
+  "no active regulation": 128,
+  "minor": 26,
+  "major": 158,
+  "not known": 360,
+  "part of a joined gauge": 14,
+  "first list": 42,
+  "stricter: no active regulation, never steered by the week": 126,
+  "new places only": 102
+ },
+ "steered by the week": {
+  "no active regulation": 2,
+  "minor": 4,
+  "major": 79,
+  "not known": 67,
+  "part of a joined gauge": 3,
+  "first list": 0,
+  "stricter: no active regulation, never steered by the week": 0,
+  "new places only": 2
+ },
+ "no active regulation": {
+  "years": "1921-2026",
+  "n_years": 106,
+  "places": 108,
+  "usual": 120.3,
+  "change_per_decade": -1.446,
+  "chance_percent": 0.01
+ },
+ "minor": {
+  "years": "1965-2026",
+  "n_years": 62,
+  "places": 20,
+  "usual": 106.3,
+  "change_per_decade": -3.553,
+  "chance_percent": 0.1
+ },
+ "major": {
+  "years": "1931-2026",
+  "n_years": 96,
+  "places": 143,
+  "usual": 98.2,
+  "change_per_decade": -1.709,
+  "chance_percent": 0.01
+ },
+ "not known": {
+  "years": "1901-2026",
+  "n_years": 126,
+  "places": 217,
+  "usual": 115.1,
+  "change_per_decade": -1.335,
+  "chance_percent": 0.01
+ },
+ "first list": {
+  "years": "1959-2026",
+  "n_years": 68,
+  "places": 36,
+  "usual": 129.6,
+  "change_per_decade": -1.589,
+  "chance_percent": 1.6
+ },
+ "stricter: no active regulation, never steered by the week": {
+  "years": "1921-2026",
+  "n_years": 106,
+  "places": 106,
+  "usual": 120.9,
+  "change_per_decade": -1.409,
+  "chance_percent": 0.01
+ },
+ "new places only": {
+  "years": "1921-2026",
+  "n_years": 106,
+  "places": 82,
+  "usual": 119.3,
+  "change_per_decade": -1.495,
+  "chance_percent": 0.01
+ },
+ "no active regulation, without the first ten years": {
+  "years": "1931-2026",
+  "n_years": 96,
+  "places": 108,
+  "usual": 120.3,
+  "change_per_decade": -1.458,
+  "chance_percent": 0.01
+ },
+ "no active regulation, without the last ten years": {
+  "years": "1921-2016",
+  "n_years": 96,
+  "places": 108,
+  "usual": 120.3,
+  "change_per_decade": -1.268,
+  "chance_percent": 0.01
+ },
+ "made up, change of 0 per decade: passes, percent": 2.5,
+ "made up, change of -1 per decade: passes, percent": 85.0,
+ "made up, change of -2 per decade: passes, percent": 100.0,
+ "this list and the first go together, year by year (correlation)": 0.89
+}

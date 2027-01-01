@@ -40,7 +40,7 @@ return {
   draw() { K.forEach(k => { path(E[k]); x.strokeStyle = 'rgba(70,88,108,.8)'; x.lineWidth = .7; x.stroke() }); const r = Math.max(1.5, Math.min(7, z * .12)), a = Math.max(1.6, z * .04); x.globalAlpha = .8;
     for (const s of SQ) { const u = X(s[1]), v = Y(s[0]); if (u < -9 || v < -9 || u > W + 9 || v > H + 9) continue; x.fillStyle = hue(s[2] / CPM * 1000); x.fillRect(u - a / 2, v - a / 2, a, a); if (sq === s) { x.strokeStyle = '#fff'; x.lineWidth = 2; x.strokeRect(u - a / 2 - 3, v - a / 2 - 3, a + 6, a + 6) } } x.globalAlpha = 1;
     for (const s of ALL) { const old = s.l < '2026-12-01' && s.now == null, u = X(s.x), v = Y(s.y); if (u < -9 || v < -9 || u > W + 9 || v > H + 9) continue; x.beginPath(); x.arc(u, v, old ? r * .55 : r, 0, 7); x.fillStyle = old ? GREY : hue(val(s)); x.fill(); x.strokeStyle = hit === s ? '#fff' : '#0d1117'; x.lineWidth = hit === s ? 2.5 : 1; x.stroke() } },
-  fit(k) { if (!ALL.some(s => s.k === k)) return false; const w = E[k].w; fit([w[0], w[1] - (W > 760 ? (w[3] - w[1]) * .24 : 0), w[2], w[3]], .95); if (W <= 760) { oy += 60; draw() } return true }
+  fit(k) { if (!ALL.some(s => s.k === k)) return false; const w = E[k].w; fit([w[0], w[1] - (W > 760 ? (w[3] - w[1]) * .42 : 0), w[2], w[3]], .95); if (W <= 760) { oy += 60; draw() } return true }
 };
 })();
 RAYS.page();
